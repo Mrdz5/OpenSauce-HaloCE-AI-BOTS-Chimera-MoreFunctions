@@ -1,0 +1,33 @@
+C:\Users\CrMar\Documents\My Games\Halo SPV3\maps\bitmaps.map
+General:
+    engine         == halo1ce
+    file size      == 2061280753
+    resource type  == bitmaps
+
+Header:
+    tag count         == 1265
+    tag paths pointer == 2061086021
+    tag index pointer == 2061250225
+
+
+C:\Users\CrMar\Documents\My Games\Halo SPV3\maps\sounds.map
+General:
+    engine         == halo1ce
+    file size      == 628546085
+    resource type  == sounds
+
+Header:
+    tag count         == 2666
+    tag paths pointer == 628090299
+    tag index pointer == 628481957
+
+C:\Users\CrMar\Documents\My Games\Halo SPV3\maps\loc.map
+General:
+    engine         == halo1ce
+    file size      == 923240
+    resource type  == loc
+
+Header:
+    tag count         == 19
+    tag paths pointer == 921932
+    tag index pointer == 922856

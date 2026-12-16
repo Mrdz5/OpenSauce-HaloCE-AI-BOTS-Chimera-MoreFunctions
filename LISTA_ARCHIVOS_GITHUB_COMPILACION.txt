@@ -1,0 +1,215 @@
+================================================================================
+LISTA DE ARCHIVOS PARA PUBLICAR EN GITHUB — OpenSauce Enhanced / bots
+================================================================================
+Objetivo: clonar, compilar dinput8.dll en Release|Win32 y ejecutar los scripts Lua.
+Todo lo listado existe en C:\Users\CrMar\Desktop\OpenSauce-master.
+No se incluyen referencias externas de solo lectura (ver lista negra, sección D).
+
+--------------------------------------------------------------------------------
+A) CÓDIGO FUENTE NECESARIO PARA COMPILAR dinput8.dll
+--------------------------------------------------------------------------------
+A.1 RAÍZ Y SOLUCIONES
+  build_win32.cmd
+  OpenSauce/OpenSauce_Pc.sln            (Halo1_CE + Halo1_YeloLib + Halo1_BlamLib)
+  OpenSauce/OpenSauce_HEK.sln           (opcional: HEK, Sapien, Guerilla, Tool)
+  OpenSauce/OpenSauce_Installer.sln     (opcional: MSI)
+  BlamLib/BlamLib.sln                   (opcional: IDE C# y LowLevel)
+  license/                              (licencias originales)
+
+A.2 PROYECTOS (.vcxproj) — imprescindibles para dinput8.dll
+  OpenSauce/Halo1/Halo1_CE/Halo1_CE.vcxproj                 (490 archivos en esta carpeta)
+  OpenSauce/Halo1/Halo1_YeloLib/Halo1_YeloLib.vcxproj        (8 archivos)
+  OpenSauce/Halo1/Halo1_BlamLib/Halo1_BlamLib.vcxproj        (7 archivos)
+  OpenSauce/Halo1/Halo1_CeApe/Halo1_CheApe.vcxproj           (solo HEK)
+  OpenSauce/Halo2/Halo2_CheApe/Halo2_CheApe.vcxproj          (solo HEK)
+
+A.3 CONFIGURACIÓN MSBUILD — imprescindible
+  shared/config/msbuild/:
+    Common.props, CommonConfig.props, Common.Cpp.props, Common.Cs.props
+    OpenSauce.props, OpenSauce.Cpp.props, OpenSauce.Cs.props
+    OpenSaucePlatform.props, OpenSaucePlatform.Cpp.props, OpenSaucePlatformImpl.props
+    OpenSauceUserConfigDefaults.props, OpenSauceDebuggerDefaults.props
+    OpenSauceBuild.targets
+    BlamLib.props, BlamLib.Cpp.props, BlamLib.Cs.props
+  OpenSauce/shared/config/msbuild/:
+    YeloLib.props, YeloLib_Halo1.props, YeloLib_Halo2.props
+    blamlib.props, blamlib_Halo1.props, blamlib_Halo2.props
+    OpenCE_Bots.props                 (MODIFICADO: 4 .c bots + módulo + 32 .c Lua)
+    OpenCE_Net.props                  (MODIFICADO: opence_bots_net.cpp)
+    7zip.props, GameSpyOpen.props, TinyXml.props, mongoose.props, zlib.props, CrashRpt.props
+  user/config/msbuild/OpenSauceUserConfig.props   (si existe; ruta de usuario)
+
+A.4 ARCHIVOS MODIFICADOS / NUEVOS (lista exacta)
+  Configuración / integración:
+    shared/config/msbuild/Common.Cpp.props            (añade stage\lib\ de Boost)
+    OpenSauce/Halo1/Halo1_CE/Halo1_CE.vcxproj          (imports de OpenCE_Bots/Net.props,
+                                                       CallingConvention de GameSpyOpen)
+    OpenSauce/Halo1/Halo1_YeloLib/Halo1_YeloLib.vcxproj (fuentes 7-Zip C)
+    OpenSauce/shared/config/msbuild/7zip.props         (Delta.c / BraIA64.c)
+    OpenSauce/shared/config/msbuild/GameSpyOpen.props  (guardias de calling convention)
+    BlamLib/BlamLib/BlamLib.csproj                     (HintPath a SlimDX.dll)
+    AGENTS.md                                          (bitácora §1-§160A)
+    INVESTIGACION_MASTER.md                            (índice/estado)
+    build_win32.cmd                                    (script Release|Win32)
+
+  C++ del juego (Halo1_CE):
+    OpenSauce/Halo1/Halo1_CE/MainYelo.cpp              ( boot log, MessageBoxA/W,
+                                                         ExitProcess, mutex Halo_<PID>,
+                                                         detección HXE/multiclient)
+    OpenSauce/Halo1/Halo1_CE/Game/Console.cpp          (hook 0x4C9A63 + comandos bot_*/fov/
+                                                         fps_cap/interpolate/render_fixes/lod/
+                                                         status/player_info/tp)
+    OpenSauce/Halo1/Halo1_CE/Game/Console.hpp
+    OpenSauce/Halo1/Halo1_CE/Rasterizer/GBuffer.cpp    (guarda de player local nulo)
+    OpenSauce/Halo1/Halo1_CE/Rasterizer/DX9/DeviceHooks.cpp (bloque sampler RETAIL-MAP,
+                                                         Get*/Set* y restauración)
+    OpenSauce/Halo1/Halo1_CE/Common/GameSystemComponent.Definitions.inl (1 línea include)
+    OpenSauce/Halo1/Halo1_CE/Common/GameSystems.cpp     (1 línea include del módulo)
+    OpenSauce/Halo1/Halo1_CE/Objects/ObjectsYelo.cpp    (hook objects_update / Update)
+
+  Módulo OpenCE (OpenSauce/shared/Include/OpenCE/bots/ — 98 archivos, 60 de Lua):
+    bots.c, bots.h, bots_combat.c, bots_combat.h                 (vendorizados)
+    opence_bots_types.h, opence_bots_layout_audit.c, opence_bots_compat.h
+    opence_bots_bridge.cpp, opence_bots_runtime.cpp, opence_bots_tags.cpp
+    opence_bots_settings.hpp, opence_bots_settings.cpp
+    opence_bots_module.hpp, opence_bots_module.cpp
+    opence_bots_path.h, opence_bots_pathfinder_core.hpp, opence_bots_pathfinder.cpp,
+    opence_bots_path_api.c, opence_bots_pathfinder_test.cpp
+    opence_bots_map.hpp, opence_bots_map.cpp
+    opence_bots_weapons.hpp, opence_bots_weapons.cpp
+    opence_bots_vehicles.hpp, opence_bots_vehicles.cpp
+    opence_bots_movement.hpp
+    opence_bots_lua.hpp, opence_bots_lua.cpp
+    opence_lua_bridge.hpp, opence_lua_bridge.cpp
+    opence_bots_menu.hpp, opence_bots_menu.cpp
+    opence_bots_donor.hpp, opence_bots_donor.cpp                 (intacto desde §141)
+    opence_bots_net.hpp, opence_bots_net.cpp                     (intacto desde §41)
+    opence_bots_ballistics.hpp                                   (intacto)
+    lua/*.h, lua/*.c                                             (Lua 5.4.6 stock, 32 .c)
+
+  Árbol OpenCE vendorizado (solo lectura, se compilan 4 fuentes):
+    OpenSauce/shared/Include/OpenCE/source/                     (919 archivos)
+    OpenSauce/shared/Include/OpenCE/port/linux/game/
+
+  Librerías vendorizadas incluidas en la compilación:
+    OpenSauce/shared/Include/GameSpyOpen/    (SDK GameSpyOpen con shims locales)
+    OpenSauce/shared/Include/7zip/C/         (7-Zip 16.04 + shims)
+    OpenSauce/shared/Include/mongoose/
+    shared/include_cpp/                      (14 archivos: TinyXml/zlib auxiliares)
+    shared/Resources/                        (shaders, dxredist, Halo1_Shared/CrashRpt/dbghelp.dll)
+    BlamLib/BlamLib/SlimDX.dll               (si se compila el IDE)
+
+A.5 DEPENDENCIAS EXTERNAS (NO están en el repo; instalar en el equipo)
+  Visual Studio 2013 Update 4 (toolsets v120 y v120_xp, MSBuild 12.0)
+  DirectX SDK June 2010 (DXSDK_DIR)
+  Boost 1.55.0 en C:\Program Files (x86)\boost\boost_1_55_0\ con stage\lib vc120/x86
+    compilado con /Gz para coincidir con el proyecto
+  Visual Leak Detector, WiX Toolset 3.14 y CrashRpt (solo otras soluciones)
+  `CL=/D_CRTIMP=__declspec(dllimport)` lo fija build_win32.cmd
+
+A.6 COMPILACIÓN Y ARTEFACTO
+  cmd /c "build_win32.cmd ""OpenSauce\OpenSauce_Pc.sln"" Release Win32"
+  Salida: bin/Release/Win32/Halo1_CE/dinput8.dll (+ .exp, .lib, .pdb)
+  C:\HALOCE\dinput8.dll es un hard link de esa salida: cualquier build lo sustituye.
+  Hacer backup con fecha antes de recompilar.
+
+--------------------------------------------------------------------------------
+B) ARCHIVOS DE RUNTIME (necesarios para jugar)
+--------------------------------------------------------------------------------
+B.1 COPIA EN EL REPO (para versionar)
+  bots/forge_scripts/forge_core.lua                         (store Forge: .fmap, undo/redo)
+  bots/scripts/0_forge_guard_master.lua                     (dispatcher + guardas + táctica)
+  bots/scripts/1_forge_combat_master.lua                    (armas y recogida)
+  bots/scripts/2_forge_squad_master.lua                     (vehículos y escuadra)
+  bots/scripts/3_forge_tactics_master.lua                   (firing spots / cobertura)
+  bots/scripts/auto_nav_forge.lua                           (navmesh y persistencia)
+  bots/scripts/bodyguard_follow_me.lua                      (ejemplos adicionales, [OFF])
+  bots/scripts/example_tactics.lua
+  bots/scripts/infection_alpha.lua
+  bots/scripts/squad_ai_sync.lua
+  bots/scripts/squad_hold_position.lua
+  bots/scripts/vehicle_gunner_magnet.lua
+  bots/scripts/vip_escort.lua
+  bots/scripts/zombie_horde_hunt.lua
+  bots/scripts/test_standalone.lua                          (prueba, [OFF])
+
+B.2 DESTINO EN LA INSTALACIÓN (<dir de haloce.exe>)
+  bots/scripts/*.lua                         (los archivos de B.1; arrancan [OFF])
+  bots/forge_scripts/forge_core.lua
+  bots/nav_cache/<mapa>.lua                  (generado: grafo por mapa)
+  bots/forge_maps/<mapa>.fmap                (generado: escenas Forge)
+  bots/forge_presets/                        (presets .lua/.json, opcional)
+  bots/chimera_prefs.cfg                     (fov/fps_cap/interpolate/render_fixes/lod)
+  OS_Settings.User.xml en Documents\My Games\Halo CE\OpenSauce\
+    contenedor <OpenCE><Bots><Count>/<Skill>/<Teams>/<Trace></Bots></OpenCE>
+
+B.3 LOGS GENERADOS EN RUNTIME (no versionar)
+  opence_boot.log, opence_crash_hunt.log, opence_bots_trace.log,
+  opence_bots_trace_client.log, opence_bots_campaign.log, excepciones*.log
+
+--------------------------------------------------------------------------------
+C) DOCUMENTACIÓN MAESTRA (raíz / Doc, incluir como referencia)
+--------------------------------------------------------------------------------
+  README.md                                  (esta portada)
+  AGENTS.md                                  (bitácora técnica §1-§160A)
+  INVESTIGACION_MASTER.md                    (índice y estado verificado)
+  HISTORIAL_Y_ARQUITECTURA_DESARROLLO.txt    (crónica §149-§160A)
+  LISTA_ARCHIVOS_GITHUB_COMPILACION.txt      (este inventario)
+  PLAN_MAESTRO_IA_NAV_COMBATE.md             (diagnóstico nav/armas/vehículos)
+  COMPATIBILIDAD_E_INTEGRACION_CHIMERA.md    (606 signatures y Vía A/B)
+  AUDITORIA_LUA_MASTER.md                    (inventario de scripts y API Lua)
+  FORGE_SLEDMINE_SPEC.md                     (matriz de rotación y .fmap dual)
+  AI_MASTER_ARCHITECTURE.md                  (A*, firing positions, BotMind)
+  BOTS_AI_UPGRADE_PLAN.md                    (fase 4: mapa/armas/vehículos)
+  BOTS_NETCODE_PLAN.md                       (fase 3: mensajes 20/23/24/25)
+  STANDALONE_BOTS_DLL_PLAN.md                (opence_bots.dll universal F0-F7)
+  TAG_PACK_INJECTION_PLAN.md                 (inyección .yelo, política no-go)
+  MIMIC_COOP_LUA_GUIDE.md                    (mimic/coop-evolved)
+  HALONET_ADDONS_AUDIT.md                    (HAC2)
+  WEAPONS_AND_BIPEDS_SPEC.md
+  WEAPONS_AND_BIPEDS_OPENSAUCE_SPEC.md
+  Doc/ y shared/Resources/                    (documentación y recursos originales)
+
+--------------------------------------------------------------------------------
+D) LISTA NEGRA — NO SUBIR A GITHUB (.gitignore recomendado)
+--------------------------------------------------------------------------------
+  # Referencias externas de solo lectura (clonar por separado si se necesitan)
+  chimera-master/
+  halo-content-evolved-main/
+  coop-evolved-main/
+  mimic-main/
+  HXE-main/
+  forge-master/
+  Halo_CE-master/
+  OpenCE_Bots_Standalone/
+  audit_halonet/
+  halo Online/
+
+  # Generados / compilación
+  bin/
+  obj/
+  lib/
+  [Dd]ebug/
+  [Rr]elease/
+  x64/
+  Win32/
+  ipch/
+  .vs/
+  *.suo / *.user / *.userosscache / *.VC.db / *.opensdf / *.sdf
+  *.obj / *.pdb / *.exp / *.ilk / *.idb / *.lib / *.dll / *.exe
+  build_*.log / *.log / *.dmp / CrashRpt/
+  *.bak / *.bak_* / *.old / *.orig / *.tmp
+  opence_bots_trace*.log / opence_boot.log / opence_crash_hunt.log
+  opence_bots_campaign.log / exceptions*.log
+
+  # Binarios pesados y recursos con licencia
+  shared/Resources/Installer/dxredist/
+  shared/Resources/Halo1_Shared/CrashRpt/dbghelp.dll
+  BlamLib/BlamLib/SlimDX.dll
+  *.map / *.yelo / *.bin / *.msi / *.7z / *.zip
+  haloce.exe / strings.dll / d3dx9_43.dll
+
+  NOTA: OpenSauce/shared/Include/{GameSpyOpen,7zip,mongoose} aparecen en el
+  .gitignore histórico, pero AHORA son necesarios para compilar. Si el repo
+  remoto los excluye,-publicarlos con `git add -f` o incluir un bootstrap que
+  los descargue; sin ellos Halo1_CE no enlaza.

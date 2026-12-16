@@ -1,0 +1,723 @@
+Microsoft (R) COFF/PE Dumper Version 12.00.40629.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file C:\Users\CrMar\Desktop\halo Online\controls\halonet_addons.dll
+
+PE signature found
+
+File Type: DLL
+
+FILE HEADER VALUES
+             14C machine (x86)
+               5 number of sections
+        5D42FA23 time date stamp Thu Aug 01 08:41:39 2019
+               0 file pointer to symbol table
+               0 number of symbols
+              E0 size of optional header
+            2102 characteristics
+                   Executable
+                   32 bit word machine
+                   DLL
+
+OPTIONAL HEADER VALUES
+             10B magic # (PE32)
+           14.16 linker version
+           FDC00 size of code
+           7A200 size of initialized data
+               0 size of uninitialized data
+           D5028 entry point (100D5028)
+            1000 base of code
+           FF000 base of data
+        10000000 image base (10000000 to 1017BFFF)
+            1000 section alignment
+             200 file alignment
+            6.00 operating system version
+            0.00 image version
+            6.00 subsystem version
+               0 Win32 version
+          17C000 size of image
+             400 size of headers
+               0 checksum
+               2 subsystem (Windows GUI)
+             140 DLL characteristics
+                   Dynamic base
+                   NX compatible
+          100000 size of stack reserve
+            1000 size of stack commit
+          100000 size of heap reserve
+            1000 size of heap commit
+               0 loader flags
+              10 number of directories
+          15E070 [      58] RVA [size] of Export Directory
+          15E0C8 [      A0] RVA [size] of Import Directory
+          16D000 [     3C8] RVA [size] of Resource Directory
+               0 [       0] RVA [size] of Exception Directory
+               0 [       0] RVA [size] of Certificates Directory
+          16E000 [    D5D0] RVA [size] of Base Relocation Directory
+          15B160 [      70] RVA [size] of Debug Directory
+               0 [       0] RVA [size] of Architecture Directory
+               0 [       0] RVA [size] of Global Pointer Directory
+               0 [       0] RVA [size] of Thread Storage Directory
+          15B1D0 [      40] RVA [size] of Load Configuration Directory
+               0 [       0] RVA [size] of Bound Import Directory
+           FF000 [     2B4] RVA [size] of Import Address Table Directory
+               0 [       0] RVA [size] of Delay Import Directory
+               0 [       0] RVA [size] of COM Descriptor Directory
+               0 [       0] RVA [size] of Reserved Directory
+
+
+SECTION HEADER #1
+   .text name
+   FDA7B virtual size
+    1000 virtual address (10001000 to 100FEA7A)
+   FDC00 size of raw data
+     400 file pointer to raw data (00000400 to 000FDFFF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+60000020 flags
+         Code
+         Execute Read
+
+SECTION HEADER #2
+  .rdata name
+   60094 virtual size
+   FF000 virtual address (100FF000 to 1015F093)
+   60200 size of raw data
+   FE000 file pointer to raw data (000FE000 to 0015E1FF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+40000040 flags
+         Initialized Data
+         Read Only
+
+  Debug Directories
+
+        Time Type       Size      RVA  Pointer
+    -------- ------ -------- -------- --------
+    5D42FA23 cv           53 0015C034   15B034    Format: RSDS, {7525ADF8-5164-40E7-8CE8-07641BAE09F1}, 4, z:\halo\dev\hacclient\loader-v2\release\halonet_addons.pdb
+    5D42FA23 feat         14 0015C088   15B088    Counts: Pre-VC++ 11.00=0, C/C++=817, /GS=817, /sdl=0, reserved=288
+    5D42FA23 pogo        2FC 0015C09C   15B09C    4C544347
+
+      POGO Phase
+
+             RVA     Size  Name
+        -------- --------  ----
+        00001000      170  .text$di
+        00001170    FC7B0  .text$mn
+        000FD920      EF0  .text$x
+        000FE810      26B  .text$yd
+        000FF000      2B4  .idata$5
+        000FF2B4        4  .00cfg
+        000FF2B8        4  .CRT$XCA
+        000FF2BC        C  .CRT$XCC
+        000FF2C8        8  .CRT$XCL
+        000FF2D0       14  .CRT$XCU
+        000FF2E4        4  .CRT$XCZ
+        000FF2E8        4  .CRT$XIA
+        000FF2EC       14  .CRT$XIC
+        000FF300        4  .CRT$XIZ
+        000FF304        4  .CRT$XPA
+        000FF308        8  .CRT$XPX
+        000FF310        4  .CRT$XPXA
+        000FF314        4  .CRT$XPZ
+        000FF318        4  .CRT$XTA
+        000FF31C        4  .CRT$XTZ
+        000FF320    5BF50  .rdata
+        0015B270      CB0  .rdata$r
+        0015BF20      114  .rdata$sxdata
+        0015C034      364  .rdata$zzzdbg
+        0015C398        4  .rtc$IAA
+        0015C39C        4  .rtc$IZZ
+        0015C3A0        4  .rtc$TAA
+        0015C3A4        4  .rtc$TZZ
+        0015C3A8     1CC8  .xdata$x
+        0015E070       58  .edata
+        0015E0C8       8C  .idata$2
+        0015E154       14  .idata$3
+        0015E168      2B4  .idata$4
+        0015E41C      C78  .idata$6
+        00160000     8688  .data
+        00168688      6B8  .data$r
+        00168D40     38B8  .bss
+        0016D000       A0  .rsrc$01
+        0016D0A0      328  .rsrc$02
+
+    5D42FA23 (   E)        0 00000000        0
+
+  Section contains the following exports for halonet_addons.dll
+
+    00000000 characteristics
+    FFFFFFFF time date stamp Sun Feb 07 00:28:15 2106
+        0.00 version
+           1 ordinal base
+           1 number of functions
+           1 number of names
+
+    ordinal hint RVA      name
+
+          1    0 00002D20 OPENSSL_Applink
+
+  Section contains the following imports:
+
+    KERNEL32.dll
+              100FF064 Import Address Table
+              1015E1CC Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                  3FA ReleaseMutex
+                  4EF VirtualProtect
+                  1BF GetCurrentDirectoryW
+                  125 FileTimeToSystemTime
+                  4BE SystemTimeToTzSpecificLocalTime
+                  38D PeekNamedPipe
+                  1D3 GetDriveTypeW
+                  139 FindFirstFileW
+                   9B CreateMutexA
+                  293 GetTickCount
+                   B5 CreateThread
+                  284 GetTempPathA
+                  1E0 GetExitCodeThread
+                  44C SetCurrentDirectoryA
+                  4F9 WaitForSingleObject
+                  1F8 GetFullPathNameA
+                  187 GetCommandLineW
+                  245 GetProcAddress
+                   52 CloseHandle
+                   D3 DeleteFileA
+                  33C LoadLibraryA
+                   88 CreateFileA
+                  2A2 GetVersion
+                  215 GetModuleHandleA
+                  1BE GetCurrentDirectoryA
+                  2D4 HeapSize
+                  24A GetProcessHeap
+                  456 SetEnvironmentVariableA
+                  161 FreeEnvironmentStringsW
+                  1DA GetEnvironmentStringsW
+                  186 GetCommandLineA
+                  237 GetOEMCP
+                  30A IsValidCodePage
+                  145 FindNextFileW
+                  143 FindNextFileA
+                  133 FindFirstFileExA
+                  1F1 GetFileSizeEx
+                  15D FormatMessageA
+                  348 LocalFree
+                  202 GetLastError
+                  389 OutputDebugStringA
+                  264 GetStdHandle
+                  1F3 GetFileType
+                  525 WriteFile
+                  218 GetModuleHandleW
+                  367 MultiByteToWideChar
+                   D2 DeleteFiber
+                  511 WideCharToMultiByte
+                  279 GetSystemTimeAsFileTime
+                   6A ConvertFiberToThread
+                  3A7 QueryPerformanceCounter
+                  1C1 GetCurrentProcessId
+                  2BF GlobalMemoryStatus
+                  1DC GetEnvironmentVariableW
+                  1AC GetConsoleMode
+                  3B4 ReadConsoleA
+                  3BE ReadConsoleW
+                  43D SetConsoleMode
+                  473 SetLastError
+                  277 GetSystemTime
+                  4BD SystemTimeToFileTime
+                   EE EnterCriticalSection
+                  339 LeaveCriticalSection
+                   D1 DeleteCriticalSection
+                  2E3 InitializeCriticalSectionAndSpinCount
+                  4BC SwitchToThread
+                  4C5 TlsAlloc
+                  4C7 TlsGetValue
+                  4C8 TlsSetValue
+                  4C6 TlsFree
+                   EA EncodePointer
+                   CA DecodePointer
+                   64 CompareStringW
+                  32D LCMapStringW
+                  206 GetLocaleInfoW
+                  269 GetStringTypeW
+                  172 GetCPInfo
+                  4D3 UnhandledExceptionFilter
+                  4A5 SetUnhandledExceptionFilter
+                  1C0 GetCurrentProcess
+                  4C0 TerminateProcess
+                  304 IsProcessorFeaturePresent
+                  300 IsDebuggerPresent
+                  263 GetStartupInfoW
+                  1C5 GetCurrentThreadId
+                  2E7 InitializeSListHead
+                  418 RtlUnwind
+                  3B1 RaiseException
+                  2EE InterlockedFlushSList
+                  162 FreeLibrary
+                  33E LoadLibraryExW
+                  3C0 ReadFile
+                   8F CreateFileW
+                  19A GetConsoleCP
+                  467 SetFilePointerEx
+                  213 GetModuleFileNameA
+                  217 GetModuleHandleExW
+                  524 WriteConsoleW
+                  119 ExitProcess
+                  42D SetConsoleCtrlHandler
+                  168 GetACP
+                  2CB HeapAlloc
+                  2CF HeapFree
+                  1C8 GetDateFormatW
+                  297 GetTimeFormatW
+                  30C IsValidLocale
+                  29B GetUserDefaultLCID
+                  10F EnumSystemLocalesW
+                  157 FlushFileBuffers
+                  487 SetStdHandle
+                  453 SetEndOfFile
+                  298 GetTimeZoneInformation
+                  2D2 HeapReAlloc
+                  12E FindClose
+                  1FB GetFullPathNameW
+
+    USER32.dll
+              100FF244 Import Address Table
+              1015E3AC Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   A6 DestroyWindow
+                  215 MessageBoxW
+                  2DF ShowWindow
+                   62 CreateDialogParamA
+                  237 PostQuitMessage
+                  20E MessageBoxA
+                  168 GetProcessWindowStation
+                  18B GetUserObjectInformationW
+
+    SHELL32.dll
+              100FF234 Import Address Table
+              1015E39C Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                    6 CommandLineToArgvW
+                      Ordinal   165
+                   E0 SHGetSpecialFolderPathA
+
+    WS2_32.dll
+              100FF298 Import Address Table
+              1015E400 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal    16
+                      Ordinal   116
+                      Ordinal   112
+                      Ordinal    19
+                      Ordinal     3
+                      Ordinal   111
+
+    WINHTTP.dll
+              100FF268 Import Address Table
+              1015E3D0 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   12 WinHttpQueryDataAvailable
+                    8 WinHttpConnect
+                   1C WinHttpSetTimeouts
+                   17 WinHttpSendRequest
+                    7 WinHttpCloseHandle
+                   10 WinHttpOpenRequest
+                   15 WinHttpReadData
+                   16 WinHttpReceiveResponse
+                    F WinHttpOpen
+                    4 WinHttpAddRequestHeaders
+                   13 WinHttpQueryHeaders
+
+    CRYPT32.dll
+              100FF044 Import Address Table
+              1015E1AC Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   12 CertCloseStore
+                   2C CertEnumCertificatesInStore
+                   35 CertFindCertificateInStore
+                   25 CertDuplicateCertificateContext
+                   40 CertFreeCertificateContext
+                   46 CertGetCertificateContextProperty
+                   57 CertOpenStore
+
+    ADVAPI32.dll
+              100FF000 Import Address Table
+              1015E168 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   BE CryptEnumProvidersW
+                   C1 CryptGenRandom
+                   D4 CryptSignHashW
+                   B6 CryptDestroyHash
+                   B3 CryptCreateHash
+                   B4 CryptDecrypt
+                   BF CryptExportKey
+                   C7 CryptGetUserKey
+                   DB DeregisterEventSource
+                  283 RegisterEventSourceW
+                  28F ReportEventW
+                   B1 CryptAcquireContextW
+                   CB CryptReleaseContext
+                   B7 CryptDestroyKey
+                   CC CryptSetHashParam
+                   C6 CryptGetProvParam
+
+SECTION HEADER #3
+   .data name
+    C5F8 virtual size
+  160000 virtual address (10160000 to 1016C5F7)
+    8E00 size of raw data
+  15E200 file pointer to raw data (0015E200 to 00166FFF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+C0000040 flags
+         Initialized Data
+         Read Write
+
+SECTION HEADER #4
+   .rsrc name
+     3C8 virtual size
+  16D000 virtual address (1016D000 to 1016D3C7)
+     400 size of raw data
+  167000 file pointer to raw data (00167000 to 001673FF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+40000040 flags
+         Initialized Data
+         Read Only
+
+SECTION HEADER #5
+  .reloc name
+    D5D0 virtual size
+  16E000 virtual address (1016E000 to 1017B5CF)
+    D600 size of raw data
+  167400 file pointer to raw data (00167400 to 001749FF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+42000040 flags
+         Initialized Data
+         Discardable
+         Read Only
+
+  Summary
+
+        D000 .data
+       61000 .rdata
+        E000 .reloc
+        1000 .rsrc
+       FE000 .text
+=====CONTROLS.DLL=====  
+Microsoft (R) COFF/PE Dumper Version 12.00.40629.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file C:\Users\CrMar\Desktop\halo Online\controls\Controls.dll
+
+PE signature found
+
+File Type: DLL
+
+FILE HEADER VALUES
+             14C machine (x86)
+               5 number of sections
+        3F7CA315 time date stamp Thu Oct 02 16:13:41 2003
+               0 file pointer to symbol table
+               0 number of symbols
+              E0 size of optional header
+            210E characteristics
+                   Executable
+                   Line numbers stripped
+                   Symbols stripped
+                   32 bit word machine
+                   DLL
+
+OPTIONAL HEADER VALUES
+             10B magic # (PE32)
+            7.00 linker version
+           62000 size of code
+           1F000 size of initialized data
+               0 size of uninitialized data
+           4C67D entry point (1024C67D)
+            1000 base of code
+           63000 base of data
+        10200000 image base (10200000 to 10281FFF)
+            1000 section alignment
+            1000 file alignment
+            4.00 operating system version
+            0.00 image version
+            4.00 subsystem version
+               0 Win32 version
+           82000 size of image
+            1000 size of headers
+               0 checksum
+               2 subsystem (Windows GUI)
+               0 DLL characteristics
+          100000 size of stack reserve
+            1000 size of stack commit
+          100000 size of heap reserve
+            1000 size of heap commit
+               0 loader flags
+              10 number of directories
+           72280 [      48] RVA [size] of Export Directory
+           716B4 [      50] RVA [size] of Import Directory
+           7A000 [     410] RVA [size] of Resource Directory
+               0 [       0] RVA [size] of Exception Directory
+               0 [       0] RVA [size] of Certificates Directory
+           7B000 [    58A4] RVA [size] of Base Relocation Directory
+           631B0 [      1C] RVA [size] of Debug Directory
+               0 [       0] RVA [size] of Architecture Directory
+               0 [       0] RVA [size] of Global Pointer Directory
+               0 [       0] RVA [size] of Thread Storage Directory
+               0 [       0] RVA [size] of Load Configuration Directory
+               0 [       0] RVA [size] of Bound Import Directory
+           63000 [     1A4] RVA [size] of Import Address Table Directory
+               0 [       0] RVA [size] of Delay Import Directory
+               0 [       0] RVA [size] of COM Descriptor Directory
+               0 [       0] RVA [size] of Reserved Directory
+
+
+SECTION HEADER #1
+   .text name
+   61B9A virtual size
+    1000 virtual address (10201000 to 10262B99)
+   62000 size of raw data
+    1000 file pointer to raw data (00001000 to 00062FFF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+60000020 flags
+         Code
+         Execute Read
+
+SECTION HEADER #2
+  .rdata name
+    F2C8 virtual size
+   63000 virtual address (10263000 to 102722C7)
+   10000 size of raw data
+   63000 file pointer to raw data (00063000 to 00072FFF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+40000040 flags
+         Initialized Data
+         Read Only
+
+  Debug Directories
+
+        Time Type       Size      RVA  Pointer
+    -------- ------ -------- -------- --------
+    3F7CA315 cv           78 0006C3D0    6C3D0    Format: RSDS, {E9DA1DCC-1942-4864-BF3C-DFA7F0125EE2}, 1, c:\Documents and Settings\v-sbshik\My Documents\work\KeystoneHalo\Controls\Release\Controls.pdb
+
+  Section contains the following exports for Controls.dll
+
+    00000000 characteristics
+    3F7CA315 time date stamp Thu Oct 02 16:13:41 2003
+        0.00 version
+           1 ordinal base
+           1 number of functions
+           1 number of names
+
+    ordinal hint RVA      name
+
+          1    0 00003600 Register
+
+  Section contains the following imports:
+
+    KERNEL32.dll
+              10263000 Import Address Table
+              10271704 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                  203 InitializeCriticalSectionAndSpinCount
+                   76 DeleteCriticalSection
+                  22D LeaveCriticalSection
+                  33E TryEnterCriticalSection
+                  269 OutputDebugStringW
+                   8B EnterCriticalSection
+                  15A GetLastError
+                   4A CreateFileA
+                  376 WriteFile
+                  1C8 GetVersionExA
+                   EB GetACP
+                  185 GetPrivateProfileStringA
+                  39E lstrlenA
+                  165 GetModuleFileNameA
+                  167 GetModuleHandleA
+                  251 MultiByteToWideChar
+                  216 IsDBCSLeadByteEx
+                   F1 GetCPInfo
+                  15D GetLocaleInfoA
+                  1BE GetTickCount
+                  1C3 GetUserDefaultLangID
+                  369 WideCharToMultiByte
+                   F3 GetCPInfoExW
+                  1C9 GetVersionExW
+                   33 CompareStringW
+                   32 CompareStringA
+                  15E GetLocaleInfoW
+                  2C8 SetConsoleCtrlHandler
+                  1C1 GetTimeZoneInformation
+                  22E LoadLibraryA
+                  202 InitializeCriticalSection
+                  35D VirtualQuery
+                  1A8 GetSystemInfo
+                  35B VirtualProtect
+                  17C GetOEMCP
+                  342 UnhandledExceptionFilter
+                  20E IsBadCodePtr
+                  211 IsBadReadPtr
+                  141 GetEnvironmentStringsW
+                   E4 FreeEnvironmentStringsW
+                  13F GetEnvironmentStrings
+                   E3 FreeEnvironmentStringsA
+                  19C GetStartupInfoA
+                  2B1 RtlUnwind
+                  283 RaiseException
+                   AB ExitProcess
+                  1F9 HeapReAlloc
+                  1EF HeapAlloc
+                  132 GetCurrentThreadId
+                  339 TlsSetValue
+                   FD GetCommandLineA
+                  337 TlsFree
+                  2FE SetLastError
+                  338 TlsGetValue
+                  131 GetCurrentThread
+                  336 TlsAlloc
+                  220 LCMapStringA
+                  221 LCMapStringW
+                  1F5 HeapFree
+                  189 GetProcAddress
+                  31D SetUnhandledExceptionFilter
+                   B3 FatalAppExitA
+                  27E QueryPerformanceCounter
+                  130 GetCurrentProcessId
+                  1AC GetSystemTimeAsFileTime
+                  1BF GetTimeFormatA
+                  133 GetDateFormatA
+                  1C2 GetUserDefaultLCID
+                   A1 EnumSystemLocalesA
+                  21D IsValidLocale
+                  21B IsValidCodePage
+                  19F GetStringTypeA
+                  1A2 GetStringTypeW
+                  331 TerminateProcess
+                  12F GetCurrentProcess
+                  1FB HeapSize
+                  1F3 HeapDestroy
+                  1F1 HeapCreate
+                  358 VirtualFree
+                  355 VirtualAlloc
+                  214 IsBadWritePtr
+                  2FA SetHandleCount
+                  19E GetStdHandle
+                  150 GetFileType
+                  2E9 SetEnvironmentVariableA
+
+    USER32.dll
+              10263158 Import Address Table
+              1027185C Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                  122 GetKeyboardLayout
+                   2B CharNextExA
+                  2D8 wsprintfA
+
+    ksimeui.dll
+              10263168 Import Address Table
+              1027186C Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                    A ?Clean@CKeystoneIMEUI@@QAEXXZ
+                   21 ?IsMainWindowUnicode@CKeystoneIMEUI@@SAHXZ
+                   29 ?SetImeUiCallbacks@CKeystoneIMEUI@@QAEXPAUIKeystoneRenderingEngine@@PAUIKeystoneWindow@@PAUIKeystoneControl@@@Z
+                   2C ?SetScreenDimension@CKeystoneIMEUI@@QAEXKK@Z
+                   11 ?FinalizeString@CKeystoneIMEUI@@SAXH@Z
+                    C ?CreateImeUiIndicatorFont@CKeystoneIMEUI@@QAEXPAUIKeystoneDocument@@PAUIKeystoneResourceEngine@@PAUIKeystoneResourceFont@@KPAUtagRECT@@3@Z
+                   10 ?EnableIme@CKeystoneIMEUI@@QAEXH@Z
+                   2E ?SetTextViewport@CKeystoneIMEUI@@QAEXAAUtagRECT@@@Z
+                    2 ??0CKeystoneIMEUI@@QAE@XZ
+                    6 ??1CKeystoneIMEUI@@QAE@XZ
+                   12 ?GetCaretStatus@CKeystoneIMEUI@@QAEHXZ
+                   23 ?RenderUI@CKeystoneIMEUI@@QAEXHH@Z
+                   25 ?SetCaretPosition@CKeystoneIMEUI@@QAEXII@Z
+                    B ?CreateImeUiFont@CKeystoneIMEUI@@QAEXPAUIKeystoneDocument@@PAUIKeystoneResourceEngine@@PAUIKeystoneResourceFont@@KPAUtagRECT@@3@Z
+
+SECTION HEADER #3
+   .data name
+    6784 virtual size
+   73000 virtual address (10273000 to 10279783)
+    2000 size of raw data
+   73000 file pointer to raw data (00073000 to 00074FFF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+C0000040 flags
+         Initialized Data
+         Read Write
+
+SECTION HEADER #4
+   .rsrc name
+     410 virtual size
+   7A000 virtual address (1027A000 to 1027A40F)
+    1000 size of raw data
+   75000 file pointer to raw data (00075000 to 00075FFF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+40000040 flags
+         Initialized Data
+         Read Only
+
+SECTION HEADER #5
+  .reloc name
+    6326 virtual size
+   7B000 virtual address (1027B000 to 10281325)
+    7000 size of raw data
+   76000 file pointer to raw data (00076000 to 0007CFFF)
+       0 file pointer to relocation table
+       0 file pointer to line numbers
+       0 number of relocations
+       0 number of line numbers
+42000040 flags
+         Initialized Data
+         Discardable
+         Read Only
+
+  Summary
+
+        7000 .data
+       10000 .rdata
+        7000 .reloc
+        1000 .rsrc
+       62000 .text

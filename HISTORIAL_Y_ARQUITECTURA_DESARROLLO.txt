@@ -1,0 +1,183 @@
+================================================================================
+HISTORIAL Y ARQUITECTURA DE DESARROLLO — OpenSauce Enhanced / OpenCE bots
+================================================================================
+Halo Custom Edition 1.0.10.621 · Win32 / Release / v120 · dinput8.dll
+Complemento de AGENTS.md (bitácora completa §1-§160A) e INVESTIGACION_MASTER.md.
+
+--------------------------------------------------------------------------------
+0. PRINCIPIOS DE ARQUITECTURA (inmutables)
+--------------------------------------------------------------------------------
+* El módulo OpenCE vive en OpenSauce\shared\Include\OpenCE\bots\ y se compila
+  mediante OpenCE_Bots.props / OpenCE_Net.props (una línea de import cada uno en
+  Halo1_CE.vcxproj). Es aditivo y reversible: al quitar los imports compilation
+  vuelve al OpenSauce base.
+* Nada de lógica del motor ni offsets existentes se modifican: solo hooks nuevos,
+  trampolines restaurables en Dispose(), props, includes y módulos nuevos.
+* Los datums de CE 1.10 NO son ABI-compatibles con OpenCE: todo se traduce campo
+  a campo a espejos con #pragma pack(push,8) (opence_bots_types.h) y se audita en
+  compilación (opence_bots_layout_audit.c). Nunca se copian bloques de memoria.
+* /Zp1 del motor vs /Zp8 de las fuentes OpenCE: OpenCE_Bots.props fija
+  StructMemberAlignment=Default en esas unidades.
+* El jugador humano (local_player_index >= 0) jamás recibe control, meta ni
+  efecto de bot; las guardas C++ (LocalPlayer, ResolveBotUnit, IsBotPlayer) y Lua
+  (p.human, human_unit) se replican en todos los caminos.
+* archivos protegidos: opence_bots_donor.cpp, opence_bots_net.cpp y
+  opence_bots_ballistics.hpp quedan intactos desde la fase 3; bots\donor_maps\ no
+  se toca y la inyección runtime de .yelo está desactivada por defecto (§141).
+
+--------------------------------------------------------------------------------
+1. FASES 1-5 (resumen)
+--------------------------------------------------------------------------------
+2A-2F  Compilación limpia; módulo aislado; puente de datums; pathfinder A* sobre
+       collision_bsp; bots creados en roster/servidor y controlados con unit_control
+       (0x566EB0) antes de units_update (ret 0x477127 / 0x47755B).
+2G-2K  Slots de máquina con conexión loopback del host; equipos FFA por slot;
+       guardas de efecto de daño HUD; límite de 15 bots.
+3b-3w  Netcode retail: msg 23 real 0x4E4FC0; loopback del host saltado limpiando
+       el bit joined; machine_index == posición del slot; roster oculto durante
+       el join; guards de s_action_queue poison -1; respawn tras el alta.
+4A-4F  Capa de mapa/waypoints, recogida, vehículos, strafe orgánico, Lua 5.4.6
+       (F9, callbacks, scripts [OFF]), menú F8, caché de path por bot (15 ticks).
+5/§145-155  Campaña local, players.max_datum→16, control directo del s_unit_datum,
+       borrado atómico de biped, actively_controlled, LOS 0xC2AD con memoria
+       45 ticks, fuego amigo 1,15 u, anti-barrancos con normal z>=0,62, repulsión
+       <1,35 u, evasión de granadas, melee, calor/carga/cadencia del arma y
+       leading desde weap→proj con altura de ojos real del bipd.
+
+--------------------------------------------------------------------------------
+2. CRÓNICA DE CRASHES Y FIXES DEL MOTOR (§156-§160A)
+--------------------------------------------------------------------------------
+§156  Puente C++→Lua 5.4.6: tabla `opence` (raycast sólido, entidades, navegación,
+      Forge), sensor volumétrico cada 3 ticks y auto_nav_forge.lua.
+§157  Hard gate anti-jugador-local en el sensor; nombres de mapa cortos; F8
+      Respawn/Loadout; Apply Loadout Now.
+§158  Forge F6 (paleta, transformación, .fmap, store Lua forge_core.lua, matriz
+      de rotación de core.lua:155-182 hacia forward +0x74 / up +0x80).
+§158B 0x4D7E86 al cargar bloodgulch: IsCampaign() falsamente true en carga →
+      Map::IsMapLoaded() y detección por cache_header.cache_type.
+§158C 0x4FBD24 en carga: el mod no toca nada hasta el primer tick real;
+      MapIsStillLoading() corta Update/UpdateForServer/UpdateForClient.
+§158D 0x4FBD24 en InitializeForNewMap: Forge/Lua diferidos; trazas init 1/8..8/8.
+§158E 0x4FBD24 en el primer tick de partida: objeto b40/bloodgulch con animation
+      +0xCC a relleno 0xCA; gracia de 5 ticks y reparación de handles inválidos.
+§158F 0x4D7E86 en tick +5: caja negra opence_crash_hunt.log; reparación salta
+      bipedos (su update no tolera NONE).
+§158G 0x4FBD24 con base_address=0: reparación en 60 ticks y trazas D1/D2/D3.
+§158H-158I  Sondas de integridad D0a..D0d; ForgeTickWorld se vuelve inerte sin
+      g_forge_active y limpia g_forge_enemy_units al cambiar de mapa.
+§158J-158K  Menú F6 estable (count recalculado, filas inicializadas) y crash 0x4F94F8
+      en Redo por object_delete sobre handles muertos → validación de objetos vivos.
+§158L-158M  auto_nav_forge.lua no pilota al humano; Reload limitado; MAP_KEY
+      perezoso; equipos restaurados con set_bot_team(i,-1).
+§158N  Paso 0 del puente Lua: map_ready(), parent/definition en get_entities(),
+      get_weapon_info, get_inventory, equip_weapon, drop_weapon.
+§158O  Scripts maestros Lua con dispatcher único y cadena cooperativa; crash
+      0x4BC3E por lua_resume(nresults=nullptr) corregido.
+§158P-158Q  Slots unificados, think overrides en campaña, sidearm, los_clear,
+      sensor/nav en MP; firing spots y leash en 3_forge_tactics_master.lua.
+
+§159A  0x4FA442 (mov ecx,[ecx+11Ch]) al borrar un bot armado: object_delete(unit)
+       dejaba armas con parent_object_index colgando. SafeDeleteBotUnit y
+       SweepZombieBotBipeds (unit_kill, sin tocar IA nativa).
+§159B  0x4F49AE (mov eax,[eax+11Ch]) con spawn en (0,0,0): validación de ancla,
+       coordenadas finitas y reintento +15 ticks.
+§159C  0x4FAB52 (cmp [edx+14h],edi): object_detach + object_delete por arma;
+       nunca escribir parent_object_index a mano.
+§159D  FireGateClear: gatillo solo con enemigo vivo de otro equipo, forward
+       alineado (dot>=0.95) y humano fuera del cono; rayo de nav desde z+1.5.
+§159E  Ledge check permanente; poda de nodos del abismo; hold-off de disparo.
+§159F  FPS tras muerte/revert: EnsureCampaignBots sale sin unidad viva; spawn
+       escalonado 8 ticks; navmesh muestreado solo desde el humano.
+§159G  0x4F9F7A al Continue: WorldReady()/warmup de 45 ticks; ninguna lectura
+       del mundo con el savegame a medio restaurar.
+§159H  0x4F9F7A al expirar warmup: barrido con unit_kill y validación de datos.
+§159I  Reset de temporizadores de spawn en checkpoint/revert.
+§159J  Vía B bloque 1: FOV, fps_cap y comandos de consola, sin hooks nuevos.
+§159K  Vía B bloque 2: interpolación de cámara (dos buffers, mezcla por tick).
+§159L  Interpolación del viewmodel FP (s_first_person_weapon.node_matrices +0x108C,
+       64 matrices) y z_fighting data-only (z_near 0.01171875 / 0.0312585).
+§159M  LOD máximo por DebugOptions()->debug_model_lod; chimera_lod/status.
+§159N  player_info/tp y chimera_prefs.cfg (fov, fps_cap, interpolate,
+       render_fixes, lod) persistidos y recargados en Initialize().
+§159O  0x4C5527 con pasajero en Warthog: UnitWorldPosition() sube por
+       parent_object_index hasta el objeto raíz; object_detach al retirar.
+§159P  0x4F49AE con conductor y 6 bots: correa/formación con posición mundial;
+       bot montado = control omitido; sin competencia por el vehículo del humano.
+§159Q  0x4C5527 alejándose en vehículo: rescate suspendido; ancla >=5 u del
+       Warthog; sin lecturas de coordenadas de asiento.
+§159R  chimera_render_fixes como bitmask (1 z_near, 2 sensor, 4 HUD).
+§159S  Bots caminando a (0,0,0): todas las lecturas de human_unit->object.position
+       en CampaignControlTick pasan a human_world (30 líneas).
+§159T  Sprint horizontal de escolta: transitional_velocity.i/j ×1.7 (tope 11 u/s)
+       en vehículo, ×1.25 (tope 8 u/s) a pie >8 u; Z nunca se toca.
+§158Y  nav_cache vacío: Save Nav no sobreescribe grafo bueno con VM vacía; merge
+       con nodes[next_id]/edges[next_id]; dirty en weight; auto-save 60 ticks.
+§158U/159U-V  Conmutador .yelo vs .map: IsYeloOrShaderExtActive() y bloque de
+       sampler DX9 solo en RETAIL-MAP (Get*/Set* y restauración en orden inverso).
+§159W-159Y  Bajar bots desde F8: SetBotCount solo escribe m_count; retirada
+       escalonada por tick con unit_kill puro (fin de 0x4F9F7A).
+§159Z  Limpieza diferida: g_pending_destroy[64], object_destroy a +2 ticks y
+       garbage_collect_now al llegar a 0.
+§160A  SweepZombieBotBipeds corre también con bots activos tras revert: solo
+       player_index==NONE && actor_index==NONE, excluyendo g_campaign_bot_units.
+
+--------------------------------------------------------------------------------
+3. SISTEMA DE BOTS E IA DE ESCENARIO
+--------------------------------------------------------------------------------
+* Cerebro OpenCE (bots.c/bots_combat.c) corre una vez por tick; las acciones se
+  traducen a s_unit_control_data y se entregan con unit_control antes de
+  units_update. En campaña no hay player_datum para cada bot: CampaignControlTick
+  es el dueño del control y respeta montura/Forge Mode/WorldReady.
+* White list de bípedos (cyborg/spartan/elite), armas valoradas por nombre,
+  leading desde weapon.triggers[0].projectile → initial_velocity, eyes = tag
+  standing/crouching, y fuego amigo con FireGateClear + humano fuera del corredor.
+* IA de escenario: los Covenant/Flood se recolectan con opence_bots_collect_hostiles
+  (biped/vehicle vivos, actor/equipo hostil) y se convierten en espejos de jugador
+  sintéticos después de los reales para que bots_find_target los vea.
+* Firing positions / move positions: en CE 1.10 el tag los expone como
+  s_encounter_definition.firing_positions (s_firing_position, 0x18) pero s_scenario
+  de BlamLib padea la sección AI; no se lee para no romper game_time_get. Se
+  sustituyen por firing spots aprendidos en Lua (posición estable 15 ticks) y por
+  el pathfinder BSP vivo (Map::PathStepForBot, caché 15 ticks).
+* Movimiento: formación en anillo, vanguardia/flancos/retaguardia, leash 22-45 u,
+  rescate detrás del humano, repulsión <1,35 u, strafe orgánico por skill y
+  evasión de paredes con tres rayos y normal z>=0,62. Sprint solo X/Y.
+
+--------------------------------------------------------------------------------
+4. NAVMESH Y LUA 5.4.6
+--------------------------------------------------------------------------------
+* VM embebida con 32 .c de Lua 5.4.6 (exentos lua.c/luac.c), /Gz y
+  StructMemberAlignment=Default. Scripts descubiertos en <exe>\bots\scripts y
+  forge_scripts; nuevos arrancan [OFF].
+* Callbacks globales: on_map_load, on_tick, on_bot_think, on_disable, más
+  opence_nav_save / opence_forge_export / opence_forge_import. Cuatro maestros
+  con un único dispatcher (guard) evitan colisiones; cadena cooperativa adopta
+  el on_tick ajeno en vez de pisarlo.
+* auto_nav_forge.lua: muestreo desde el humano (z+1.2, 4 rayos N/S/E/O), nodos
+  cada 2,5 u, aristas <=4,5 u con LOS, Dijkstra 512 expansiones, poda de la
+  componente mayor y persistencia en nav_cache\<mapa>.lua (MAX_NODES=350).
+* Guardas: MapReady()/WorldReady(), humano vivo, exclusiones por handle y slot,
+  cooldowns por slot (sprint 180, pickup 300, vehicles 300, respawn 90...).
+
+--------------------------------------------------------------------------------
+5. COMPATIBILIDAD CHIMERA (§159J-§160A)
+--------------------------------------------------------------------------------
+* Convivencia directa descartada: Chimera usa strings.dll y 606 signatures;
+  conflictos críticos en 0x4C9A63 (consola), 0x445257 (memoria de tags),
+  0x4423EF (resolve de tags), 0x51B960/0x519751 (EndScene/Reset).
+* Vía B: todo se traduce a datos/hooks aditivos de OpenSauce. No se copia
+  ninguna dirección ni write_jmp_call de Chimera.
+* Interruptores: fov, fps_cap, interpolate, chimera_render_fixes (bitmask),
+  chimera_lod, chimera_status; persistencia en bots\chimera_prefs.cfg.
+
+--------------------------------------------------------------------------------
+6. VERIFICACIÓN Y DESPLIEGUE
+--------------------------------------------------------------------------------
+* Compilación: cmd /c "build_win32.cmd ""OpenSauce\OpenSauce_Pc.sln"" Release Win32"
+  → 0 errores (logs build_159*_release.log, build_160a_release.log).
+* dinput8.dll es hard link del artefacto bin\Release\Win32\Halo1_CE\dinput8.dll:
+  cada build sustituye el DLL desplegado en C:\HALOCE\dinput8.dll.
+* Última build registrada: §160A SHA-256
+  FCD9BDB286E33A617A434C09E85217D160055DDFF214577B749943B81BC08B14.
+* No se ejecuta el juego ni se toman capturas desde el agente: la prueba final
+  corresponde al usuario (ver listas de "Qué buscar en runtime" en AGENTS.md).

@@ -1,0 +1,6177 @@
+!This program cannot be run in DOS mode.
+gRich?
+.text
+`.rdata
+@.data
+.yelo
+.rsrc
+@.reloc
+D$8$%
+D$ \%
+D$8|$
+D$8($
+D$ `$
+D$8,#
+D$ d#
+D$8h&
+D$ L&
+D$8,'
+D$ d'
+D$8`+
+D$ D+
+D$8d*
+D$ H*
+D$8h)
+D$ L)
+D$8l(
+D$ P(
+D$8T1
+D$ 81
+D$8X0
+D$ <0
+D$8\/
+D$ @/
+D$ 0>
+D$8P=
+D$ 4=
+D$8T<
+D$ 8<
+D$8X;
+D$ <;
+D$8\:
+D$ @:
+D$8`9
+D$ D9
+D$8d8
+D$ H8
+D$8h7
+D$ L7
+D$8l6
+D$ P6
+D$8p5
+D$ T5
+D$8t4
+D$8 4
+D$ X4
+D$8x3
+D$8$3
+D$ \3
+D$8|2
+D$8(2
+D$ `2
+D$8d?
+D$8,?
+D$ H?
+D$8L>
+D$ h>
+D$8|@
+D$8(@
+D$ `@
+D$8tB
+D$8 B
+D$ XB
+D$8xA
+D$8$A
+D$ \A
+j4h\T
+t}HtMHt;
+uNh$:
+u4hL:
+u%h4:
+9:t"@
+9\$xu
+D$<9D$x
+ejboPW
+ejboPQ
+/D$0vm
+hcamPQ
+$VhT;
+xyf;E
+D$,SP
+_^[Y]
+t#j\j
+B ;G 
+retif
+retif
+f9FDuW9^TuR
+retif
+G ;A t
+u`9OTu[
+F`_^[
+w!+~X
+9O@u<
+/FHs8
+tEHt8HtO
+D$<u_9FTuZ
+L$d_^3
+Fh;FX}
+A$;F`u
+PVhx<
+D$pSVW
+D$(jPj
+~D$ f
+~D$ u'
+D$8+F
+L$|_^[3
+QPhx=
+retif
+f;C }b3
+SVWu5
+D$PSVW
+G<_^[
+PQSVW
+PQSVW
+PQSVW
+t>hh@
+t2<?u
+t4<?u
+GdPSVh0D
+GdPVhxD
+ah'$O
+D$4VW
+L$<_^3
+usj`j
+QPhhI
+D$DVW
+uUh@K
+uFhHK
+u7hPK
+u(hXK
+udhT:
+uFh$:
+u(hL:
+paewV
+VWh`M
+DjZWVh
+tiQSPVh8P
+|iWQVh
+|$Df;K 
+VQh@Q
+|$TVWh
+B 9C t
+L$|_^[3
+Cf;C 
+SVhHR
+WVhhS
+|'PRQh(T
+PWh`X
+PWVh(X
+PWh`X
+SVWu5
+hVWj@
+u"hXY
+u&RhdY
+$Ph`Z
+$Whx[
+PWh8]
+PWh8]
+$Whp]
+SVWu7
+9t$8tX
+PRh0_
+8D$0W
+L$L_^3
+@ PQhha
+PWh`b
+f;C }N3
+AdPVh
+|$$f;A 
+F ;G 
+t$,Ph
+D$0CP
+PWhhe
+f;A }N3
+T$$f;F 
+/D$ v
+L$,tG
+L$\_^3
+SVWum
+q<9A<
+F)+F%
+\L$(f
+F)+F%
+D$<;D$@
+9^<~V3
+9^H~Y3
+9^T~>3
+sN+1W
+sT+1S
+sN+1W
+gfffW
+PQSVW
+G4f90t
+5reti9F
+sHMSW
+sHM+M
+t3;;u$
+paewPV
+hcamt)
+ejbou
+hcamPV
+tinut
+tinuPV
+t3;:u$
+VW=eff
+t;Ht,Ht
+D$DPf
+tc;=d
+w%s(+
+sq+5P
+x'f;V }!
+D$pS3
+L$(VW
+J"9H$
+8\$cu
+um8D$bu 8D$
+f;\$\~Z
+/D$0v
+f;L$\
+/D$0v
+F(_^[
+L$ 9L$
+L$4wi
+L$L_^
+t)jP+
+QPRVj
+PPPPj
+t$4h`m
+,|$$+
+,D$$PV
+,|$$+
+,D$ WPV
+j&hXo
+jDjHV
+PSjHV
+t:h4p
+twhpd
+tQhhd
+hcam^
+dpib^
+ihev^
+piqe^
+necs^
+paew^
+xzf;q }t
+xpf;q }j
+x.f;r }(
+D$LPW
+D$LPhx
+D$ PV
+u&h s
+_^[Y]
+xG;5|
+tdHt7Hu*
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+SWhlu
+RPhhw
+ui9K$r
+u'9V$r
+D$$QP
+y%9F$r 
+0_^Y]
+VWhpz
+WDhhz
+W@hpz
+VWhpz
+VWhpz
+G0;3}
+G4_^Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+tTHtQ
+t0Ht-
+_^[Y]
+_^[Y]
+_^[Y]
+G4_^[
+G4_^[
+tF<ftB
+L$$_^[3
+\$$+^
+F\t)j
+YD;3|:
+PV+Q4
+D$@SVW
+tMJt$
+Od_^[]
+)^`_^[
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+_^[Y]
+uy8GOut
+9~$rj
+9~ ~)3
+_O_^[
+t0<bt
+t$$Vj
+_^[Y]
+uR8GOuM
+L$$_^[3
+O<_^[)A
+D$8tr
+D$8tr
+L$ SQ
+ 9G$r
+u$8GOu
+u38FOu.
+u.PPS
+L$ ;L$
+uCSWh
+ 9F$r
+D$89D$(t
+9G$r/
+t$ h<
+?%t+;T$$r
+T$(BG
+D$(SV
+t>RPSW
+B0SVW
+GH;3}
++F(@=
++F(_^H[
+Q3SVW
+G<;3}
+F3_^H[
+_^[Y]
+_^[Y]
+_^[Y]
+^4^[]
+A0SVW
+G8;3}
+A0SVW
+D$0Pf
+F _^Y
+F _^Y
+9D$ |
+[tE=#
+VWhpz
+S4_^[
+{t-=$
+Y0VW3
+C4_^[
+{0hpz
+T$<Ph
+T$LPh
++A(@=
+D$(Ht
+T$<Ph
+H`_^[
+F4_^[
+uM8GOuH
+;F |j
+D$09D$ t
+D$09D$ t
+D$09D$ t
+D$09D$ t
+<%t"<.t/<[t
+<%t"<.t/<[t
+G;D$,s
+t2;|$,t,
+<Au&3
+>%t.;T$Lr
+T$PBF
+>%u.;T$Lr
+T$PBF
+|$$dr
+T$P;t$<
+~4N;L$dr
+;L$dr
+L$hKu
+L$h;L$dr
++;L$dr
+ t +N
+D$8WP
+ul8GOug
+_^[Y]
+_^[Y]
+;|$ s9
+;|$ r
+;D$ v
+D$@9D$0t
+ 9F$r
+ 9F$r
+t/+D$
+;|$ r
+D$09D$ t
+t7SVRP
+QSVW3
+D$pSV
+D$`ht
+D$`ht
+|$D;|$8
+L$|_^[3
+D$4hT
+tw;p4u
+T$(#A
+;L$(s
+T$(#A
+#|$8#T$$
+3|$83T$$
+~L$Xf
+~L$pf
+RPWQj@
+t^VWf
+ug9F^u1
+VV+Fb
+Fb;F^|
+tD=4'
+t==L'
+Fb;F^|
+HZ+H^
+CZ+C^
+CZ+C^;E
+x3;5T
+x.;5T
+xH;=T
+x+;5T
+Cb;C^u
+Fb;F^u
+Fb;F^|h
+Fb;F^|$W
+Cb;C^}
+Fb;F^}]
+Fb;F^}
+<:u(FV
+9G"^[
+t1=4'
+t*=L'
+Fb;F^}#
+Fb;F^
+Fb;F^|l
+v.WPS
+FN_^[
+t3;;u$
+D$ SVW
+PQSVW
+PD_^]
+6;w4u
+6;p4u
+6;p4u
+~D^_]
+PP_^]
+6;w4u
+6;w4u
+6;s4u
+9_LtG
+6;w4u
+6;s4u
+6;w4u
+6;p4u
+6;w4u
+D$8SVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+P _^[]
+W(_^[
+R(_^[
+D$TVW
+t&9~Lt!
+PQSVW
+;s4t8W
+t3;3u$
+W0_^[]
+G,+L$
+L$$^[3
+D$dVW
+Wp_^[
+D$8SVW
+PQSVW
+D$(SVW
+D$HSVW
+D$HVP
+D$pSVW
+W\_^[]
+WX_^[]
+W`_^[]
+6;p4u
+Wt_^[]
+RD_^[]
+D$HSVW
+CD$(3
+<y uI
+L$(Pj
+CD$(3
+L$(Pj
+9D$ ~e
+CD$(3
+CD$(3
+D$0;t$ u
+;t$ u
+D$09D$D~
+D$hPW
+D$`+F
+CD$P3
++D$8f
+D$LVW
+D$LVW
+F(^[]
+Wp_^[
+9X u 
+D$XSVW
+t-V9X u 
+0SVWh
+D$8SVW
+!;F$u
+sN+1W
+PQSVW
+H`QPS
+usSVW
+D$lVW
+t!hpw
+PQRVf
+^ZYX]
+_ZYX]
+_ZY[]
+D$0SVW
+5reti
+5reti
+5reti
+5reti
+5reti
+5reti
+5reti
+5reti
+5reti
+5reti
+5reti
+BBf;A
+rrQhx
+j0hD~
+usSVW
+D$lVW
+D$8SVW
+9daehu
+QVWj0
+sN+1W
+t3;;u$
+t3;;u$
+D$(SVW
+sN+1W
+PQSVW
+D$xSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+D$ SVW
+D$4VW
+D$4VW
+D$ SVW
+D$ SVW
+D$LVW
+D$LVW
+D$4VW
+D$TVW
+D$ SVW
+D$ SVW
+D$LVW
+D$LVW
+D$4VW
+D$TVW
+D$ SVW
+D$LVW
+D$4VW
+D$4VW
+D$4VW
+D$LVW
+D$LVW
+D$4VW
+D$LVW
+D$LVW
+D$4VW
+D$LVW
+D$LVW
+D$4VW
+D$hSVW
+D$ SVW
+D$ SVW
+D$ SVW
+D$ SVW
+D$ SVW
+D$ SVW
+R(_^]
+R(_^]
+PQSVW
+oD$ f
+oD$0j
+oD$0j
+RP_^[
+R(_^[
+R(_^[
+R(_^[
+R(_^[
+R(_^[
+R(_^[
+oD$0j
+D$@SVW
+G,VhD
+G,VhD
+w0_^]
+YG j8j
+t$(h 
+L$4_^3
+D$4VW
+L$<_^3
+G,VhD
+L$0Qj
+L$D_^3
+++++++
++++++
++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++
+ !"#$%&'(++++++++++++++++++++)*
+:C,tA
+:C-t>
+:C.t>
+C._^[
+thHtCHu;
+D$4Ph0w
+D$4Ph
+D$lVW
+D$\tS
+x0;=T
+x*;=T
+@9A|u
+PQSVW
+PQSVW
+PQSVW
+PVhxV
+sd;sht}
+PQSVW
+PQSVW
+x0;=T
+D$0SVW
+CT$,3
+SVWhx
+tGHt=H
+Ht-Ht
+tEHtdH
+D$lVW
+D$,,W
+D$DdW
+D$,QPSV
+W92tl
+N<+N8
+O<+O8
+D$lVW
+D$T0^
+D$$L^
+D$(SVW
+PQSVW
+,tLHtOHt5
+j)hD`
+j$h|`
+t)WQj
+G PVhHa
+w6h8a
+D$@SVW
+CD$8Ph|>
+usSVW
+D$lVW
+D$\Db
+D$,`b
+D$D|b
+;3tEW
+tR;t$
+9daehu
+D$dVW
+D$lVW
+usSVW
+D$lVW
+G$_^]
+8daehu
+toofu
+8daehu
+toofu
+gppsW
+u@f9Z
+9t$ vm
+T$(RPW
+F;t$ r
+Px_^[
+D$lVW
+D$D i
+D$lVW
+FH_^[]
+f9P u
+tmHtJHt
+tRHt8Ht
+L$$_^[3
+f3Fpf
+~FSV3
+~BSV3
+9X0~'VW3
+;B0}N
+;B0}N
+f;G.siSV3
+f;G*s
+f;G2sF3
+f;G:s,3
+cpfeW
+gphst
+gphsuf
+f;F.s
+f;F6s03
+f;F>sg3
+f;G>s
+f;G6sw3
+G6_^[
+f;N.so3
+f;H.sNSV3
+f;G6s!3
+f;G>sS3
+f;A>s*VW3
+f;G>s:3
+Wf;F.sI3
+f;F6sA3
+f;F>s-3
+D$lVW
+D$\Ll
+D$,hl
+QRj W
+FPj P
+@;{l|
+0;p4|
+f3G f
+f3G f
+f1G _^[
+N4j Qj P
+j Pj V
+SQj P
+F)_^[
+F(_^[
+F4_^[
+f3GJf
+f1GJ_^[
+CT_^[
+PQSVW
+PQSVW
+D$pSVW
+D$lVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+QVWh0e)
+D$lVW
+D$,,u
+D$Ddu
+L$L^[3
+SVWu7
+usSVW
+tYhhx
+t0h(y
+t"hXz
+t"hLz
+u hP{
+PQSVW
+PQSVW
+t =(\
+PQSVW
+\_^[t
+0_^[]
+tNHt2Ht
+;A ue
+FHPRW
+J(QWP
+Hu<Pj
+sN+1W
+^f;Q4u
+f;Q6u
+u.hxx
+j0hD~
+8torpu
+PQSVW
+PQSVW
+PQSVW
+>_uSSW
+<0rm<9wi
+F=_^]
+PQSVW
+O F;1r
+te<>tf
+ty<'u
+VhP{*
+oleyuMf
+;F uM
+Ht<HuV
+K(QVP
+;Q@}X
+/CLwJ
+/CPw7
+tKHt-Hu!
+C@j@P
+D$<SW
+D$(SVW
+|$0 s4Wj
+D$(SVW
+CT$ P
+CD$$P
+CL$ +
+L$ Pj
+Ct$ +
+D$ SVW
+<!ty<?t
+<DtK<[
+Auw8G
+PQSVW
+8>uY@
+8/tMV
+PQSVW
+t.WQP
+uXj=h
+PQSVW
+;_^[]
+PQSVW
+PQSVW
+sT+1S
+QVWj 
+QVWj 
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+PQSVW
+ SVWj
+Fpti9~
+QSVW2
+D$@SVW
+D$,VP
+D$,PQ
+D$xSVW
+N(9N0u
+F,_^3
+q@;p s
+q@;p(s
+Ah;A\sg
+Ah;A\r
+wot\=
+PQSVW
+F|$`<@r
+F$WSP
+V$)Np+
+u!9Vtu
+Q ;Q$
+u>9F0u
+J89J$s
+9~$r)
+F\SWP
+;{Tt1V
+>daehu>
+toofu2
+D$0SVW
+L$(PhP
+~?SV3
+r\9;t
+F9=x|*
+Y__^[
+Y__^[
+D$4SVW
+CD$ Ph
+Y_^][
+5ntel
+5Genu
+Unknown error
+generic
+unknown error
+iostream
+iostream stream error
+system
+string too long
+invalid string position
+@@ff&@
+@ff&@
+@fff?
+?333?
+CffF@
+?fff?\
+userdata
+MaskDetailBeforeReflectionBiasedMultiply
+MaskDetailBeforeReflectionMultiply
+MaskDetailBeforeReflectionBiasedAdd
+MaskDetailAfterReflectionBiasedMultiply
+MaskDetailAfterReflectionMultiply
+MaskDetailAfterReflectionBiasedAdd
+MaskInverseDetailBeforeReflectionBiasedMultiply
+MaskInverseDetailBeforeReflectionMultiply
+MaskInverseDetailBeforeReflectionBiasedAdd
+MaskInverseDetailAfterReflectionBiasedMultiply
+MaskInverseDetailAfterReflectionMultiply
+MaskInverseDetailAfterReflectionBiasedAdd
+MaskDetailBeforeReflectionBiasedMultiplyComplexFog
+MaskDetailBeforeReflectionMultiplyComplexFog
+MaskDetailBeforeReflectionBiasedAddComplexFog
+MaskDetailAfterReflectionBiasedMultiplyComplexFog
+MaskDetailAfterReflectionMultiplyComplexFog
+MaskDetailAfterReflectionBiasedAddComplexFog
+MaskInverseDetailBeforeReflectionBiasedMultiplyComplexFog
+MaskInverseDetailBeforeReflectionMultiplyComplexFog
+MaskInverseDetailBeforeReflectionBiasedAddComplexFog
+MaskInverseDetailAfterReflectionBiasedMultiplyComplexFog
+MaskInverseDetailAfterReflectionMultiplyComplexFog
+MaskInverseDetailAfterReflectionBiasedAddComplexFog
+ unzip 1.01 Copyright 1998-2004 Gilles Vollant - http://www.winimage.com/zLibDll
+Qkkbal
+wn>Jj
+[-&LMb#{'
+w+OQvr
+R1h58
+)\ZEo^m/
+H*0"ZOW
+mj>zjZ
+l6qnk
+IiGM>nw
+1A26b
+ewh/?y
+1wsHp
+#bML"
+vQO+t
+^oEZ_
+OZw3(?
+V_:X1:
+NJ2"v
+O*9y]
+GenuineIntelAuthenticAMDCentaurHauls
+recruit
+normal
+heroic
+veteran
+legendary
+bots.count
+bots.skill
+against
+bots.teams
+Johnson
+Jenkins
+Mendoza
+Bisenti
+Stacker
+Polaski
+Chips
+Rawley
+Riley
+Wellsley
+Fitzgerald
+Locklear
+Mitchell
+rocket
+sniper
+shotgun
+fuel rod
+plasma_cannon
+plasma pistol
+pistol
+assault rifle
+needler
+plasma rifle
+flamethrower
+skull
+plasma
+bots: %s %s at (%.1f %.1f %.1f): %ld walkable surfaces closed
+bots: %ld walkable surfaces with no room above closed (%ld ticks, %d surfaces a tick)
+in the way:
+a machine in the way:
+bots: %ld places to roam on this map, over %.0f units
+debug.bot_trace
+ fighting
+ (all)
+bots: trace %ld bot %ld at (%.1f %.1f %.1f) goal %d (%.1f %.1f %.1f) s%ld path %s %d/%d%s target %ld seen %ld ago%s stuck %d yaw %.0f throttle %.2f/%.2f flags %lx searches %ld failures %ld
+bots: trace weapon %s loaded %d total %d, aim off %.1f/%.1f degrees, distance %.1f
+ %ld:%d/%d
+bots: tick %ld, %ld bots (%s): searches %ld (%ld failed, %ld short, %ld full, %ld unavoided, %ld unsmoothed), stuck %ld (goals given up %ld), kills/deaths%s
+bots: fights since the map's start: grenades %ld (%ld at a last-seen spot), blows %ld (%ld held back), head aims %ld, retreats %ld, charges %ld, jumps %ld, halts %ld, shots paced %ld, zoomed again %ld, high ground picks %ld, enemies out of vertical view %ld
+OpenCE.Bots
+Count
+Skill
+Teams
+Trace
+balance
+vector<T> too long
+unknown
+<unspecified tag>
+C:\HALOCE\opence_bots_trace.log
+C:\HALOCE\opence_bots_trace_client.log
+===== trace moved to %s =====
+===== OpenCE bots: module trace =====
+frame updates and tick hooks are logged in full for the first %d entries, then once a second
+===== trace off =====
+===== end of the run =====
+C:\HALOCE\opence_bots_campaign.log
+===== end of the campaign log =====
+.text
+aob: %s at retail 0x%08X (verified)
+aob: %s relocated 0x%08X -> 0x%08X
+aob: %s NOT FOUND - hook disabled
+OpenCE bots: %s not found in this executable - disabled
+51 53 57 8B F8 32 C0 33 C9 8D 96 04 04 00 00
+53 55 8B 6C 24 0C 57 8B F8 83 C8 FF 89 07 89 47 04 89 47 08
+81 EC EC 00 00 00 A1 ?? ?? ?? ?? 53 55 56 89 44 24 14 57 35 72 65 74 69
+8B 0D ?? ?? ?? ?? 8B 49 34 55 8B 6C 24 08 25 FF FF 00 00 66 83 3D ?? ?? ?? ?? 02
+81 EC 28 06 00 00 53 56 57 8B F0 6A 01 B9 08 00 00 00
+8B 0D ?? ?? ?? ?? 8B 51 34 57 8B F8 25 FF FF 00 00 8D 04 40 8B 44 82 08 8B 40 04
+BotMachineSend
+ActionQueueDequeue
+ActionQueueSum
+UnitControl
+BroadcastPlayerAdded
+object_delete (verify)
+bots are disabled (Count is 0)
+no game in progress
+this machine is neither the local game nor the server
+damage effect suppressed for bot player %d (handle 0x%08X, machine %d)
+OpenCE bots: damage HUD effect suppressed for bot player %d (machine %d)
+[CLIENT]
+[SERVER]
+%s [ADD23] raw %08X %08X %08X %08X %08X %08X %08X %08X | machine %d ctrl %d list %d team %d color %d icon %d | client count %d max %d state %d | players max_datum %d datum_at_slot %d roster_match %d
+[CLIENT] [ADD23] duplicate roster entry %d removed for machine %d controller %d before the add
+[CLIENT] [MSG23] handler 0x4DF690 entered from 0x%08X
+[SERVER] [MSG23] handler 0x4DF690 entered from 0x%08X (local connection loopback)
+[CLIENT] [CLOSE] 0x4DC740 entered from 0x%08X (client 0x%08X)
+[SERVER] [CLOSE] 0x4DC740 entered from 0x%08X (client 0x%08X): the local client went out of sync - the add of a player whose datum already exists (bot) or a rejected message
+[CLIENT] [MSG24] remove_player_ingame handler 0x4DF730 entered from 0x%08X
+[CLIENT] [MSG25] game_over handler 0x4DF7F0 entered from 0x%08X
+bot machine %d: removal requested by the engine cleared (bots are not clients)
+OpenCE bots: bot machine %d kept (engine requested its removal)
+ MISSING
+OpenCE bots: machine slot created for bot machine %d (position %d, host connection%s)
+OpenCE bots: machine slot created for bot machine %d (free position, host connection%s)
+bot roster entries hidden from the joining machine (settings omit the bots): %d humans, player_count %d
+bot roster entries restored after the join: %d humans + %d bots, player_count %d
+bot respawn after the announcement: %d bots without a unit (the engine spawns them and the clients link them to their player datum)
+OpenCE bots: %d bots respawned so the clients bind their units
+flood
+grunt
+jackal
+hunter
+sentinel
+monitor
+cortana
+captain
+pilot
+spartan
+cyborg
+marine
+crewman
+elite
+characters\cyborg\cyborg_mp
+characters\cyborg\cyborg
+assault_rifle
+plasma_rifle
+plasma_pistol
+OpenCE bots: campaign spawn aborted (no biped tag and no human unit)
+[CAMPAIGN] spawn aborted, no biped definition available
+[CAMPAIGN] bot %d: no clear point behind, spawning at the human position
+[CAMPAIGN] spawn attempt bot %d: biped tag %d, pos (%.2f %.2f %.2f), team %d, player slot %d
+[CAMPAIGN] spawn attempt bot %d: biped_tag %d pos (%.2f %.2f %.2f) team %d player %d
+ (NONE)
+[CAMPAIGN] object_new -> 0x%08X%s
+[CAMPAIGN] object_new(biped_tag %d) -> 0x%08X%s
+[CAMPAIGN] bot %d: biped %d rejected the weapon, respawning as cyborg
+OpenCE bots: campaign bot %d spawned (player %d, unit 0x%08X, armed %d)
+[CAMPAIGN] spawned bot %d (player %d, unit 0x%08X, biped %d, weapon %d, armed %d, pos %.1f %.1f %.1f)
+[CAMPAIGN] spawned bot %d player %d unit 0x%08X armed %d pos (%.1f %.1f %.1f)
+[CAMPAIGN] EnsureCampaignBots entry: campaign %d wanted %d bots %d max_datum %d in_progress %d MayAct %d (%s)
+[CAMPAIGN] EnsureCampaignBots early exit (campaign %d in_progress %d)
+[CAMPAIGN] WantedBotCount changed -> %d (bots %d)
+[CAMPAIGN] bot %d dead or invalid (handle 0x%08X): respawn in %ld ticks
+[CAMPAIGN] deleting bot %d (unit 0x%08X, count %d -> %d)
+[CAMPAIGN] EnsureCampaignBots early exit: no human unit (local player %s)
+campaign: bot %d rescued across BSP/room (was %.1f u away)
+[CAMPAIGN] creating unit for bot slot %d (want %d, have %d)
+bot player %d: engine had set local_player_index %d, restored NONE
+OpenCE bots: bot player %d local index restored to NONE (engine had set %d)
+[CAMPAIGN] bot %d re-armed with weapon %d
+campaign: bot slot %d brought back to the human (was %.1f u away)
+[NET] machine %d joined but has not loaded yet (flags 0x%X): bot announcement waits
+[NET] machine %d loaded (flags 0x%X): waiting %ld ticks before announcing the bots
+[NET] machine %d joined and loaded (flags 0x%X): re-announcing %d bots (add_player_ingame 23 queued for %d)
+OpenCE bots: machine %d joined the game - %d/%d bots announced to it (add_player_ingame)
+roster entry %d (bot machine %d) invalidated, player_count now %d
+bot player datum %d deleted
+OpenCE bots: roster full (players %d of max %d), bot %d not created
+OpenCE bots: machine %d belongs to a remote client, bot %d not created
+OpenCE bots: network_game_add_player failed for bot %d (machine %d, max players %d, players %d)
+[NET] add_player_ingame (23) broadcast for bot %d (roster slot %d, machine %d) -> remote clients
+OpenCE bots: bot %d announced to remote clients (add_player_ingame, slot %d, machine %d)
+[NET] add_player_ingame (23) broadcast FAILED for bot %d (slot %d, machine %d) - local only
+OpenCE bots: WARNING add_player_ingame broadcast failed for bot %d (slot %d) - bot is local only
+OpenCE bots: datum_new failed for bot %d (machine %d, max datums %d)
+OpenCE bots: the player datum of bot %d is null
+OpenCE bots: bot %d created (player %d, machine %d, roster slot %d, team %d)
+[CAMPAIGN] EnsureBotPlayers -> EnsureCampaignBots (wanted %d bots %d in_progress %d MayAct %d)
+[CAMPAIGN] removing bot %d (unit 0x%08X)
+OpenCE bots: campaign bot removed, %d left
+bot removed: player %d machine %d slot %d (bots now %d)
+OpenCE bots: bot removed (machine %d), %d left
+FFA (game)
+Balanced
+Team 0
+Team 1
+OpenCE bots: %d active (F6 adds one, Shift+F6 adds four, Ctrl+F6 removes one, up to %d)
+OpenCE bots: Lua reloaded, %d script(s) (F9 / bot_lua_reload)
+fuel_rod
+[CAMPAIGN] bot slot %d pointed at the human unit: dropped
+campaign: bot slot %d re-armed
+campaign: bot %d teleported behind the human (was %.1f u away, speed %.2f, placed %d)
+[CAMPAIGN] bot %d stuck: path dropped, strafing %+.0f for 25 ticks
+[CAMPAIGN] CampaignControlTick: %d units | sample thr %.2f -> %.2f | flags 0x%08X | ai %d player %d | tick %ld
+[COLLISION] bots.c wrote an action for the HUMAN player %d (machine %d, team %d): flags 0x%lx trigger %.1f melee %d | the bots think the human is one of them
+bot %d stuck: path dropped, strafing %+.0f for 20 ticks
+[COLLISION] bot %d (player %d, machine %d) resolves to the HUMAN's unit 0x%08X (same unit %d, human-controlled %d); its control is NOT delivered (events %d)
+[ATTACK_HUMAN] bot %d (player %d, machine %d, team %d) unit 0x%08X pos (%.2f %.2f %.2f) | human unit 0x%08X pos (%.2f %.2f %.2f) dist %.2f aim_error %.0f deg melee %d fire %d enemy %d | human shield %.1f health %.1f | flags 0x%lx
+bot %d wants "%s" (value %d, dist %.1f, handle 0x%08X)
+bot %d patrols to (%.1f %.1f %.1f) surface %ld
+bot %d drives vehicle 0x%08X yaw %.2f throttle %.2f
+bot %d goes to vehicle 0x%08X (seat %ld)
+[NET] action NOT queued for remote relay: bot player %d (machine %d) has no live update_server queue slot
+local
+client
+server
+brain gate: actions 0 | engine %d splitscreen_local %d | first bot player %d header 0x%04X handle 0x%08X reaches datum %s
+[HUMAN] no local player in the game
+[HUMAN] player %d (local %d, machine %d) has no unit (handle 0x%08X)
+[HUMAN] player %d (local %d, machine %d, team %d) unit 0x%08X pos (%.2f %.2f %.2f) shield %.1f health %.1f dmgflags 0x%04X killed %d cannot_damage %d objflags 0x%08X hidden %d | ctrl flags 0x%X trig %.1f | nearest unit 0x%08X at %.2f | bots.c says this machine is a bot: %d
+acting
+tick %ld | srv %d cli %d upd %d | conn %s local %d server %d in_progress %d | gates engine %d splitscreen_local %d | players %d bots %d want %d (bots.c wants %ld, first bot machine %d) | actions %d | %s
+[CLIENT] roster changed: player_count %d (player data max_datum %d)
+[CLIENT]   slot %d: machine %d controller %d team %d list %d
+[CLIENT] no network client state
+[CLIENT] machine %d state %d | roster player_count %d maximum_players %d
+[CLIENT] roster slot %d: machine %d controller %d team %d list %d name '%s'
+[CLIENT] datum %d: machine %d controller %d list %d unit 0x%08X local %d team %d
+MISSING
+bot0 player %d (handle 0x%08X, machine %d, local %d, team %d) unit %s (handle 0x%08X) | action %s[flags=0x%lx thr=%.2f/%.2f yaw=%.0f wpn=%d trig=%.1f] | unit ctrl[flags=0x%lx thr=%.2f/%.2f anim=%d] moved=%.2f pos[%.1f %.1f %.1f] | enemy[%s %.1f bearing=%.0f]
+----- units at tick %ld: human player %d unit 0x%08X pos (%.1f %.1f %.1f) -----
+biped
+vehicle
+HUMAN 
+[UNITS] unit 0x%08X %s%s player 0x%08X team %d pos (%.2f %.2f %.2f) dist_human %.2f flags 0x%08X hidden %d connected %d dmgflags 0x%04X cannot_damage %d shield %.1f health %.1f ctrl[flags 0x%X trig %.1f]
+----- %d units -----
+[MIRROR] slot %d ce[local %d machine %d team %d unit 0x%08X] -> bots[local %d machine %d team %d unit 0x%X] action %s | bots.c says a bot: %d
+hook server entry #%d: tick %ld in_progress %d conn %s mayact %s
+hook client entry #%d: tick %ld in_progress %d conn %s mayact %s
+module initialized: count setting %d (bots.c wants %ld), skill %s, teams %s, trace %d
+hooks installed: server 0x%08X -> %p, client 0x%08X -> %p, unit_control 0x%08X, damage-effect guard 0x%08X -> %p, player_effect_start guard 0x%08X -> %p
+bots.c first bot machine %d, bots_machine_is_bot(1) %d, bots_machine_is_bot(%d) %d
+CE player limit %d, machine limit %d, maximum action players %d
+OpenCE bots: initialized (server hook %p, client hook %p) - F6 adds one bot, Shift+F6 adds four, up to %d
+module disposed: server ticks %d, client ticks %d, frame updates %d
+new map: enabled %d, count setting %d, bots.c wants %ld
+new map: stale bot state found, resetting before the new game
+old map disposed: server ticks %d, client ticks %d, frame updates %d
+update entry #%d: tick %ld in_progress %d conn %s mayact %s
+[CAMPAIGN] Update pipeline: wanted %d bots %d max_datum %d in_progress %d MayAct %d (%s)
+L>fff?
+@?33s?
+L=33s?
+>ff&?
+>fff?fff?fff?
+?fff?
+L>333?
+map/set<T> too long
+overshield
+camouflage
+health
+grenade
+warthog
+scorpion
+ghost
+banshee
+shade
+turret
+OpenceBotsOverlay
+Consolas
+C:\HALOCE\opence_bots_overlay.log
+--- cam %.2f %.2f %.2f | fwd %.3f %.3f %.3f | up %.3f %.3f %.3f | vfov %.3f | viewport %ldx%ld
+p%d m%d u0x%08X pos %.2f %.2f %.2f dist %.1f screen BEHIND
+p%d m%d u0x%08X pos %.2f %.2f %.2f dist %.1f screen %.0f %.0f
+%.0f m
+%s %.0fm
+C:\HALOCE\opence_bots_aim_probe.log
+--- probe
+observer 0x64758C:
+ %.3f
+cam 0x6474EC: %.3f %.3f %.3f fov %.3f
+yaw 0x402AD4B8: %.4f  pitch 0x402AD4BC: %.4f
+local p%d unit0x%08X pos %.2f %.2f %.2f | look yaw %.4f pitch %.4f | fwd %.3f %.3f %.3f | up %.3f %.3f %.3f
+  aiming %.3f %.3f %.3f | aiming_vel %.3f %.3f %.3f | looking %.3f %.3f %.3f
+OpenCE bots - F8 close, arrows, Enter
+%s %-30s %s
+Multiplayer Bots
+N/A (Campaign)
+Campaign Bots
+N/A (Multiplayer)
+Team mode
+Reload *.lua
+<Enter>
+Bot Nametags
+[OFF]
+ESP Boxes + Dist
+OpenCE bots lua: coroutine error: 
+weapon
+scenery
+equipment
+machine
+index
+human
+OpenCE bots lua: %s
+OpenCE bots lua: 
+shield
+seat_index
+anim_state
+weapon_index
+campaign
+count
+set_count
+get_pos
+set_goal
+get_players
+spawn_object
+read_u8
+read_u16
+read_u32
+read_f32
+write_u8
+write_u16
+write_u32
+write_f32
+get_unit_data
+set_unit_pos
+set_unit_health
+get_anim_state
+set_anim_state
+get_scenario_info
+spawn
+start_coroutine
+wait_ticks
+set_bot_team
+%s\*.lua
+%s\%s
+OpenCE bots lua: script error: 
+OpenCE bots lua: cannot load: 
+OpenCE bots lua: callback error: 
+bots\scripts
+%sbots\scripts
+%sbots
+on_map_load
+on_tick
+on_bot_think
+move_x
+move_y
+pitch
+action
+on_disable
+OpenCE bots lua: on_disable error: 
+(no name)
+_LOADED
+function '%s'
+%s '%s'
+main chunk
+function <%s:%d>
+stack traceback:
+(skipping %d levels)
+%s: in 
+%s:%d: in 
+(...tail calls...)
+bad argument #%d (%s)
+method
+calling '%s' on bad self (%s)
+bad argument #%d to '%s' (%s)
+__name
+light userdata
+%s expected, got %s
+%s:%d: 
+%s: %s
+invalid option '%s'
+stack overflow (%s)
+stack overflow
+value expected
+number has no integer representation
+not enough memory
+__close
+_UBOX*
+buffer too large
+cannot %s %s: %s
+=stdin
+reopen
+object length is not an integer
+__tostring
+'__tostring' must return a string
+false
+%s: %p
+too many upvalues
+error object is not a string
+PANIC: unprotected error in call to Lua API (%s)
+Lua warning: 
+base out of range
+__metatable
+nil or table
+cannot change a protected metatable
+table or string
+incremental
+generational
+restart
+collect
+setpause
+setstepmul
+isrunning
+__pairs
+too many nested functions
+reader function must return a string
+=(load)
+assertion failed!
+index out of range
+assert
+collectgarbage
+dofile
+error
+getmetatable
+ipairs
+loadfile
+pairs
+pcall
+print
+rawequal
+rawlen
+rawget
+rawset
+select
+setmetatable
+tonumber
+tostring
+xpcall
+_VERSION
+Lua 5.4
+control structure too long
+lines
+opcodes
+function or expression needs too many registers
+constants
+thread
+too many arguments to resume
+too many results to resume
+running
+suspended
+cannot close a %s coroutine
+create
+resume
+status
+yield
+isyieldable
+close
+_HOOKKEY
+flnSrtu
+invalid option '>'
+invalid option
+source
+short_src
+linedefined
+lastlinedefined
+currentline
+nparams
+isvararg
+namewhat
+ftransfer
+ntransfer
+istailcall
+activelines
+level out of range
+invalid upvalue index
+Lua function expected
+return
+tail call
+__mode
+external hook
+lua_debug> 
+=(debug command)
+debug
+getuservalue
+gethook
+getinfo
+getlocal
+getregistry
+getupvalue
+upvaluejoin
+upvalueid
+setuservalue
+sethook
+setlocal
+setupvalue
+traceback
+setcstacklimit
+(vararg)
+(temporary)
+(C temporary)
+global
+field
+integer index
+upvalue
+constant
+for iterator
+metamethod
+ (%s '%s')
+attempt to %s a %s value%s
+bad 'for' %s (number expected, got %s)
+concatenate
+number%s has no integer representation
+attempt to compare two %s values
+attempt to compare %s with %s
+%s:%d: %s
+error in error handling
+cannot resume non-suspended coroutine
+cannot resume dead coroutine
+C stack overflow
+attempt to yield across a C-call boundary
+attempt to yield from outside a coroutine
+attempt to load a %s chunk (mode is '%s')
+binary
+variable '%s' got a non-closable value
+package
+coroutine
+table
+string
+FILE*
+closed file
+file (closed)
+file (%p)
+attempt to use a closed file
+_IO_output
+cannot open file '%s' (%s)
+invalid mode
+default %s file is closed
+_IO_input
+too many arguments
+invalid format
+file is already closed
+%.14g
+flush
+input
+output
+popen
+tmpfile
+write
+setvbuf
+__index
+cannot close standard file
+stdin
+stdout
+stderr
+break
+elseif
+function
+repeat
+until
+while
+<eof>
+<number>
+<integer>
+<name>
+<string>
+lexical element too long
+'<\%d>'
+%s near %s
+chunk has too many lines
+malformed number
+comment
+unfinished long %s (starting at line %d)
+hexadecimal digit expected
+missing '{'
+UTF-8 value too large
+missing '}'
+decimal escape too large
+unfinished string
+invalid escape sequence
+invalid long string delimiter
+integer
+float
+wrong number of arguments
+interval is empty
+random
+randomseed
+tointeger
+floor
+maxinteger
+mininteger
+too many %s (limit is %d)
+memory allocation error: block too big
+_CLIBS
+unable to get ModuleFileName
+system error %d
+LUA_NOENV
+no file '
+no file '
+'package.%s' must be a string
+error loading module '%s' from file '%s':
+luaopen_%s
+cpath
+no module '%s' in file '%s'
+_PRELOAD
+no field package.preload['%s']
+:preload:
+searchers
+'package.searchers' must be a table
+module '%s' not found:%s
+loadlib
+searchpath
+preload
+loaded
+require
+!\lua\?.lua;!\lua\?\init.lua;!\?.lua;!\?\init.lua;!\..\share\lua\5.4\?.lua;!\..\share\lua\5.4\?\init.lua;.\?.lua;.\?\init.lua
+LUA_PATH
+!\?.dll;!\..\lib\lua\5.4\?.dll;!\loadall.dll;.\?.dll
+LUA_CPATH
+config
+.xXnN
+-0123456789
+(null)
+invalid option '%%%c' to 'lua_pushfstring'
+[string "
+unable to generate a unique filename
+month
+isdst
+field '%s' is not an integer
+field '%s' missing in date table
+field '%s' is out-of-bound
+aAbBcdHIjmMpSUwWxXyYzZ%||#c#x#d#H#I#j#m#M#S#U#w#W#y#Y
+invalid conversion specifier '%%%s'
+date result cannot be represented in this installation
+time result cannot be represented in this installation
+collate
+ctype
+monetary
+numeric
+clock
+difftime
+execute
+getenv
+remove
+rename
+setlocale
+tmpname
+%s expected
+main function
+function at line %d
+too many %s (limit is %d) in %s
+%s expected (to close %s at line %d)
+local variables
+attempt to assign to const variable '%s'
+upvalues
+<goto %s> at line %d jumps into the scope of local '%s'
+labels/gotos
+break outside loop at line %d
+no visible label '%s' for <goto> at line %d
+functions
+items in a constructor
+<name> or '...' expected
+function arguments expected
+unexpected symbol
+cannot use '...' outside a vararg function
+syntax error
+label '%s' already defined on line %d
+(for state)
+'=' or 'in' expected
+const
+unknown attribute '%s'
+multiple to-be-closed variables in local list
+error in 
+resulting string too large
+string slice too long
+value out of range
+unable to dump given function
+attempt to %s a '%s' with a '%s'
+__add
+__sub
+__mul
+__mod
+__pow
+__div
+__idiv
+__unm
+invalid capture index %%%d
+invalid pattern capture
+malformed pattern (ends with '%%')
+malformed pattern (missing ']')
+malformed pattern (missing arguments to '%%b')
+too many captures
+pattern too complex
+missing '[' after '%%f' in pattern
+unfinished capture
+^$*+?.([%-
+invalid use of '%c' in replacement string
+invalid replacement value (a %s)
+string/function/table
+%.14gx0p+0
+modifiers for format '%%a'/'%%A' not implemented
+\%03d
+1e9999
+-1e9999
+(0/0)
+0x%llx
+value has no literal form
+invalid conversion specification: '%s'
+-+#0 123456789.
+invalid format (too long)
+no value
+-+#0 
+specifier '%%q' cannot have modifiers
+string contains zeros
+invalid conversion '%s' to 'format'
+integral size (%d) out of limits [1,%d]
+missing size for format option 'c'
+invalid format option '%c'
+invalid next option for option 'X'
+format asks for alignment not power of 2
+integer overflow
+unsigned overflow
+string longer than given size
+string length does not fit in given size
+variable-length format
+format result too large
+%d-byte integer does not fit into Lua Integer
+initial position out of string
+data string too short
+too many results
+unfinished string for format 'z'
+format
+gmatch
+lower
+match
+reverse
+upper
+packsize
+unpack
+invalid key to 'next'
+table overflow
+table index is nil
+table index is NaN
+__newindex
+__len
+position out of bounds
+wrong number of arguments to 'insert'
+too many elements to move
+destination wrap around
+invalid value (%s) at index %I in table for 'concat'
+too many results to unpack
+invalid order function for sorting
+array too big
+concat
+insert
+boolean
+number
+proto
+__band
+__bor
+__bxor
+__shl
+__shr
+__bnot
+__concat
+__call
+perform bitwise operation on
+perform arithmetic on
+%s: bad binary format (%s)
+truncated chunk
+bad format for constant string
+%s size mismatch
+not a binary chunk
+version mismatch
+format mismatch
+corrupted chunk
+Instruction
+lua_Integer
+lua_Number
+integer format mismatch
+float format mismatch
+binary string
+initial position out of bounds
+final position out of bounds
+out of bounds
+invalid UTF-8 code
+initial position is a continuation byte
+offset
+codepoint
+codes
+charpattern
+limit
+'for' step is zero
+initial value
+'__index' chain too long; possible loop
+'__newindex' chain too long; possible loop
+string length overflow
+get length of
+attempt to divide by zero
+attempt to perform 'n%%0'
+&amp;
+&quot;
+&apos;
+https://
+666666666666666666666666666666666666666666666666
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+application/octet-stream
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_@-.*
+application/dime
+multipart/form-data; boundary=Qr4G823s23d---<<><><<<>--7d118e0536
+text/xml
+application/x-www-form-urlencoded
+0123456789ABCDEF
+--Qr4G823s23d---<<><><<<>--7d118e0536
+--Qr4G823s23d---<<><><<<>--7d118e0536
+%sContent-Disposition: form-data; name="%s"
+cid:id0
+http://schemas.xmlsoap.org/soap/envelope/
+%sContent-Disposition: form-data; name="%s"; filename="%s"
+Content-Type: %s
+--Qr4G823s23d---<<><><<<>--7d118e0536--
+http://
+POST 
+HEAD 
+ HTTP/1.1
+Host: 
+User-Agent
+GameSpyHTTP/1.0
+Keep-Alive
+Connection
+Content-Length
+Content-Type
+HTTP/%d.%d %d%n
+Location:
+http://%s:%d%s
+Content-Length:
+9223372036854775807
+Transfer-Encoding: chunked
+list<T> too long
+Base::GetSkin Returning NULL!
+Controls::Base:Label
+Label
+Label:Button
+Button
+Controls::Base:ImagePanel
+ImagePanel
+Button:CheckBox
+CheckBox
+Slider
+Slider:HorizontalSlider
+Controls::Base:Dragger
+Dragger
+Base:BaseScrollBar
+BaseScrollBar
+BaseScrollBar:HorizontalScrollBar
+HorizontalScrollBar
+Base:Slider
+HorizontalSlider
+Couldn't Create Font!
+Button:LabelClickable
+LabelClickable
+BaseScrollBar:VerticalScrollBar
+Base:ScrollControl
+ScrollControl
+Label:TextBox
+TextBoxNumeric
+Base:PageControl
+PageControl
+Finish
+Next >
+< Back
+Page 1 or 2
+Controls::Base:Pointer
+Pointer
+Label:ProgressBar
+ProgressBar
+Controls::Base:Rectangle
+Rectangle
+ControlsInternal::Dragger:ScrollBarBar
+ScrollBarBar
+Controls::Button:ScrollBarButton
+ScrollBarButton
+ControlsInternal::Dragger:SliderBar
+SliderBar
+Controls::Base:Text
+Text::RefreshSize() - No Font!!
+TextBox
+VerticalScrollBar
+Slider:VerticalSlider
+VerticalSlider
+Assert: %s
+Assert
+SetCursor not applicable in Halo runtime
+Internal Server Error
+SSL_free
+SSL_accept
+SSL_connect
+SSL_read
+SSL_write
+SSL_get_error
+SSL_set_fd
+SSL_new
+SSL_CTX_new
+SSLv23_server_method
+SSL_library_init
+SSL_CTX_use_PrivateKey_file
+SSL_CTX_use_certificate_file
+SSL_CTX_set_default_passwd_cb
+SSL_CTX_free
+SSL_load_error_strings
+SSL_CTX_use_certificate_chain_file
+SSLv23_client_method
+CRYPTO_num_locks
+CRYPTO_set_locking_callback
+CRYPTO_set_id_callback
+ERR_get_error
+ERR_error_string
+cgi_pattern
+**.cgi$|**.pl$|**.php$
+cgi_environment
+put_delete_passwords_file
+cgi_interpreter
+protect_uri
+authentication_domain
+mydomain.com
+ssi_pattern
+**.shtml$|**.shtm$
+throttle
+access_log_file
+enable_directory_listing
+error_log_file
+global_passwords_file
+index_files
+index.html,index.htm,index.cgi,index.shtml,index.php
+enable_keep_alive
+access_control_list
+extra_mime_types
+listening_ports
+document_root
+ssl_certificate
+num_threads
+run_as_user
+url_rewrite_patterns
+hide_files_patterns
+.html
+text/html
+.shtm
+.shtml
+text/css
+application/x-javascript
+image/x-icon
+image/gif
+image/jpeg
+.jpeg
+image/png
+image/svg+xml
+text/plain
+.torrent
+application/x-bittorrent
+audio/x-wav
+audio/x-mp3
+audio/mid
+audio/x-mpegurl
+audio/x-pn-realaudio
+.json
+text/json
+.xslt
+application/xml
+application/msword
+application/x-zip-compressed
+application/excel
+application/x-tar-gz
+application/x-tar
+application/x-gunzip
+application/x-arj-compressed
+application/rtf
+application/pdf
+application/x-shockwave-flash
+video/mpeg
+.webm
+video/webm
+.mpeg
+video/mp4
+video/x-m4v
+video/x-ms-asf
+video/x-msvideo
+image/bmp
+0123456789abcdef
+._-$,;~()
+An exception has occurred.
+A crash report for this exception has been saved to your OpenSauce Reports directory (OpenSauce\Reports\CrashRpt).
+Attach the zip archive if you report this issue.
+Crash Report Saved
+core.bin
+Gamestate dump
+framedump.jpg
+Frame dump
+FLOATING_POINT_PRECISION_ERRATA
+FLOATING_POINT_EMULATED
+COMPARE_EXCHANGE
+3DNOW
+RDTSC
+COMPARE_EXCHANGE128
+COMPARE64_EXCHANGE128
+CHANNELS
+AMD64
+CPUArchitecture
+INTEL
+UNKNOWN
+CPUNumberOfProcessors
+CPUFeat_%s
+MapName
+CrashRpt
+OpenSauce Halo CE
+CommandLine
+2026.12.06
+BuildDate
+User settings file
+Checksums
+OpenSauce.Checksums
+Camera
+FieldOfView
+IgnoreFOVChangeInCinematics
+IgnoreFOVChangeInMainMenu
+bot_skill
+bot_skill is %s (easy, normal, heroic or legendary)
+bot_team
+bot_team is %s (ffa, red, blue or balance)
+bot_count
+bot_count is %d (0-%d)
+bot_trace
+bot_trace is %s
+bot_aimbot
+bot_aimbot is %s
+bot_lead
+bot_lead is %s
+bot_aimprobe
+bot_aimprobe is %s
+bot_esp
+bot_esp is %s
+bot_nametags
+bot_nametags is %s
+bot_remove
+bot_remove: %d bots left
+bot_lua_reload
+bot_lua_reload: %d script(s) loaded from C:\HALOCE\bots\scripts
+01.00.10.0621
+01.00.00.0564
+01.00.01.0580
+01.00.02.0581
+04.00.00.0621
+01.00.00.0609
+01.00.07.0613
+01.00.08.0616
+01.00.09.0620
+halonet_addons.dll
+controls\halonet_addons.dll
+gamever
+disable
+initc.txt
+partsys
+partsysparts
+effelocs
+contpoints
+lightvol
+%3.2f full; %d / %d
+%s%s%c
+normalize
+inverse
+conjugate
+cross_product
+dot_product
+scalar_mul
+scalar_div
+magnitude
+%f %f %f
+red_team
+blue_team
+kills_this_lifetime
+friendly_fire_kills
+deaths
+suicides
+team_index
+current_spree_count
+last_kill_time
+nearest_object
+slave_unit
+last_slave_unit
+target_player
+speed
+volume_test_player_team
+returns true if any players of the specified team are within the specified volume.
+<volume> <team-index>
+volume_test_player_team_all
+returns true if all players of the specified team are within the specified volume.
+player_team_teleport
+moves the specified team to the specified flag.
+<team-index> <cutscene-flag>
+player_team_players
+returns a list of players on the specified team
+<team-index>
+player_data_get_integer
+<player-list-index> <data-name>
+player_team_data_get_integer
+<team-index> <data-name>
+player_data_get_object
+player_data_get_real
+player_data_set_real
+<player-list-index> <data-name> <data-value>
+player_local_get
+objects_distance_to_object
+<objects> <destination-object>
+object_data_get_real
+<object> <data-name> <subdata-name>
+object_data_set_real
+<object> <data-name> <subdata-name> <data-value>
+object_data_set_vector
+<object> <data-name> <vector-index>
+object_data_save_vector
+weapon_data_get_real
+<weapon> <data-name>
+weapon_data_set_real
+<weapon> <data-name> <data-value>
+weapon_data_magazine_get_integer
+<weapon> <magazine-index> <data-name> <subdata-name>
+weapon_data_magazine_set_integer
+<weapon> <magazine-index> <data-name> <subdata-name> <data-value>
+weapon_data_trigger_set_real
+<weapon> <trigger-index> <data-name> <subdata-name> <data-value>
+unit_data_get_object
+<unit> <data-name>
+unit_data_get_integer
+unit_data_set_integer
+<unit> <data-name> <data-value>
+unit_data_get_real
+unit_data_set_real
+physics_get_gravity
+physics_set_gravity
+gravity fraction
+physics_constants_reset
+runtime_integers_reset
+runtime_integer_get
+<value-index>
+runtime_integer_set
+<value-index> <value>
+runtime_integer_inc
+runtime_integer_dec
+runtime_integer_operation
+<value-index> <operation-name> <operation-value>
+runtime_vectors_reset
+runtime_vector_get_element
+<value-index> <element-index>
+runtime_vector_set_element
+<value-index> <element-index> <operation-name> <operation-value>
+runtime_vector_set
+<value-index> <operation-name> <value-x> <value-y> <value-z>
+runtime_vector_operation
+<value-index> <operation-name> <operation-vector-index>
+runtime_vector_to_string
+game_change_version_id
+returns whether the change was successful or not
+<also-change-game-build-string> <version-string> 
+game_engine_data_get_integer
+<data-name>
+machine_is_host
+returns whether or not the local machine is the host
+machine_is_dedi
+returns whether or not the local machine is a dedicated server
+abs_integer
+<value>
+abs_real
+bitwise_and
+<value> <flags>
+bitwise_or
+bitwise_xor
+bitwise_lhs
+<value> <bit-count>
+bitwise_rhs
+bit_test
+<value> <bit-index>
+bit_toggle
+<value> <bit-index> <on-or-off>
+bit_flags_test
+bit_flags_toggle
+<value> <flags> <add-or-remove>
+hex_string_to_long
+pp_load
+loads post processing
+pp_unload
+unloads post processing
+pp_get_effect_instance_index_by_name
+returns the index of the effect instance named <instance-name>
+<instance-name>
+pp_set_effect_instance_active
+instantly set an effect instance to on or off
+<instance-index> <instance-enabled>
+pp_set_effect_instance_fade
+fade an effect instance in or out
+<instance-index> <fade-start> <fade-end> <fade-time>
+pp_get_effect_instance_current_fade
+returns current fade amount of an effect instance
+<instance-index>
+pp_get_effect_instance_fade_direction
+returns fade direction of an effect instance, -1 = no fade, 0 = fade out, 1 = fade in
+pp_get_effect_index_by_name
+returns the index of the effect named <effect-name>
+<effect-name>
+pp_get_effect_is_valid
+returns whether an effect is valid and ready to use
+<effect-index>
+pp_get_effect_shader_variable_index_by_name
+gets the index of an exposed post processing effect variable named <name>
+<effect-index> <variable-name>
+pp_set_effect_shader_variable_boolean
+sets the value of an exposed boolean variable in a post processing effect
+<effect-index> <variable-index> <boolean> <real>
+pp_set_effect_shader_variable_integer
+sets the value of an exposed integer variable in a post processing effect
+<effect-index> <variable-index> <long> <real>
+pp_set_effect_shader_variable_real
+sets the value of an exposed float/vector/color variable in a post processing effect
+<effect-index> <variable-index> <real> <real> <real> <real> <real>
+pp_set_effect_shader_instance_active
+disables/enables a shader instance in an effect
+<effect-index> <shader-instance-index> <boolean>
+pp_bloom_set_size
+changes the bloom size over a period of time
+<real> <real>
+pp_bloom_set_exposure
+changes the bloom exposure over a period of time
+pp_bloom_set_mix_amount
+changes the bloom mix amount over a period of time
+pp_bloom_set_minimum_color
+changes the bloom minimum color over a period of time
+<real> <real> <real> <real>
+pp_bloom_set_maximum_color
+changes the bloom maximum color over a period of time
+sv_httpserver_set_thread_count
+sets the number of http threads the http server starts
+<short>
+sv_httpserver_set_root
+sets the folder to serve files from
+sv_httpserver_set_throttle
+sets the maximum bandwidth the http server will use in bytes per sec, append k and m for kilo and mega bytes respectively
+sv_httpserver_set_ports
+sets the ports to listen on
+sv_httpserver_show_config
+displays the current http server config options
+sv_httpserver_start
+starts the http server
+sv_httpserver_stop
+stop the http server
+sv_httpserver_log_enable
+set whether to output http server events into the server log
+<bool>
+sv_httpserver_set_connection_ban
+sets the variables that controls how many connections an IP can have over time
+<max_connections> <connection_cooloff> <forget_connection_time>
+sv_httpserver_banlist
+prints the current http server ip ban list
+sv_httpserver_banlist_file
+sets the http servers ban list suffix
+sv_httpserver_ban_ip
+adds an ip to the ban list, the version bool is false for ipv4 and true for ipv6
+<bool> <short> <short> <short> <short> <short> <short> <short> <short>
+sv_httpserver_unban_ip
+removes an ip from the ban list by its index
+sv_mapdownload_start_server
+starts the map download server
+sv_mapdownload_stop_server
+stops the map download server
+sv_mapdownload_set_part_definitions_path
+sets the path containing the map part definition xmls
+sv_mapdownload_set_host
+sets the web address where the map parts are being hosted
+sv_mapdownload_reload_map_part_definitions
+re-loads the map part definitions from the specified folder
+display_scripted_ui_widget
+play_bink_movie
+<filename>
+scenario_faux_zones_reset
+depreceated, do not use
+scenario_faux_zone_current_switch_variant
+<variant-name>
+scenario_faux_zone_switch_variant
+<zone-name> <variant-name>
+scenario_faux_zone_switch_sky
+<zone-sky-name>
+structure_bsp_set_lightmap_set
+Sets a bsp's lightmap set
+<bsp-index> <set-name>
+structure_bsp_set_sky_set
+Sets a bsp's sky set
+vehicle_remapper_enabled
+returns the remapper state before the function call
+state_name
+data_array_info
+<data-array-name>
+ai_transform_actor
+Transforms an actor into the specified target. Returns false if it fails. Empty names causes random selection.
+<object> <transform_name> <target_name>
+ai_transform_actors
+Transforms a list of actors into the specified target. Returns false if it fails. Empty names causes random selection.
+<objects> <transform_name> <target_name>
+ai_transform_actors_by_type
+Transforms actors in a list of a specific type into the specified target. Returns false if it fails. Empty names causes random selection.
+<objects> <actor_variant> <transform_name> <target_name>
+ai_actor_is_transforming
+Returns true if the specified actor is transforming.
+<object>
+rasterizer_rt_display
+rasterizer_gbuffer_enabled
+pp_external_post_processes_enabled
+pp_internal_post_processes_enabled
+pp_fxaa_enabled
+pp_motion_blur_enabled
+pp_motion_blur_amount
+ai_transforms_enabled
+rasterizer_model_normal_mapping
+rasterizer_model_detail_normal_mapping
+rasterizer_model_specular_lights
+rasterizer_model_specular_map
+rasterizer_environment_dlm_diffuse
+rasterizer_environment_dlm_specular
+rasterizer_effect_depth_fade
+debug_pvs
+radiosity_start
+radiosity_save
+radiosity_debug_point
+debug_teleport_player
+hud_team_icon_set_pos
+hud_team_icon_set_scale
+hud_team_background_set_pos
+hud_team_background_set_scale
+reload_shader_transparent_chicago
+rasterizer_reload_effects
+oid_watch
+oid_dump
+oid_status
+radiosity_quality
+radiosity_step_count
+radiosity_lines
+radiosity_normals
+is_teams
+is_odd_man_out
+lives
+score_to_win
+oddball:ball_count
+Script (%s) mismatch info: %s
+ShowHUD
+ScaleHUD
+HUDScale
+UI_OpenSauceUI_PAK
+CheckBoxWithLabel
+MainMenu
+MainMenuBottomBar
+MapDownload
+InGame
+Control
+Property
+Value
+Screen
+Right
+Bottom
+Base:CheckBoxWithLabel
+NOT_SET
+Candara
+NOT_SET %i %i
+Center
+Centre
+OpenSauceUISkin
+Field Of View
+Page %i to %i
+Show HUD
+Reset
+Weapon
+Scale HUD
+Position Offset
+OpenSauce Settings
+General
+Graphics
+Engine Upgrades (requires restart)
+GBuffer Enabled
+Ignore FOV change in cinematics
+Increase maximum rendered triangles
+Shader Extension - Models
+Ignore FOV change in the main menu
+Detail Normal Maps Enabled
+Normal Maps Enabled
+Specular Lighting Enabled
+Specular Maps Enabled
+Diffuse Directional Lightmaps Enabled
+Shader Extension - Environment
+Shader Extension - Effects
+Specular Directional Lightmaps Enabled
+Post Processing
+Depth Fade Enabled
+Anti Aliasing
+Bloom
+Map Effects
+External Effects
+Motion Blur Amount
+Motion Blur
+Check for game updates (requires restart)
+Internet
+Map Files
+Map Downloading
+Look for .yelo maps first (requires restart)
+Press F7 for OS settings
+OpenSauce v%i.%i.%i (%s)
+v%i.%i.%i (%s) available!
+v%i.%i.%i available!
+Map Download
+Press [esc] to cancel
+%3.f%%
+Extracting map...
+Connecting to server
+Searching
+Download failed
+Looking for a map download provider...
+Networking.GameSpy
+NoUpdateCheck
+osVersionUpdate
+major
+version
+build
+minor
+server_list
+Month
+ServerList
+Server
+Version
+http://os.halomods.com/Halo1/CE/Halo1_CE_Version.xml
+Networking.VersionCheck
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-_.!~*'()
+%%%02X
+OpenSauce_Halo1_CE_Client/4.0.0
+map_download
+%i.%i.%i.%i
+http://os.halomods.com/Halo1/CE/MapDownload/Halo1_CE_MapDownloadMasterServers.xml
+%s:%i
+[%04X:%04X:%04X:%04X:%04X:%04X:%04X:%04X]
+This download is being provided to you by the dedicated server host
+%s:%i/%s
+Dedicated Server
+map_download_server
+osHTTPServer
+description
+address
+unencrypted_md5
+encrypted
+compressed_size
+uncompressed_size
+algorithm
+Networking.MapDownload
+.comp
+Enabled
+ERROR:PROVIDER TITLE STRING TOO LONG
+ERROR:PROVIDER DESCRIPTION STRING TOO LONG
+radius
+function_out
+maximum_vitality
+scale
+maximum_health
+current_vitality
+current_health
+maximum_shield
+position
+current_shield
+forward
+transitional_velocity
+angular_velocity
+desired_facing
+center
+aiming
+desired_aiming
+looking
+aiming_velocity
+looking_velocity
+looking_angles
+state
+light_power
+rounds
+reload
+rounds_per_second
+spew_time
+damage_responsible_flamer_object
+throwing_grenade_projectile
+ticks_until_flame_to_death
+recent_damage.unit
+total_grenade_count[frag]
+throwing_grenade_state
+total_grenade_count[custom2]
+total_grenade_count[plasma]
+current_grenade_index
+total_grenade_count[custom3]
+desired_zoom_level
+zoom_level
+current_weapon_index
+vehicle_seat_index
+killing_spree_count
+feign_death_timer
+gunner_power
+driver_power
+integrated_light_toggle_power
+integrated_light_power
+camo_power
+integrated_night_vision_toggle_power
+time_remaining
+full_spectrum_vision_power
+left_to_recharge
+unloaded
+VehicleRemapperEnabled
+Objects
+Position
+Objects.Weapon.Positions
+Rasterizer.PostProcessing.Bloom
+Rasterizer.PostProcessing.AntiAliasing
+Rasterizer.PostProcessing.MapEffects
+Rasterizer.PostProcessing.ExternalEffects
+BlurAmount
+Rasterizer.PostProcessing.MotionBlur
+Game.ChatLog.txt
+OpenSauce
+Failed to find or load the stock bitmaps, sounds, and or loc data files
+levels\ui\ui
+%s's data files (bitmaps, sounds, and/or loc), referenced by %s.map
+CheckYeloFilesFirst
+CacheFiles
+%s%s%s.yelo
+MainMenuScenario
+%s%s%s.map
+%s\%s%s.yelo
+Detected an invalid (probably old) .yelo map. See next message for map that needs removing.
+PROTECTED
+<unnamed tag>
+INVALID
+VS_%s_%s
+Rasterizer.GBuffer
+GBUFFER_DEPTH_X
+PS_MRT%i_%s_%s
+GBUFFER_VELOCITY_Y
+TEXDEPTH
+TEXVELOCITY
+GBUFFER_VELOCITY_X
+GBUFFER_NORMALS_X
+GBUFFER_NORMALS_Y
+GBUFFER_INDEX_Y
+TEXNORMALS
+TEXINDEX
+GBUFFER_INDEX_X
+DebugRTAll
+DebugRTSingle
+RenderTarget
+FarClipDistance
+Clear
+GBuffer_PS
+GBUF_GBuffer_Shaders_SHD
+GBuffer_VS
+GBuffer_VS_OS
+GBuffer_Debug
+GBuffer_Clear
+Object
+TBN_V
+Error: failed to load gbuffer shaders
+MaximumRenderedTriangles
+Upgrades
+Rasterizer
+D3DDriver
+D3DDeviceName
+D3DDescription
+D3DDriverVersion
+D3DDeviceId
+D3DVendorId
+D3DRevision
+D3DSubSysId
+\dinput8.dll
+DirectInput8Create
+PP_PPShaders_SHD
+SCENESIZE
+ORTHOWORLDVIEWPROJECTION
+PIXELSIZE
+HUDSCALE
+FARCLIPDISTANCE
+NEARCLIPDISTANCE
+TEXSCENE
+TEXSOURCE
+Failed to load shader:
+TEXBUFFER
+Incompatible shader models [VS:%i.%i, PS:%i.%i]
+The device does not support the required shader model [VS:%i.%i, PS:%i.%i]
+PP_MotionBlur
+c_vignette_amount
+c_blur_amount
+PP_Bloom
+c_bloom_exposure
+c_bloom_size
+c_bloom_minimum_color
+c_bloom_mix_amount
+c_bloom_maximum_color
+SHADER_EXTERNAL
+Shader
+OS_Settings.PostProcessing.xml
+ShaderID
+Effect
+Tessellation
+BoundsY
+BoundsX
+State
+ActivationControl
+EffectInstance
+Invert
+ActivationOperation
+RenderStage
+ShaderDirectory
+PostProcessing
+OpenSauce.PostProcessing
+TextureDirectory
+An external post processing shaders id or path are not set
+The external post processing shader or texture path does not exist:
+An external post processing shader path doesn't exist:
+An external post processing effect has no ID
+An external post processing effect has no shader ID's
+shader_model_mask
+An external post processing effect references a non-existing shader set: %s
+copy_scene_to_target
+clear_target
+clear_buffer_texture
+render_chain
+VARBOOL_%i
+VARTEXTURE_%i
+VARFLOAT_%i
+VARINT_%i
+VARFLOAT3_%i
+VARFLOAT2_%i
+VARCOLOR_%i
+VARFLOAT4_%i
+value_lower_bound
+value_upper_bound
+runtime_value_invert
+runtime_value_override
+animation_flags
+animation_function
+animation_rate
+animation_duration
+texture_location
+PP_EffectFade
+c_fade_amount
+PP_FXAA
+shaders\EffectCollection_ps_%d_a.enc
+shaders\vsh_OS.enc
+shaders\EffectCollection_ps_%d_b.enc
+SE_EffectCollection_PS2b
+SE_EffectCollection_PS2a
+NormalMaps
+SE_EffectCollection_VS
+SpecularMaps
+DetailNormalMaps
+Environment
+SpecularLighting
+SpecularDirectionalLightmaps
+DiffuseDirectionalLightmaps
+Rasterizer.ShaderExtensions
+DepthFade
+ps_%i_%c
+===== opence boot =====
+opence_boot.log
+patch #
+Large Map patch
+MessageBoxA suppressed (Large Map patch): continuing
+MessageBoxA caller %p caption '%s' text '%s'
+MessageBoxW suppressed (Large Map patch): continuing
+MessageBoxW caller %p text '%s'
+%s: inline trampoline at %p
+%s: unexpected prologue, inline hook skipped
+ExitProcess(%u) caller %p after_patch %d from_hac2 %d
+halonet_addons
+user32.dll
+ExitProcess suppressed: continuing the game
+MessageBoxW
+MessageBoxA
+kernel32.dll
+ExitProcess
+sapien
+MessageBox filter installed (A %p, W %p, ExitProcess %p, hac2 %d)
+haloce
+haloce.exe
+version check ...
+DLL_PROCESS_ATTACH module %p
+version valid, yelo enabled %d
+version invalid: not loading
+InsertHooks ...
+Open Sauce failed to load DirectXInput.
+Nothing left to do but crash now, good bye!
+initialized
+InsertHooks done
+4.0.0
+CrashRpt Install Error
+-disable_exception_handling
+-full_dump
+-path
+-no_os_gamestate
+-freeze_dump_delay
+-freeze_dump
+-no_os_gfx
+-mp_version
+OS_Settings.User.xml
+My Games\Halo CE\
+Kornner Studios\Halo CE\
+OpenSauce\
+savegames\
+Reports\
+$(UserProfile)
+$(CommonAppData)
+$(OpenSauceProfile)
+$(UserSavedProfiles)
+$(WorkingDirectory)
+$(Reports)
+Game.Log.txt
+%04d_%02d_%02d_%02d_%02d_%02d
+Prepare to Drop!
+failed
+unknown exception
+Map's project_yellow's script definitions don't match this build of Yelo!
+This map's yelo script definitions appear to differ from this build of OS. We're probably about to crash...
+Map's project_yellow_globals's script definitions don't match this build of Yelo!
+ai_debug_path_maximum_radius
+False
+%d %d %d %d
+%d %d
+%u %u %u %u
+&#x%02X;
+%s="%s"
+</%s>
+%s='%s'
+<!--%s-->
+<?xml 
+<![CDATA[%s]]>
+version="
+version="%s" 
+encoding="%s" 
+standalone="%s" 
+encoding="
+standalone="
+<![CDATA[
+UTF-8
+<?xml
+encoding
+standalone
+.yelo
+data_files\
+Lower
+Upper
+utf-8
+void __stdcall boost::property_tree::xml_parser::read_xml<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &,class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,int,const class std::locale &)
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/xml_parser.hpp
+void __stdcall boost::property_tree::xml_parser::write_xml<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &,const class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,const class std::locale &,const class boost::property_tree::xml_parser::xml_writer_settings<char> &)
+cannot open file
+void __stdcall boost::property_tree::xml_parser::read_xml_internal<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(class std::basic_istream<char,struct std::char_traits<char> > &,class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,int,const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &)
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/detail/xml_parser_read_rapidxml.hpp
+read error
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/detail/xml_parser_write.hpp
+<?xml version="1.0" encoding="
+write error
+void __stdcall boost::property_tree::xml_parser::write_xml_internal<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(class std::basic_ostream<char,struct std::char_traits<char> > &,const class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &,const class boost::property_tree::xml_parser::xml_writer_settings<char> &)
+unexpected end of data
+expected <
+<xmltext>
+<xmlattr>
+&#32;
+<xmlcomment>
+expected >
+expected element name
+class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::get_value<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct boost::property_tree::id_translator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > >>(struct boost::property_tree::id_translator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > >) const
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/detail/ptree_implementation.hpp
+conversion of data to type "
+" failed
+expected =
+expected attribute name
+expected ' or "
+class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > __thiscall boost::property_tree::string_path<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct boost::property_tree::id_translator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::reduce(void)
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/string_path.hpp
+expected ;
+Path syntax error
+invalid numeric character entity
+<unspecified file>
+invalid bitset<N> position
+void __stdcall boost::property_tree::json_parser::read_json<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &,class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,const class std::locale &)
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/json_parser.hpp
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/detail/json_parser_read.hpp
+void __stdcall boost::property_tree::json_parser::write_json<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &,const class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,const class std::locale &,bool)
+void __stdcall boost::property_tree::json_parser::read_json_internal<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(class std::basic_istream<char,struct std::char_traits<char> > &,class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &)
+C:\Program Files (x86)\boost\boost_1_55_0\boost/property_tree/detail/json_parser_write.hpp
+ptree contains data that cannot be represented in JSON format
+void __stdcall boost::property_tree::json_parser::write_json_internal<class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >>(class std::basic_ostream<char,struct std::char_traits<char> > &,const class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &,const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &,bool)
+expected object or array
+BOOST_SPIRIT_CLASSIC_NS::parser_error
+expected ',' or '}'
+expected end of input
+expected object name
+expected ',' or ']'
+expected value
+expected ':'
+"\/bfnrt
+No error
+Failed to open file
+Error
+Failed to read Element name
+Error parsing Element.
+Error reading Attributes.
+Error reading Element value.
+Error reading end tag.
+Error: empty tag.
+Error parsing Comment.
+Error parsing Unknown.
+Error document empty.
+Error parsing Declaration.
+Error parsing CDATA.
+Error null (0) or unexpected EOF found in input stream.
+Error when TiXmlDocument added to document, because TiXmlDocument can only be at the root.
+class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &__thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::get_child(const class boost::property_tree::string_path<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct boost::property_tree::id_translator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<bool,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,bool>>(const bool &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,bool>)
+No such node
+conversion of type "
+" to data failed
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<short,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,short>>(const short &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,short>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<signed char,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,signed char>>(const signed char &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,signed char>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<unsigned char,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,unsigned char>>(const unsigned char &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,unsigned char>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<long,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,long>>(const long &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,long>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<unsigned long,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,unsigned long>>(const unsigned long &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,unsigned long>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<unsigned short,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,unsigned short>>(const unsigned short &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,unsigned short>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<double,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,double>>(const double &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,double>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<float,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,float>>(const float &,class boost::property_tree::stream_translator<char,struct std::char_traits<char>,class std::allocator<char>,float>)
+void __thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::put_value<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct boost::property_tree::id_translator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > >>(const class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > &,struct boost::property_tree::id_translator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > >)
+unknown compression method
+incorrect header check
+unknown header flags set
+invalid window size
+invalid block type
+header crc mismatch
+too many length or distance symbols
+invalid stored block lengths
+invalid bit length repeat
+invalid code lengths set
+invalid literal/lengths set
+invalid code -- missing end-of-block
+invalid literal/length code
+invalid distances set
+invalid distance too far back
+invalid distance code
+incorrect length check
+incorrect data check
+maps\
+bitmaps
+sounds
+sidewinder
+beavercreek
+ratrace
+damnation
+hangemhigh
+prisoner
+carousel
+chillout
+bloodgulch
+boardingaction
+putput
+wizard
+icefields
+longest
+dangercanyon
+deathisland
+timberland
+infinity
+gephyrophobia
+### FAILED TO OPEN DATA-CACHE FILE: %s.
+L>PwV>
+#?ff&?
+Y?fff?
+p?33s?
+F(knN
+C:\Users\CrMar\Desktop\OpenSauce-master\bin\Release\Win32\Halo1_CE\dinput8.pdb
+Halo1_CE.dll
+DirectInput8Create
+WS2_32.dll
+D3DXSaveSurfaceToFileA
+D3DXCreateFontIndirectA
+D3DXCreateTextureFromFileInMemoryEx
+D3DXCreateEffect
+D3DXMatrixTranslation
+D3DXMatrixOrthoLH
+D3DXMatrixMultiply
+D3DXGetShaderVersion
+D3DXCreateEffectCompiler
+D3DXGetPixelShaderProfile
+D3DXCreateTextureFromFileA
+d3dx9_43.dll
+GetAsyncKeyState
+RegisterClassA
+ShowWindow
+SetLayeredWindowAttributes
+SetWindowPos
+DefWindowProcA
+ReleaseDC
+CreateWindowExA
+GetForegroundWindow
+GetDC
+GetClientRect
+FillRect
+ClientToScreen
+MessageBoxA
+OpenClipboard
+GetClipboardData
+CloseClipboard
+EmptyClipboard
+SetClipboardData
+ShowCursor
+USER32.dll
+GetTickCount
+GetModuleHandleA
+WideCharToMultiByte
+IsBadReadPtr
+IsBadWritePtr
+CreateDirectoryA
+FindFirstFileA
+FindClose
+GetModuleFileNameA
+FindNextFileA
+OutputDebugStringA
+FreeLibrary
+FormatMessageA
+GetLastError
+GetProcAddress
+LoadLibraryExA
+QueryPerformanceCounter
+Sleep
+QueryPerformanceFrequency
+InitializeCriticalSection
+LeaveCriticalSection
+EnterCriticalSection
+DeleteCriticalSection
+GlobalLock
+GlobalUnlock
+GlobalAlloc
+GetCurrentProcess
+WaitForSingleObject
+CreateMutexA
+GetCurrentThreadId
+ReleaseMutex
+CloseHandle
+GetSystemInfo
+IsProcessorFeaturePresent
+VirtualProtect
+OpenThread
+SuspendThread
+ResumeThread
+GetCommandLineA
+FindResourceA
+LoadResource
+LockResource
+CreateFileA
+GetFileSize
+CreateFileMappingA
+MapViewOfFile
+UnmapViewOfFile
+GlobalFree
+VirtualFree
+GetFileAttributesA
+CreateThread
+GetExitCodeThread
+GetSystemDirectoryA
+LoadLibraryA
+VirtualAlloc
+FlushInstructionCache
+CreateToolhelp32Snapshot
+GetCurrentProcessId
+Module32First
+Module32Next
+GetModuleHandleExA
+ExitThread
+GetCurrentDirectoryA
+DeleteFileA
+RemoveDirectoryA
+ReadFile
+WriteFile
+GetThreadContext
+SetFilePointer
+FindFirstFileExA
+GetOverlappedResult
+GlobalReAlloc
+KERNEL32.dll
+TextOutA
+CreateSolidBrush
+GetStockObject
+CreatePen
+Rectangle
+SelectObject
+DeleteObject
+SetBkMode
+SetBkColor
+CreateFontA
+CreateHatchBrush
+SetTextColor
+LineTo
+MoveToEx
+GDI32.dll
+SHGetFolderPathA
+SHELL32.dll
+?_Winerror_map@std@@YAPBDH@Z
+?_Syserror_map@std@@YAPBDH@Z
+?_Xbad_alloc@std@@YAXXZ
+?_Xout_of_range@std@@YAXPBD@Z
+?_Xlength_error@std@@YAXPBD@Z
+?_Orphan_all@_Container_base0@std@@QAEXXZ
+?_Getcat@?$ctype@_W@std@@SAIPAPBVfacet@locale@2@PBV42@@Z
+??1_Lockit@std@@QAE@XZ
+??0_Lockit@std@@QAE@H@Z
+?_Getgloballocale@locale@std@@CAPAV_Locimp@12@XZ
+?id@?$ctype@_W@std@@2V0locale@2@A
+??Bid@locale@std@@QAEIXZ
+?_Init@locale@std@@CAPAV_Locimp@12@_N@Z
+?widen@?$ctype@_W@std@@QBEPBDPBD0PA_W@Z
+?narrow@?$ctype@_W@std@@QBEPB_WPB_W0DPAD@Z
+??1?$basic_ios@DU?$char_traits@D@std@@@std@@UAE@XZ
+?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ
+?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ
+?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ
+??0?$basic_ios@DU?$char_traits@D@std@@@std@@IAE@XZ
+??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QAE@PAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z
+??_7?$basic_ostream@DU?$char_traits@D@std@@@std@@6B@
+??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UAE@XZ
+??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAE@XZ
+?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ
+?_BADOFF@std@@3_JB
+?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JXZ
+?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ
+?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPAD_J@Z
+?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPBD_J@Z
+?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEPAV12@PAD_J@Z
+?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEXABVlocale@2@@Z
+??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAE@XZ
+?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXPAD00@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@H@Z
+?_Throw_Cpp_error@std@@YAXH@Z
+_Thrd_join
+_Thrd_current
+_Thrd_equal
+?_Launch@_Pad@std@@QAEXPAU_Thrd_imp_t@@@Z
+??1_Pad@std@@QAE@XZ
+?_Release@_Pad@std@@QAEXXZ
+??0_Pad@std@@QAE@XZ
+?_Xbad_function_call@std@@YAXXZ
+?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV12@XZ
+?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEXH_N@Z
+?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEXXZ
+?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAEHD@Z
+?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAE_JPBD_J@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@J@Z
+??1?$basic_istream@DU?$char_traits@D@std@@@std@@UAE@XZ
+??_7?$basic_istream@DU?$char_traits@D@std@@@std@@6B@
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@K@Z
+??1?$basic_iostream@DU?$char_traits@D@std@@@std@@UAE@XZ
+?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXXZ
+??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QAE@PAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z
+??0?$basic_istream@DU?$char_traits@D@std@@@std@@QAE@PAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z
+?_Fiopen@std@@YAPAU_iobuf@@PBDHH@Z
+?always_noconv@codecvt_base@std@@QBE_NXZ
+?id@?$codecvt@DDH@std@@2V0locale@2@A
+?sbumpc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAEHXZ
+?sgetc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAEHXZ
+?_Getcat@?$codecvt@DDH@std@@SAIPAPBVfacet@locale@2@PBV42@@Z
+?getloc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QBE?AVlocale@2@XZ
+?unshift@?$codecvt@DDH@std@@QBEHAAHPAD1AAPAD@Z
+?out@?$codecvt@DDH@std@@QBEHAAHPBD1AAPBDPAD3AAPAD@Z
+?in@?$codecvt@DDH@std@@QBEHAAHPBD1AAPBDPAD3AAPAD@Z
+?imbue@?$basic_ios@DU?$char_traits@D@std@@@std@@QAE?AVlocale@2@ABV32@@Z
+?widen@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDD@Z
+?put@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV12@D@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@P6AAAV01@AAV01@@Z@Z
+?clear@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEXH_N@Z
+?ws@std@@YAAAV?$basic_istream@DU?$char_traits@D@std@@@1@AAV21@@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAN@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAM@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAK@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAJ@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAI@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAH@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAG@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AAF@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@AA_N@Z
+??5?$basic_istream@DU?$char_traits@D@std@@@std@@QAEAAV01@P6AAAV01@AAV01@@Z@Z
+?get@?$basic_istream@DU?$char_traits@D@std@@@std@@QAEHXZ
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@N@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@M@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@G@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@F@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@_N@Z
+MSVCP120.dll
+PathCombineA
+PathAppendA
+PathFileExistsA
+SHLWAPI.dll
+memmove
+_purecall
+??3@YAXPAX@Z
+??2@YAPAXI@Z
+strstr
+_vsnprintf_s
+malloc
+_stricmp
+fputc
+strncmp
+fflush
+fopen_s
+fprintf
+vfprintf
+strtoul
+fclose
+sprintf
+fopen
+strcpy_s
+sprintf_s
+strncpy
+strrchr
+strerror
+__iob_func
+_errno
+fread
+ferror
+freopen
+realloc
+isalnum
+isdigit
+fwrite
+toupper
+strspn
+ldexp
+strchr
+fgets
+abort
+longjmp
+tmpfile
+_ftelli64
+isspace
+_pclose
+ungetc
+_fseeki64
+_popen
+localeconv
+setvbuf
+isxdigit
+clearerr
+_HUGE
+_time64
+getenv
+strtod
+strpbrk
+rename
+_mktime64
+_gmtime64
+tmpnam
+system
+remove
+clock
+strftime
+setlocale
+_localtime64
+_difftime64
+isgraph
+memchr
+ispunct
+tolower
+isalpha
+frexp
+isupper
+iscntrl
+islower
+strcoll
+sscanf
+_aligned_malloc
+_atoi64
+rewind
+ftell
+fseek
+strcspn
+iswprint
+towupper
+vfwprintf
+_vswprintf_c_l
+fgetc
+_vsnprintf
+vsprintf_s
+_strnicmp
+strcat_s
+sscanf_s
+asctime
+??8type_info@@QBE_NABV0@@Z
+??_V@YAXPAX@Z
+memcpy_s
+wcstombs
+_localtime64_s
+srand
+strncpy_s
+bsearch_s
+qsort_s
+_snprintf_s
+_vscprintf
+wcsstr
+_strlwr_s
+_mkdir
+_getcwd
+asctime_s
+_invoke_watson
+_splitpath_s
+swprintf_s
+_lock_file
+_unlock_file
+fgetpos
+fsetpos
+?name@type_info@@QBEPBDPAU__type_info_node@@@Z
+strnlen
+printf_s
+MSVCR120.dll
+__lconv_init
+_lock
+_unlock
+_calloc_crt
+__dllonexit
+_onexit
+_crt_debugger_hook
+__crtUnhandledException
+__crtTerminateProcess
+??1type_info@@UAE@XZ
+?terminate@@YAXXZ
+__CppXcptFilter
+_amsg_exit
+_malloc_crt
+_initterm
+_initterm_e
+__CxxFrameHandler3
+__clean_type_info_names_internal
+_except_handler4_common
+ReportFault
+faultrep.dll
+GetModuleBaseNameA
+PSAPI.DLL
+CrashRpt1401.dll
+EncodePointer
+DecodePointer
+IsDebuggerPresent
+GetSystemTimeAsFileTime
+_CxxThrowException
+memcpy
+memset
+_CIatan2
+_CIfmod
+_libm_sse2_acos_precise
+_libm_sse2_asin_precise
+_libm_sse2_atan_precise
+_libm_sse2_cos_precise
+_libm_sse2_exp_precise
+_libm_sse2_log10_precise
+_libm_sse2_log_precise
+_libm_sse2_pow_precise
+_libm_sse2_sin_precise
+_libm_sse2_sqrt_precise
+_libm_sse2_tan_precise
+_setjmp3
+floor
+_except1
+screenshots\
+PostProcess
+BrightPass
+BlurPass1
+BlurPass2
+Composite
+PostProcess_sm2_0
+PostProcess_sm3_0
+BrightPass
+BlurPass1
+BlurPass2
+Composite
+EffectFade
+PostProcess
+PostProcess_sm3_0
+BaseNorm
+BaseNormSpecMap
+BaseNormSpecLighting
+BaseNormSpecMapSpecLighting
+BaseNormDetailNorm
+BaseNormDetailNormSpecMap
+BaseNormDetailNormSpecLighting
+BaseNormDetailNormSpecMapSpecLighting
+DetailNorm
+DetailNormSpecMap
+DetailNormSpecLighting
+DetailNormSpecMapSpecLighting
+SpecMap
+SpecMapSpecLighting
+SpecLighting
+Qkkbal
+wn>Jj
+@%s%s%c
+.?AVtype_info@@
+.?AVerror_category@std@@
+.?AV_Generic_error_category@std@@
+.?AV_Iostream_error_category@std@@
+.?AV_System_error_category@std@@
+.?AVerror_category@system@boost@@
+.?AVnoncopyable@noncopyable_@boost@@
+.?AVgeneric_error_category@?A0x51a71ad3@system@boost@@
+.?AVsystem_error_category@?A0x51a71ad3@system@boost@@
+.?AV<lambda_c202f27e42bb8894527ad48362aee2db>@@
+.?AV<lambda_052ef2488df34348a74240f142148d9d>@@
+.?AV<lambda_71b98f7103ed6488fe41df23c1972e8d>@@
+.?AV<lambda_0cc087c50f77fb7d10077d6c7edae114>@@
+.?AV<lambda_b4acbed4dbdeb05deab2a4d0967d08fd>@@
+.?AV<lambda_61a880aafcc17a7d0a05cf2e38bbb708>@@
+.?AV<lambda_0a7b6da5d9e46b8f5862fb1a3e5ba3bb>@@
+.?AV<lambda_613fcb4d045dae9e95452a92ad8ad6e6>@@
+.?AV<lambda_f2cfce326a83e7becc7ced2fd18688f9>@@
+.?AV<lambda_76ed45e026d785da2f7305a9c1b92740>@@
+.?AV<lambda_285b07f411d8fd8dbd3e574cab6cf49a>@@
+.?AV<lambda_131dff31ecb791e766c58a24951cfbdc>@@
+.?AV<lambda_f6c4bc42026c024e9f167c1ec42f9483>@@
+.?AU?$default_delete@Vc_mouse_pointer_gwen@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_progressbar@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_pointer@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_button@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_pagecontrol@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_scrollcontrol@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_textboxnumeric@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_textbox@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_verticalslider@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_horizontalslider@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_rectangle@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_checkboxwithlabel@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_checkbox@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AU?$default_delete@Vc_control_builder_gwen_label@ControlBuilders@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AV<lambda_3a1894fe06c464ba64dc8076fd51228d>@@
+.?AV<lambda_b4e721b5af9e79540301782336ae2ad8>@@
+.?AV<lambda_fc52b9e61ba0a0198ecffc7a52336b11>@@
+.?AV<lambda_fe7c08c0255ae59eb9157666cb5bb511>@@
+.?AU?$default_delete@Vc_control_gwen@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AV<lambda_8891781f969cc38bae6653d1f14c6bfc>@@
+.?AV<lambda_f6edcc26ca16875bb4a23039566243ed>@@
+.?AV<lambda_761948923b74ad64e3d36ecc6b25978f>@@
+.?AV<lambda_3590d4c1696dc72d71b2d1819b00b9d4>@@
+.?AV<lambda_f8f64435eb8ba961d47ddfd697aefa87>@@
+.?AV<lambda_a96323a83c9e0bd978259e1251e41e0e>@@
+.?AV<lambda_8f1b971ee23c12dfc0058f6d6136a678>@@
+.?AV<lambda_4f3533c591f392a6a8dc1d5f831abf67>@@
+.?AV<lambda_9a62eef74201b44187eaa167c4bbb81c>@@
+.?AV<lambda_1f6fcc7d2850d9b956306b1809536195>@@
+.?AV<lambda_7b7d3cf457c4bf247bee7ee361eae704>@@
+.?AV<lambda_a485e2d22c080fdedc0986f67aef89d8>@@
+.?AV<lambda_39c529368544bce28d2537971c319a5f>@@
+.?AV<lambda_db4c610c2dd1bec0fe24770e57c3186c>@@
+.?AV<lambda_29e0b95e61137fb105228a5c79ebc554>@@
+.?AV<lambda_b18d5c9bae80c6ab97a0f5e13de049f7>@@
+.?AV<lambda_8423312c8b3287e736f5518de60597d9>@@
+.?AV<lambda_dafb33d8cc2f67f7f7fe7fee955392a0>@@
+.?AV<lambda_542299b487c857c2b181084ee3b1170b>@@
+.?AV<lambda_3a470989033da02c04cb3ed6e7702f07>@@
+.?AV<lambda_84571951aee0217ad10433f38ef9395b>@@
+.?AU?$default_delete@Vc_event_handler_gwen@GwenUI@OpenSauceUI@Interface@Yelo@@@std@@
+.?AV<lambda_34c1d5337111117842d289219e1f9bad>@@
+.?AV<lambda_c9ba9bca5f7f8a2983987a28f7ebd630>@@
+.?AV<lambda_bc61f97773710ba0e7c58050e8fa0daf>@@
+.?AV<lambda_2a05c55f304584702f53ff91ec76a1d3>@@
+.?AV<lambda_231a9927d7c6787c544e44e56ec4ab28>@@
+.?AV<lambda_86248de3a153d0b407967af96e98fa3b>@@
+.?AV<lambda_6f5ec5077d880d8e581453557dc8b8e8>@@
+.?AV<lambda_a163200d64939be2c8519b69890cec22>@@
+.?AV<lambda_3e0457abceefe6e4f69abafa5a7c655a>@@
+.?AV<lambda_77ef40f8c2dd378889d6a5dc5994cf9b>@@
+.?AV<lambda_09f0702649d1f6a6ff9dfad7dab97f49>@@
+.?AV<lambda_a483491545ebf241f3081b77aa6a04a2>@@
+.?AV<lambda_08f1802a003d518284ed7304c6d39bb5>@@
+.?AV<lambda_543fcaaaaccfca0be736b476094d7eeb>@@
+.?AV<lambda_c3747cc0e66a445da9fca8140642142e>@@
+.?AV<lambda_0c7a999f777dcd67aa71b708d2e10e30>@@
+.?AV<lambda_baa3e9fb96d60efa8dc9a491392cba15>@@
+.?AV<lambda_e3a4f66ba6ddfc4d2702c0c92765f8d1>@@
+.?AV<lambda_c216b1b75c910dd0b7fbed60df9b570b>@@
+.?AV<lambda_04483102b531ff42ba541c26fe1497f7>@@
+.?AV<lambda_32ea8e4cbe367ba8001b8d1dd696043b>@@
+.?AV<lambda_193d68820d06b6ab318c8b9543aee70d>@@
+.?AV<lambda_a4247451ae415a6214acf40966c33cb5>@@
+.?AV<lambda_c786730c0943c207d12cae112a4f7392>@@
+.?AV<lambda_59ad25b7e135cba8aef8ef0de2981ee9>@@
+.?AV<lambda_f1239455fa40e54b6c53703a655f7d75>@@
+.?AV<lambda_349c631b9a74dfee618f0daa4456b678>@@
+.?AV<lambda_60a9cf03218a16723a88a3e6fa4746c5>@@
+.?AV<lambda_1bee40f1ebbe755e6f2265dddf4182e9>@@
+.?AV<lambda_ba76b3762eadb28f8bd73231c14568a9>@@
+.?AV<lambda_dc443f404c0901799ee2341144cf8153>@@
+.?AV<lambda_1b3e7b74bfb279f1a00b54d8fcc97984>@@
+.?AV<lambda_e142d0d1e4e6b093ad197e5c04ee7ea9>@@
+.?AV<lambda_ad17299875ae41b56da6221819d0ce21>@@
+.?AV<lambda_1aff1369fd721e604b57bf25348ead33>@@
+.?AV<lambda_009ae10b4b1ebb5c92c8a11a99a9e2df>@@
+.?AV<lambda_7d05c10172064157db259da7a40ec0b8>@@
+.?AV<lambda_9bc3dc26ab02d1117cac514d2f0d43c0>@@
+.?AV<lambda_02a707077a589f3569da7eb525caeac4>@@
+.?AV<lambda_f3da01aaf806af5ccfbe572813ef0695>@@
+.?AV<lambda_53dc47cec7b53d1bc89872ddf81dcea0>@@
+.?AV<lambda_6da561634561429043c6a4b5ce7d3d98>@@
+.?AV<lambda_0808ab6d26297d25eda0788b812fce0e>@@
+.?AV<lambda_3655bbe0d67886ec361160ceed66a40a>@@
+.?AV<lambda_ffb00693e890d7c342851554fe9f5121>@@
+.?AV<lambda_de165f3e94ea0e7d04eda1f94983ea9c>@@
+.?AV<lambda_3f6c36fe91566bf0060e446d3f2b312d>@@
+.?AV<lambda_7ec20a4768240184443cbb2d922c1578>@@
+.?AV<lambda_cfe06338ff19bed5c47868246598a73b>@@
+.?AV<lambda_c1b2c3327ccd9bda12fd613b1ddbbe9f>@@
+.?AV<lambda_0c8abd035763b3cf3a61035e50a1a155>@@
+.?AV<lambda_b766f202fde81d8b5794ea9ce27bf72e>@@
+.?AV<lambda_2f930f08ee6b69d842c05732f8f74aeb>@@
+.?AV<lambda_8143125a4f186893ed6d62ee6171a3c3>@@
+.?AV<lambda_70f9747ace055ea1a7dd447e4aeddb6d>@@
+.?AV<lambda_397abd27447537bc050277cbb13afbe8>@@
+.?AV<lambda_05e08126e183dfb28bb9f24cff05d2a8>@@
+.?AV<lambda_c1146f172e8fdc3648a6ab1d36adcadb>@@
+.?AV<lambda_8e04dda2aa5e69bb6731e64a60cbf9de>@@
+.?AV<lambda_27b677c327aa40e0f70bf40fef42a6bf>@@
+.?AV<lambda_64f3e5847164cbdb17fcbd121b770dc5>@@
+.?AV<lambda_ef3dad87b71682164c8da4d408255862>@@
+.?AV<lambda_9a23a1e044b907493bc64cf7a2fc8df1>@@
+.?AV<lambda_197b67b5d4588b9a5a3aa1db0b4022c7>@@
+.?AV<lambda_2937a9856fafc39b81fecd09f7027099>@@
+.?AV<lambda_85d4c62b02f5a7f1da427f516e08f26c>@@
+.?AV<lambda_966f540afd5a6c04518a255515bc1a9c>@@
+.?AV<lambda_c1bf4403e20f4b405933bb4f9bf3f6de>@@
+.?AV<lambda_b14589f8cb55a28b3625bd5990aec47c>@@
+.?AV<lambda_989260936b3a10351cc0dff27bc50a53>@@
+.?AV<lambda_f3e02691d5f2c31efd6d8ae632823f8a>@@
+.?AV<lambda_ba61ae379c9f26ab9be50f9c621f5454>@@
+.?AV<lambda_b4466555086f46d45e1fe45d3a47fedf>@@
+.?AV<lambda_7455d612c2f26d5925fa132750cdb111>@@
+.?AV<lambda_e5b11b77debc39f03a3043b5688c7545>@@
+.?AV<lambda_7f77e2facd23bc16d8e5a34d31b0c14f>@@
+.?AV<lambda_01719ca498ba4d2b5e7c7bac24ae8590>@@
+.?AV<lambda_cd9be63a8fc8ddd923d8952aa0502d81>@@
+.?AV<lambda_f7f37c68dd4a5abcab19e97b8fad2c75>@@
+.?AV<lambda_287a4bdcd71913db43080d43289be8f2>@@
+.?AV<lambda_7201420cc2def4314bc35e9a2ade1cf2>@@
+.?AV<lambda_c60c6ec0e3f41cfe57180b8494f1a7de>@@
+.?AV<lambda_79715c3eb1bbe5ef63333d1bd2450765>@@
+.?AV<lambda_bb6d99da114a48404887c6e964598137>@@
+.?AV<lambda_32195ea2a16c57cd903ccd7383dd173b>@@
+.?AV<lambda_8931fc660b44e4c3011e82dcfd9f9b5f>@@
+.?AV<lambda_13c639a68cce9910a0ad6b313b57f8fe>@@
+.?AV<lambda_5a628f334ed0ec99616fa834dd01e8a2>@@
+.?AV<lambda_4edfcaeb516f89922395de8f7c3b74c9>@@
+.?AV<lambda_4b7895acb029ff999c1b03dd351b92c0>@@
+.?AV<lambda_0bed762d58793813f0ef76d72116b05c>@@
+.?AV<lambda_a7dce1d765117c05c9e8209d8d2e6487>@@
+.?AV<lambda_09d051101f80fd2a18df4445f9fea49e>@@
+.?AV<lambda_7f7ffdcbbe90fcba38da1993bc3e7484>@@
+.?AV<lambda_ca06de0e4985984728835e6bec51cd9f>@@
+.?AV<lambda_1ef92d6ec56b945f15a54d498fd1966e>@@
+.?AV<lambda_a0d648d7df14aa7a35290cf527ad5de0>@@
+.?AV<lambda_9989b218fb583398f03e9234b434d509>@@
+.?AV<lambda_e9c71cf6e35448bdba70bf4224b99c9d>@@
+.?AV<lambda_c90f48a83628662cd0d357ced9676738>@@
+.?AV<lambda_5ddf7d93a0236c340a95f9c16e7cb6e8>@@
+.?AV<lambda_ad9727ffded4cca77e6222027f4b1ba0>@@
+.?AV<lambda_ec21742ea917bdb3c92242f215ba7bb1>@@
+.?AV<lambda_9588ac6156b035d4b8a7df12bb1e0d41>@@
+.?AV<lambda_967c50ab6697d84b10215761b60157f3>@@
+.?AV<lambda_30507ffb40dd349969dd79ece51f0701>@@
+.?AV<lambda_8eec5917c2247e13f75e08b133f405fc>@@
+.?AV<lambda_ff188715af1278b42a26dd5d56050fa2>@@
+.?AV<lambda_a2c65c5f8c98341b6af6074790bad01a>@@
+.?AV<lambda_3fcb11d6343ead5648e4a84b85739dcd>@@
+.?AV<lambda_09208982af74c7cac137800b68322e26>@@
+.?AV<lambda_249c8dd95f6d5a429c76c18336f7bf87>@@
+.?AV<lambda_2de090c2b86bb3cfd7b44bc9cc4e6ab0>@@
+.?AV<lambda_488a208803c1dde371122693e5af8dcf>@@
+.?AV<lambda_da669beef8efb758cd206ec13c2229b9>@@
+.?AV<lambda_da6500a8020f71ca6a9c9e5848ff1c74>@@
+.?AV<lambda_7b5d85b30f60983b3f3c196f202e9bf9>@@
+.?AV<lambda_7c44956088f260453f61e271d274d031>@@
+.?AV<lambda_cea50f0e194502e4a4f7cb189d664835>@@
+.?AV<lambda_8c181ee25fc418867ba24eaf1325c433>@@
+.?AV<lambda_8c5a2808081d7c9ae78fe9291a7193d7>@@
+.?AV<lambda_556d1edbe986a705cf7bd8e3606bf776>@@
+.?AV<lambda_6462d98666d6e43c0b21c7e16424de20>@@
+.?AV<lambda_2789477f12da7742c97271f6ec1079df>@@
+.?AV<lambda_7de39fed3b6c9f0e4b51ca43056bfd27>@@
+.?AV<lambda_792eaf3478944aa3fb48cf8ac553d703>@@
+.?AV<lambda_534534fcd878bc6a1b46e6624abdb151>@@
+.?AV<lambda_6044756e572d6d86a7be03af335f5595>@@
+.?AV<lambda_b98a0fc9a7e8953a516ace4ab5c1ce74>@@
+.?AV<lambda_e59131225fe98de12e7c8d4ebcee1eeb>@@
+.?AV<lambda_4c370f532217bf792006ce05c6c6934e>@@
+.?AV<lambda_a94a0a8125e09b23221d91bdcbe336c3>@@
+.?AV<lambda_4139b2c64b084628fee2d7e8afe7d703>@@
+.?AV<lambda_2828b7abee80572b77dbe817bf1f0e95>@@
+.?AV<lambda_0a9bdc81fa04ef6db09c29331fc73ed0>@@
+.?AV<lambda_043c5f259ce2de5f7125d438427cd00f>@@
+.?AV<lambda_17fedf9cdb89853f622bea909fc645e8>@@
+.?AV<lambda_9539a16ca7571f8ba4757265692e7b7a>@@
+.?AV<lambda_a4aa3a2c64ddf60f389d5eb8512bb839>@@
+.?AV<lambda_acdc81876899db23db91eeea2408ad71>@@
+.?AV<lambda_2a07f408692ce374f94646f047fa08fe>@@
+.?AV<lambda_27db413a9bfec57aeef4d3908e505384>@@
+.?AV<lambda_e4a26ae89ca030ee0c4dbe1fb984100a>@@
+.?AV<lambda_caee733cbcbf2ee5c08eb2fdb34df60d>@@
+.?AV<lambda_1a58342ddd5064f479bba6bb75dc4e96>@@
+.?AV<lambda_65aee701ca2cccde5c12d74a20a52089>@@
+.?AV<lambda_65acea870e06078736debf159f63bd09>@@
+.?AV<lambda_2ad1795e5f4fabfe78c4f3aa1c7f7dca>@@
+.?AV<lambda_c3212e3fc5ae37841c7182d45caf93f4>@@
+.?AV<lambda_65d4c7fa88aabfd74b8744ed6feff98a>@@
+.?AV<lambda_0ca43edc60b998389e273d743148d4a7>@@
+.?AV<lambda_421b19cc3119cfc7e20f2a6347f6e94a>@@
+.?AV<lambda_a252476f20c30963de61483692b6f83b>@@
+.?AV<lambda_143c0a56f25cdef8b95aef44e18731de>@@
+.?AV<lambda_6d280e6f2bdb045aa84124cc15992b8f>@@
+.?AV<lambda_6933238d53c7c34318b0ae34b86f5953>@@
+.?AV<lambda_cccfb552d8a864f85a60c71aa255f56c>@@
+.?AV<lambda_6d23aa53e0aaddcfd1b2914ec610a196>@@
+.?AV<lambda_00a8a7b12638238afc286d7975fd5299>@@
+.?AV<lambda_dc44121850f91d65ccbc0d4c1a4c7948>@@
+.?AV<lambda_5f921e4a92705f75d0577432cf758327>@@
+.?AV<lambda_f44bdd9bf11e0632d9b1550d7580a766>@@
+.?AV<lambda_29bbd4da690220d3e868b343f151a56f>@@
+.?AV<lambda_3d2bfd52c9a53ec97437220da7ef8b49>@@
+.?AV<lambda_25cdcb1a370aaec21f891103ba43a211>@@
+.?AV<lambda_c7e83f90e67db903feade1d6d90e8b95>@@
+.?AV<lambda_47c3ddc07bfb70d2e80ea9818ea69174>@@
+.?AV<lambda_2da30816820a009ecb2c82826b6d370a>@@
+.?AV<lambda_adc76103f021dd84023fee3180d9b67f>@@
+.?AV<lambda_354a3417c8ced156087576e81efc2bfc>@@
+.?AV<lambda_d0f7e0fd6ae6808b897b577dd5b7ad80>@@
+.?AV<lambda_5c9ebc04b5fa34ba68366093fc5b3f4e>@@
+.?AV<lambda_3f1a6a677e9b98c2782b36a0a99e4733>@@
+.?AV<lambda_d3d6ee22926a17ef8efdf361acac2ea8>@@
+.?AV<lambda_bbd2aa9e7218003d8e0bd1a76c28f776>@@
+.?AV<lambda_1fe5efa1c6e9136aae83ec79738b93c4>@@
+.?AV<lambda_c8ba9e2205624c745f1e7be8b332d826>@@
+.?AV<lambda_80cc8e27644f636574f606920c00e707>@@
+.?AV<lambda_0bd9d58431043a12918e52791c3e3eff>@@
+.?AV<lambda_d5c7d1c55717c6484eed0b7e1cee8d9b>@@
+.?AV<lambda_2545693bf037eb6f4f8fc5d9dd0e8a9b>@@
+.?AV<lambda_bf47af6c4d33b9412103031edd352009>@@
+.?AV<lambda_9b23fddeb6e07811fda50075c956b5c2>@@
+.?AV<lambda_28dd3fab5b8aeb2ae37a5f72cec31eb3>@@
+.?AV<lambda_840dbb401d1e23711bd7ce0b047be2db>@@
+.?AV<lambda_3839d9e8675b7e5614543c83388bdb78>@@
+.?AV<lambda_1a2f3dc1c0008bea201d4ecf2eae8fac>@@
+.?AV<lambda_afb47dc1235e1e1b45513152cb3dfbdb>@@
+.?AV<lambda_e786b710c145886c99a7d7cb98ef2720>@@
+.?AV<lambda_5f0a704711bffa865853d90c67ad7897>@@
+.?AV<lambda_7fde547cc8416d63403507914f2a155e>@@
+.?AV<lambda_d14546a99ee09f2e72098d7a12bb7ef6>@@
+.?AV<lambda_5a2d2d1a70730a0fd97c7127dc83942f>@@
+.?AV<lambda_0ff9ba819c470129f795d253a7732646>@@
+.?AV<lambda_180ed7aea12f4ff6f29ce2f56f79cc50>@@
+.?AV<lambda_9c4a3e1c0c8179f30ef0897af8938d2a>@@
+.?AV<lambda_254eb442357f7d0a19641e0bd19c56e7>@@
+.?AV<lambda_19496e43be11b8899401c7faa633be61>@@
+.?AV<lambda_8740a69e58bd80b5508d5bfcbde23207>@@
+.?AV<lambda_e7423fa29493f3aa132e760f8f5a0ae1>@@
+.?AV<lambda_1d953102b1d3cfac13227945b17005e1>@@
+.?AV<lambda_b3271225af10c66ca54b7e4e1a39f93f>@@
+.?AV<lambda_2a15f568525046c355fb572c8ee7851f>@@
+.?AV<lambda_43789e64d1602dfd1ac408d83b628b23>@@
+.?AV<lambda_8f8ecd2f10096022edf2ec0f18c7baca>@@
+.?AV<lambda_07065cd104c3635152d1ecc24c09568f>@@
+.?AV<lambda_375cd937dcd129e744b8da9d8db14fe5>@@
+.?AV<lambda_cf094cf1809670551567dae87dd290d7>@@
+.?AV<lambda_6aba25248d730c92e24b78afa318299b>@@
+.?AV<lambda_75cbf1088e70f8226a23f42855fff4b8>@@
+.?AV<lambda_81faf8b0cc9612b2af3a88d10a25396d>@@
+.?AV<lambda_6e720f45009dc41bfef416ec677677c5>@@
+.?AV<lambda_cdd5f72f439918cd1abd60f27109e52c>@@
+.?AV<lambda_391b672d6be75cc5c311aa5e4bb26604>@@
+.?AV<lambda_e20457fe8efb83c3987b074a18e00dcd>@@
+.?AV<lambda_e8b3004983b3f5b89dcde7eb2233e1d1>@@
+.?AV<lambda_a51057b263750210fbee5e1785df1fd2>@@
+.?AV<lambda_731c1bcfa9b1a4adc268da5b5e9cc7fb>@@
+.?AV<lambda_37f10d2ebbf65cad8d29e08d2b55da86>@@
+.?AV<lambda_63db1b055a15d13a43da41f756003a3b>@@
+.?AV<lambda_5a41652d45d22f67e374a5c1132a1f95>@@
+.?AV<lambda_a4f5e4e9648f178af3d119c22ba1d604>@@
+.?AV<lambda_d0ad3f0737dae1bf29b188d01f6e3022>@@
+.?AV<lambda_6985fcf831538794171156dca4b630ce>@@
+.?AV<lambda_e89a6c45622036a21aff9312fe81b205>@@
+.?AV<lambda_9a8fea35e6f61ad039d5a94b72368589>@@
+.?AV<lambda_f790835ead19e05639674444b7f811e1>@@
+.?AV<lambda_e0dec1de7b69edb054b2691510a9b946>@@
+.?AV<lambda_65eee5122950023c0f46239828666d63>@@
+.?AV<lambda_4be5c95020b002895b25bb2c8ddba453>@@
+.?AV<lambda_6f5b027e51cec349c835f027afdc2752>@@
+.?AV<lambda_e7ae607f87611bb5483527161ba00d52>@@
+.?AV<lambda_948f624582920655a009897223e61d78>@@
+.?AV<lambda_e662038c2c1987a329b447a4a38fb7d9>@@
+.?AV<lambda_ce7bd85decf6e532e69eaa644cedc215>@@
+.?AV<lambda_addc03adafe9c91560039d68d054fb97>@@
+.?AV<lambda_6463875cd3f37cf11df93083fa2d4729>@@
+.?AV<lambda_03a46eb20452d58fbe1ac4f070c97eab>@@
+.?AV<lambda_42810fb70155e4f7054daa91ae92483c>@@
+.?AV<lambda_2881e49947f3d1aff465459c63ebf8e9>@@
+.?AV<lambda_59568e6fe3f95577423f443dee0bd723>@@
+.?AV<lambda_45b85e6f595bb0b6011c5a4e5d416fe3>@@
+.?AV<lambda_ad0e518a2defd7dff0ab37910a1edfa1>@@
+.?AV<lambda_3eb1953b9c15c7d6ca8ba7ebeba37638>@@
+.?AV<lambda_96c946084033e4fd39115e7e87d0ddc8>@@
+.?AV<lambda_c754d50368fb1ca6a86ec03b0658cc52>@@
+.?AV<lambda_239a4b3d437dac62b3cfd2c1794da703>@@
+.?AV<lambda_c6c2c28554d35ca23fb9446e2c252cf3>@@
+.?AV<lambda_a659fca628dc592f2b2aa86209111213>@@
+.?AV<lambda_9bb055d12c6b1b4ba07bde88cc8f7194>@@
+.?AV<lambda_d3774387f1c47e488a09be47e2f75de1>@@
+.?AV<lambda_1ee636250c50756bf2aefd68256e980a>@@
+.?AV<lambda_9d39e3ade8fc30f7be6e62033b01005d>@@
+.?AV<lambda_8be80162386421af9d083e7cf04a3a10>@@
+.?AV<lambda_097708557e50bafc27013a1af583152e>@@
+.?AV<lambda_3d398e9a31f8ac972b3d1146cfb88869>@@
+.?AV<lambda_c2aa13d8afa70f896f59bdf27f49a6cb>@@
+.?AV<lambda_03774df038587270dc59620833b69537>@@
+.?AV<lambda_dc86a0f89c55e4feff2fd81acdafdf48>@@
+.?AV<lambda_15724b9f05a2c841c414bed0f78831a8>@@
+.?AV<lambda_0ce954fb22184e4c2076f11217bb7073>@@
+.?AV<lambda_224ba129bd072b73a13b07b3556d33d4>@@
+.?AV<lambda_8ee870fae3662cfc8894321d055d7826>@@
+.?AV<lambda_51e7aa7b69ae430f432d3ff585a94777>@@
+.?AV<lambda_885cb91a406ee3692fc594fe6d3c8704>@@
+.?AV<lambda_e60e0655d84d3ce56b02eb5ce1f0cb3f>@@
+.?AV<lambda_0b5d3200037c3b68081be2390463a8fe>@@
+.?AV<lambda_8cc8db38c362b4c3e82130ad7ddb799d>@@
+.?AV<lambda_9b867b747bdf913c874dcf60b10fb180>@@
+.?AV<lambda_078354b1158b10afe348e98f93abd990>@@
+.?AV<lambda_5addfca086effe6658efac5726bd1489>@@
+.?AV<lambda_0731ba38af3c85f530d31c712dd3f8da>@@
+.?AV<lambda_e8fd023db26a08d900c53e670b5d94e7>@@
+.?AV<lambda_fea645f75e97fd8a85be97ac78923c9d>@@
+.?AV<lambda_42708524a459feade4d2f63ca1466aa4>@@
+.?AV<lambda_5cb959867106fdcedf55b32743275a1e>@@
+.?AV<lambda_fd74a953afbcaa0b2e2d3f78293e240c>@@
+.?AV<lambda_992472b488127b8c39cac05a08a50c9a>@@
+.?AV<lambda_6fa834367c6b624ecd61d191a19d22b3>@@
+.?AV<lambda_bfb5ddd3079610ed1f0b180d50d48358>@@
+.?AV<lambda_063ffa0ea3c182d0a95578a4ee7522d8>@@
+.?AV<lambda_c036d65384706b114c4be6308174080f>@@
+.?AV<lambda_174286515fa71d092d80e8949a12ed4d>@@
+.?AV<lambda_d12f371cebdc62d32c0d5a040e647cdd>@@
+.?AV<lambda_fd6b2d1c2b2649cb888026a286e25040>@@
+.?AV<lambda_dbde708762a77a8aa9af4d0efd87b248>@@
+.?AV<lambda_a781a56af4aed8bc776cc170eb3dd13f>@@
+.?AV<lambda_8de5e2e1dd440a1392d3ae1413330223>@@
+.?AV<lambda_4ca2c5a25cfe21e6c630f6ab647e0209>@@
+.?AV<lambda_207f5761e4897c32370bda1c953d074a>@@
+.?AV<lambda_48b0a35cfe05fd986d6d257106c0723d>@@
+.?AV<lambda_2b7467adb108ef1c70076d29849a0780>@@
+.?AV<lambda_6975b91bea076c7c9b57c30168442267>@@
+.?AV<lambda_65b7183033917035c952414deccf9a1f>@@
+.?AV<lambda_b5cc30f8eaee99bfa1a3c6ea890cac65>@@
+.?AV<lambda_dd3acbf593f0cc3fcd065e6b5dae704d>@@
+.?AV<lambda_69fe6d4ad06686caa3276dcc9e33f3a1>@@
+.?AV<lambda_4336af1eb07a049a3deae028ea25e576>@@
+.?AV<lambda_32ae02e69ecf3a6a1763fb498f65ab33>@@
+.?AV<lambda_71fd18094d6ad4d139c9cde27706520d>@@
+.?AV<lambda_0a1aaa29f9bd0c9bcdfd93eaa2fc1b55>@@
+.?AV<lambda_f3c2a9421d7b0067b41a5bfe73083300>@@
+.?AV<lambda_2111b79ff7b543b184bee8f105fbe317>@@
+.?AV<lambda_67d1f0ab681afbdf75f227c29789021d>@@
+.?AV<lambda_ad5fa15798afbea9bcf7bdcedda858a5>@@
+.?AV<lambda_cf0199159b59eabfd178695206e7571e>@@
+.?AV<lambda_111c9aa50e7b6073f8469b673b857ebc>@@
+.?AV<lambda_3c16707925f88df18dd5d7e46183275e>@@
+.?AV<lambda_94fd02ec386a7c705ca19415137fc4c6>@@
+.?AV<lambda_a498c730d071117d3867a16d477b5885>@@
+.?AV<lambda_fa5d648b4559b5ccf117c68875649c57>@@
+.?AV<lambda_764e0509050f3c8dfac19771121e3edb>@@
+.?AV<lambda_ea5b9ac8cfef6c4eff29f1a28b63e11f>@@
+.?AV<lambda_2053512ae4b8bf9201369b9db0dd8e0e>@@
+.?AV<lambda_b9ffb5a10eddf575d376bda6395f3035>@@
+.?AV<lambda_0a26ce785739a046e017b4104b17fd1e>@@
+.?AV<lambda_3bade974d81572c1f2930374c3440a52>@@
+.?AV<lambda_69cd204f37d1e52e84c37d4d469bc28e>@@
+.?AV<lambda_27841e2ddc692b73d27b446e17d113e7>@@
+.?AV<lambda_0af4ffbb15cd3728278c8205a11d1ef9>@@
+.?AV<lambda_637a5ea53e4f5df260b4b7f885fb4c89>@@
+.?AV<lambda_e8047ecbe9b63709d28579d4b481f715>@@
+.?AV<lambda_fa829f90c2952278b0fce5485d7d7542>@@
+.?AV<lambda_f711257f34ac84a0ac80cbb54ca68cc1>@@
+.?AV<lambda_1e8452bd14fd8d718f45008caaef1f06>@@
+.?AV<lambda_12f390dda83005a7bca56a1d2517c2c1>@@
+.?AV<lambda_dceaf51b266530b7846ccee76879e50b>@@
+.?AV<lambda_e1db7201c28af7fbe2ef63a84b046faa>@@
+.?AV<lambda_275bf2ab920d0570802e820b69ee5e72>@@
+.?AV<lambda_0b5d03f84de74a59068090086d0a173c>@@
+.?AV<lambda_607b8296370953ad25eddff737df0bc9>@@
+.?AV<lambda_ef93e27299db1cbfb9167ee6002fbc21>@@
+.?AV<lambda_e5a82a01ada17f4b12f29dccc5a5d9a6>@@
+.?AV<lambda_9477c9ae8aa8d934a5cebedb50334599>@@
+.?AV<lambda_5163017415bbed707cf11caaabbf3f6f>@@
+.?AV<lambda_cad49c31616d4add80d792d03022905b>@@
+.?AV<lambda_c18369e7a52ceb5e46c2f4e4e9ddc296>@@
+.?AV<lambda_0958096d7dff83f8c212bc3f99c3e2f1>@@
+.?AV<lambda_97423e0107e5b96a93a1d37bb20601cc>@@
+.?AV<lambda_c899de49e4d968001d2e151201d1b7b7>@@
+.?AV<lambda_b8c19be349304b04bd9c21dc0d1ce7a9>@@
+.?AV<lambda_ec61d24712c95dd795b3c58ccb4217a6>@@
+.?AV<lambda_7ad978451dcd7a3d72cd82318bf48e36>@@
+.?AV<lambda_5c58454e7bb7f0ee1d50c00f6b2ef8a7>@@
+.?AV<lambda_f913f8d382bede59a3b12fc3c9fb01b2>@@
+.?AV<lambda_86ef9504c746e45c3a004279a1f0416c>@@
+.?AV<lambda_aefe92765b58dc2e6658707a2c014c61>@@
+.?AV<lambda_667c45ef7d6a382c4ad473a13862b8ed>@@
+.?AV<lambda_888434638b739a9f3693670ff214a736>@@
+.?AV<lambda_5cd660237fa8a8bbfbdde119fcc43338>@@
+.?AV<lambda_c6ac465373d534acf33d1c85563f784b>@@
+.?AV<lambda_145998446d170f50fd81ed0d11ea7526>@@
+.?AV<lambda_01d93cbd599f4e901a0e145587baade9>@@
+.?AV<lambda_a1af9735cabcce9bc7b5aeb0c2e49387>@@
+.?AV<lambda_e8b43f09f0b3a2fe869d2435ded74da5>@@
+.?AV<lambda_5e04b781214913e7dbf90e7905d03beb>@@
+.?AV<lambda_5ad285cd7dc95b9a475f52fb94adac77>@@
+.?AV<lambda_552e0b60b4776a3741c24fd6de330adb>@@
+.?AV<lambda_ac71aa31e00c87a0f4f446bfb9927dbd>@@
+.?AV<lambda_0ab5f674b11395d98d185fe50b295f3f>@@
+.?AV<lambda_bb965d039bf159530e2936e57618f949>@@
+.?AV<lambda_7cc08094d59d897e40ef5e7b08776b24>@@
+.?AV<lambda_2c60d780d11fd2511b373bafd7241c58>@@
+.?AV<lambda_16f8de858e0f778ecc7683ba6bf54511>@@
+.?AV<lambda_cb267699afa3f923f28705ee387fff2f>@@
+.?AV<lambda_cf8c91c2923489f0b890a9910ab73c50>@@
+.?AV<lambda_ade4c9f5d064a61f0240f610130a163b>@@
+.?AV<lambda_b3ca68ee8f51016033f3d59adbe9602c>@@
+.?AV<lambda_6e4699a6e86c2d5d13fa29586de50ad7>@@
+.?AV<lambda_18bcd4c297287d2a6a9ad7838f719edf>@@
+.?AV<lambda_6bfdac918a4f0c801fed82a78c0c8481>@@
+.?AV<lambda_12098539d25801bfa8606a366214de92>@@
+.?AV<lambda_429bddb6614506730f647d5fc8da765d>@@
+.?AV<lambda_82ebfe8165b54c93a8529eb68ff94774>@@
+.?AV<lambda_6688bf32f17f56ba4b4361b4458b6552>@@
+.?AV<lambda_90a9fabdd20bc5e97aa1d97c6a47f7a4>@@
+.?AV<lambda_ea1a54ee42997095888cbb199b0296fa>@@
+.?AV<lambda_5a06082207e49a08c25b3ac2b2063638>@@
+.?AV<lambda_f7695a34762eca233d1ec651a88ef8d6>@@
+.?AVclone_base@exception_detail@boost@@
+.?AVexception@boost@@
+.?AVexception@stdext@@
+.?AVruntime_error@std@@
+.?AV<lambda_e55219ba2f94b8516478be221cd7f536>@@
+.?AV<lambda_7a5f97164394e88d9c8b311453f75bbb>@@
+.?AV<lambda_799226f0178b2616c1df125876260ba6>@@
+.?AV?$string_path@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@U?$id_translator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@property_tree@boost@@@property_tree@boost@@
+.?AU?$error_info_injector@Vptree_bad_path@property_tree@boost@@@exception_detail@boost@@
+.?AVptree_bad_path@property_tree@boost@@
+.?AV?$clone_impl@U?$error_info_injector@Vptree_bad_path@property_tree@boost@@@exception_detail@boost@@@exception_detail@boost@@
+.?AVptree_bad_data@property_tree@boost@@
+.?AV?$clone_impl@U?$error_info_injector@Vptree_bad_data@property_tree@boost@@@exception_detail@boost@@@exception_detail@boost@@
+.?AU?$error_info_injector@Vptree_bad_data@property_tree@boost@@@exception_detail@boost@@
+.?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AVptree_error@property_tree@boost@@
+.?AVxml_parser_error@xml_parser@property_tree@boost@@
+.?AVfile_parser_error@property_tree@boost@@
+.?AV?$clone_impl@U?$error_info_injector@Vxml_parser_error@xml_parser@property_tree@boost@@@exception_detail@boost@@@exception_detail@boost@@
+.?AU?$error_info_injector@Vxml_parser_error@xml_parser@property_tree@boost@@@exception_detail@boost@@
+.?AVparse_error@rapidxml@detail@property_tree@boost@@
+.?AU?$error_info_injector@U?$parser_error@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@D@std@@@std@@@2@@classic@spirit@boost@@@exception_detail@boost@@
+.?AVparser_error_base@classic@spirit@boost@@
+.?AV?$clone_impl@U?$error_info_injector@U?$parser_error@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@D@std@@@std@@@2@@classic@spirit@boost@@@exception_detail@boost@@@exception_detail@boost@@
+.?AU?$error_info_injector@Vjson_parser_error@json_parser@property_tree@boost@@@exception_detail@boost@@
+.?AVjson_parser_error@json_parser@property_tree@boost@@
+.?AV?$clone_impl@U?$error_info_injector@Vjson_parser_error@json_parser@property_tree@boost@@@exception_detail@boost@@@exception_detail@boost@@
+.?AU?$parser_error@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@D@std@@@std@@@2@@classic@spirit@boost@@
+.?AU?$default_delete@Vc_property_tree_leaf@PropertyTree@Configuration@Yelo@@@std@@
+<?xml version="1.0" encoding="us-ascii" standalone="yes"?>
+<OpenSauce>
+<Checksums>
+<File>
+<ID>SE_EffectCollection_PS2a</ID>
+<MD5>f28c04ba35ddfd604003a4da1f086386</MD5>
+<Path>$(WorkingDirectory)shaders\EffectCollection_ps_2_a.enc</Path>
+</File>
+<File>
+<ID>SE_EffectCollection_PS2b</ID>
+<MD5>33a976a2c63f34e074577b8aec7879ff</MD5>
+<Path>$(WorkingDirectory)shaders\EffectCollection_ps_2_b.enc</Path>
+</File>
+<File>
+<ID>SE_EffectCollection_VS</ID>
+<MD5>b96e6d97e076db701de0a172608e481d</MD5>
+<Path>$(WorkingDirectory)shaders\vsh_OS.enc</Path>
+</File>
+<File>
+<ID>PP_PPShaders_SHD</ID>
+<MD5>8a5f588f34f0d0ae96935a803fdeb8e4</MD5>
+<Path>$(CommonAppData)shaders\pp_shaders.shd</Path>
+</File>
+<File>
+<ID>GBUF_GBuffer_Shaders_SHD</ID>
+<MD5>c391b5257dc577afa3e696c12a49f2ad</MD5>
+<Path>$(CommonAppData)shaders\gbuffer_shaders.shd</Path>
+</File>
+<File>
+<ID>UI_OpenSauceUI_PAK</ID>
+<MD5>d4d3c4184ea330ce49b5c02f79ee39f6</MD5>
+<Path>$(CommonAppData)OpenSauceUI.pak</Path>
+</File>
+</Checksums>
+</OpenSauce>
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+0!010A0Q0q0
+111@1w1}1
+2A2P2p2v2
+3!363Q3a3q3
+4?4a4
+595H5S5u5
+6!7A7
+858_8
+8!9Y9h9s9
+;A;a;
+<(<3<U<
+<A=y=
+???a?
+090H0S0u0
+3?3g3
+4(434U4
+4A5y5
+7?7a7
+898H8S8u8
+9!:A:
+;5;_;
+;!<Y<h<s<
+>A>a>
+?(?3?U?
+2?2a2
+393H3S3u3
+4!5A5
+656_6
+6!7Y7h7s7
+9A9a9
+:(:3:U:
+:A;y;
+=?=a=
+>9>H>S>u>
+010Q0
+1#1E1o1
+112i2x2
+4/4Q4q4
+4)585C5e5
+8%8O8q8
+9I9X9c9
+;1;Q;
+<#<E<o<
+<1=i=x=
+?/?Q?q?
+)080C0e0
+3%3O3q3
+4I4X4c4
+616Q6
+7#7E7o7
+718i8x8
+:/:Q:q:
+:);8;C;e;
+>%>O>q>
+?I?X?c?
+111Q1
+2#2E2o2
+213i3x3
+5/5Q5q5
+5)686C6e6
+9%9O9q9
+:I:X:c:
+<1<Q<
+=#=E=o=
+=1>i>x>
+0/0Q0q0
+0)181C1e1
+4%4O4q4
+5I5X5c5
+717Q7
+8#8E8o8
+9I9X9c9
+<%<O<q<
+=I=X=c=
+0%0O0w0
+0)181C1e1
+4%4O4w4
+4)585C5e5
+576i6x6
+8/8Q8q8
+8)989C9e9
+<%<O<w<
+<)=8=C=}=
+>Q>a>q>
+?!?1?A?Y?h?t?
+0H0P0
+1!111A1Q1a1
+2&262<2S2_2q2}2
+333?3Q3]3b3p3t3
+3,454
+5Z6m6y6
+667<7V7\7
+8\9b9
+9p:v:
+<2<B<R<Z<b<j<
+=!=0=4=8=<=O=W=o=
+>&>.>C>S>[>m>}>
+?&?.?6?C?O?\?d?l?y?
+0+0;0E0M0t0
+1 1,1014181M1]1m1w1
+1P2Y2
+2L3T3a3t3
+4,444<4D4Y4i4q4y4
+5!5,565>5H5P5
+6&6064686<6@6D6b6r6
+7$7(7,707U7]7g7q7
+:K:W:_:g:
+;)<1<7<?<I<Q<X<a<
+=(=0=7=@=
+=7>^>s>
+0,0;0J0Y0h0z0
+051D1I1X1g1
+2'2H2N2\2g2J3_3~5~7
+=+=?=T=a=
+>4>J>Y>
+0*080
+1%3<3J3
+3r4y4
+4L5q5y5
+6]7~7
+7C8a8w8'919>9M9
+:":+:
+:$;/;H;T;'<=<D<I<P<V<]<e<q<T=j=q=v=}=
+=J>h>u>
+z0}1(2l3
+4J4T4
+405:5
+576*767
+9-:5:Z:o:z:
+.090T0\0
+1"1*1Z1b1
+1,272A2[2g2x2
+2C3_3j3
+4*424
+4C5W5`5
+6-6L6X6v7
+7B8#9P9H:
+?B?_?o?
+1(1;1L1W1
+2@2Z2
+3(3}3
+3X4k4s4
+656?6S6]6g6o6
+7J7Z7
+8K8W8e8
+:/:X:
+;';5;`;w;
+<7=K=W=_=r=
+=L>Z>
+>2?A?
+0T0c0s0
+0*121s1
+2q2}2
+2=3E3
+7*8O8
+8$919=9T9
+:J;m;
+=$=,=9=A=
+>(>8>W>
+?/?A?Q?v?
+102@2M2W2d2q2|2
+2d3s3
+4W4m4w4
+777?7k7
+9*929
+:$:C:P:Z:j:
+;";0;K;|;
+=A=L=T=Y?
+1*1[1w1
+1"2j2|2
+3>3Y3`3f3o3u3{3
+4(5C5I5Q5Y5a5o5
+6#6+6;6A6e6y6
+7&7<7i7v7
+8(838;8@8J8O8V8\8b8g8q8z8
+9_9g9t9|9
+5&6J6f6y6
+7!7H7a7
+989B9J9U9_9
+9.:V:&;7;T;u;
+<'<V<f<
+<.=X=i=
+><?~?
+031C1c1~1
+1%2Y2k2|2
+9F9V9
+;%<k<
+<I=O=r=x=
+1%2+2U2e2
+5;5E5M5c5i5r5
+6#6.6?6H6O6U6[6d6j6s6}6
+747=7B7G7M7Y7k7q7y7
+8H8S8
+8O9z9
+:!:&:G:R:]:h:s:~:
+:!;H;w;
+<j=u=
+4`4v4
+4J5U5
+5C7X7_7m7
+:%:7:>:S:~:
+;";H;T;
+<<=R=d=
+>&>x>
+? ?3?F?Y?l?
+1,1Z1
+202C2V2i2x2
+2U304
+5Y5d5x5
+7T8\8d8o8
+9%9.9
+9!:r:
+>=>D>I>V>j>
+?8???^?c?v?
+1!141E1Q1]1d1u1
+2$2)2:2
+4U4d4o4z4
+5!5q5x5
+5T6e6n6y6
+6(7G7T7^7
+9r9|9
+='=.=
+111:1]1c1
+5!5)51565@5K5S5[5c5i5s5}5
+5H6O6
+8R9n9
+9":^:m:x:
+<7<H<Y<
+< =U=
+=3>U>[>g>
+0#0z0
+1$161X1
+253>3E3P3|3
+4K4[4f4
+4^5g5y5
+566Z6v6
+6+7Z7d7p7v7
+7%8/878Y8
+9 9&9]9
+9F:S:_:r:
+0^1q1y1
+2I2q2
+2'313
+474c5t5
+6)686A6]6i6r6}6
+7K8S8
+:H;V;
+0.1O1[1
+1@2T2
+3)333J3Z3
+5W5a5i5
+5"6,6_6h6r6
+6V8\8
+:#;);L;t;
+='=2=?=H=Q=W=c=m=x=
+>r?z?
+0Y041I1s1-2
+3j3_4
+6(7l9
+<D<d<
+=&=,=2=H=M=s=
+?(?K?q?
+272A2I2W2]2c2|2
+3X4^4d4m4
+4F5N5[5a5l5
+6 666<6U6d6
+7v8|8
+:$;,;4;:;
+=?=[=q=w=
+=I>H?M?
+0\1h1|1
+1=2$3J3R3;4F4R4^4
+4<5X6]6p6
+7L7p7t7x7|7
+73888
+9&9G9X9i9z9
+:':2:r:
+:&;6;E;O;^;h;r;
+<(<=<X<
+=-=8=C=N=Y=d=p=
+>$>2>7><>B>I>g>q>z>
+?6?=?x?
+0$0,040<0D0I0Q0X0b0l0v0
+1&1,11161;1@1E1J1O1a1l1y1~1
+2(202<2D2L2l2s2
+32383>3C3q3y3
+4U4Z4
+5_5n5|5
+7(707
+858?8I8
+8)9@9I9l9
+:*:9:W:
+<&<U<_<j<
+=1=>=D=f=
+>E>O>Z>q>
+0S0g0y0
+4"424?4L4j4
+5M6X6{6
+6>7Z7k7
+7i8~8
+>b?x?
+4E5L5\5f5p5y5
+6$6;6D6I6O6Y6g6w6
+7%72797C7I7N7S7X7]7b7g7l7
+8%818Z8f8r8~8
+9$9K9Q9e9
+:#:o:w:
+;U;];r;};
+<Q<Y<y<
+<E=M=
+>#?;?F?Q?m?z?
+3&3Z3`3
+4A4T4\4y4
+5F6R6p6
+677=7
+7H8N8
+869B9_9
+:3:9:?:
+:6;E;
+;)<m<|<
+<"=1=
+>p>v>
+?`?f?m?
+0 1/151=1g1m1
+2 2-2>2F2M2
+3&3 5&555T5j5}5
+6.656&767[7
+=3=W=
+>#>)>6>n>
+>>?s?{?
+0$0^0i0
+0>1D1
+2Z3d3
+3S4_4z4
+5%5-53546F6L6T6
+7%7^7d7l7
+8"8^8k8
+9r9x9
+:1:J:
+:';A;k;r;
+=6=I=
+'060;0I0W0
+142F2s2y2
+4'4D4
+7!7)70797I8
+:!:K:R:g:{:
+<)<`<
+<g=v={=
+?$?6?c?i?r?~?
+282_2~2
+3=3\3l3|3
+4[4c4t4
+4+535C5I5
+737_7e7
+9 9I9Q9c9w9
+:8;@;y<
+>M>T>Z>
+0Z2k2
+313>3
+4&5,5B5
+6&616
+7e7m7
+;!;/;5;b;p;
+<&<5<B<Q<_<d<s<
+=*=N=T=Z=
+>*>A>G>M>
+?"?)?5?@?G?\?i?p?{?
+0!0Q0`0e0k0y0
+2"2>2E2J2u2
+3#3;3K3[3z5 6+626F6
+6>7P7
+8>9G9T9a9h9
+:=;T;[;
+;$<,<4<<<D<O<W<_<g<o<w<
+5)5f5
+5J6c7
+888B8O8k8
+8-9<9H9
+;(<F<c<i<u<
+=%=H=
+=Q>X>]>f>
+3$3,3:3[3n3x3
+364=4I4
+5=5D5P5
+6.63686>6Q6V6^6
+979A9
+;-;e;o;};
+;/<9<><a<z<
+=@=`=l=y=
+>'>?>G>L>V>`>g>x>
+?=?D?J?N?T?]?a?g?k?v?{?
+0"0(0.03080A0E0K0Q0V0_0c0l0p0v0z0
+1F1V1[1
+1%2A2l2
+3.3=3L3I6W6_6r6{6
+888]8
+:1;|;
+;)<@<
+2C2l2
+2%3=3e3
+3>5N5^576G6O7y7
+9/9V9{9
+9D:O:U:_:
+;E;N;W;`;q;x;
+;V<a<
+=d>u>
+?7?C?J?`?
+000<0C0I0d0i0
+1$1*171
+3@3I3S3Y3y3
+4(4>4C4c4k4s4
+5#525H5
+6,6E6d6q6|6
+7(757@7R7k7
+8*8W8w8
+8 9]9l9
+:&:l:~:
+;0;B;K;V;
+3P3T3X3\3`304
+3 3$3(3,3034383
+6=7h7
+819N9
+?G?p?
+1?1U1s1
+1@2q2
+>i>p>
+>&?A?V?p?
+3_3d3x3
+9?:R:t:}:
+=_=l=r={=
+?&???r?~?
+234c4?5
+9,:1:g:l:x:
+1&1h1
+8#858
+<]=g=
+= >$>(>,>0>4>8>
+L0P0T0X0\0`0d0h0l0p0t0
+1,2Q2
+6p7t7x7|7
+7D8{8x9
+8"8\8`8d8h8
+8@9D9H9L9P9T9
+=}=Q?X?
+0 0]0
+3_4r4
+5)6.696
+>2>D>m>
+?+?n?|?
+0*0X0f0r0
+7.8?8^8
+8/:;:Q:g:
+;+<2<G<Q=m=}=
+=;>@>
+>3?9?P?d?
+:!;E;x;
+<w<|<
+=-=@=D=H=L=P=T=X=\=`=
+=:>L>P>T>X>\>`>d>h>l>p>t>x>|>
+040{0
+1:1h1q1
+1>2l2
+7t:j;
+0^4s4
+6'777V7k7
+:8:@:
+:w;7<
+<n=u= >$>(>,>W>
+5k69:B:
+0 0$0
+1 1$1(1
+2 2$2
+;\<`<d<h<l<
+>@?D?H?L?P?T?X?
+4080<0@0D0H0p0t0x0|0
+4 4$4(4
+4P6T6X6\6`6d6h6l6p6t6
+=8?<?@?D?H?L?P?T?X?\?
+1v2}2
+= =$=(=,=0=4=8=
+H0Q0X0
+0_1f1z1
+102A2L2
+3M3X3
+454=4G4
+4+5>5R5Y5
+7$7+7i7z7
+=!=E=j=
+=A?F?
+3%4,4
+5"515@5D5H5L5P5
+;0;D;
+<(<q<v<
+<;=a=r=
+?1?n?|?
+0$0T0
+0@1T1
+3:3c3n3
+3$4j4s4
+5J5e5
+717C9
+0a1k1z1
+3T4j4
+4+5h5
+7G8N8I9
+;,;0;4;8;
+162D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+5-6z6
+=A>S>
+?Z?x?
+3+8J8t8%:^;r;w;
+;#<S<
+>->M>f>
+?@?j?
+3*4s4A5I5e5u5
+6:6m6
+6H7^7e7s7
+9%979I9
+90:\:}:
+;&<F<{<
+=3=M=f=
+4E5X5]5b5n5s5x5
+6l7p7t7x7|7
+778X8\8`8d8h8l8p8t8x8|8
+8@:D:H:o:
+;#<L<\<
+>i?p?
+4<4S4
+6K6X6d6l6
+6#7]7y7
+8?8O8g8z8
+9/9X9
+:(:f:}:
+=Y=~=
+081I1
+1(2-2A2G2x2
+6f7r8
+=Z?i?
+3#4*4
+8 8$8(8,808
+9 9$92:9:
+416 8
+:k;u;+<;<K<s<
+<*>[>|>
+7J:O:\:o:
+;6<=<
+)072H2`2
+:+;&>
+6'7.8M8
+9N:f:
+=#=(=M=
+;:;P;W;^;o;};
+< <$<(<,<0<4<8<<<@<D<
+=*=8=F=T=b=y=
+4 4$4(4,4
+646;6
+6-9=9
+=C?V?[?}?
+3/3B3I3d3
+4]4k4r4
+5'5d5
+7'7|7
+818@8D8H8L8P8i8{8
+;$;f;v;
+=J>i>x>
+W1d1p1t1x1|1
+4g9x9
+0'0,070F0W0h0l0p0t0x0|0
+3K3R3
+4 4$4(4
+9j=c>
+4M4W4
+8B9[:r:
+8S:]:o;
+;+<[?~?
+263B3W3Z4f4
+<$<0<
+>&>P>`>k>r>~>
+6"838~:
+;_<d<
+<n=|=
+3$3m4{4T6q6
+7j8t8
+869@9
+> >$>(>
+?6?D?K?[?
+97<E<
+=e>s>U?c?
+2T3b3
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=
+2g3w:
+>7>a>n>x>
+?7?=?C?u?
+0j1x1~1
+1%2/252e5s5y5
+6n7|7
+:*:5:U:_:e:o;};
+3/3Z3-4S4
+485@5F5K5Q5\5j5
+=Y?}?
+2+373R3
+3I4T4b5k5
+6.696B6X6d6
+9%909`9g9r9
+;+;D;h;
+=)=2=<=F=U=d=j=x=
+> >*>4>t>
+7a9A;
+?4?C?
+1M1p1
+425j6
+< <(<6<s<
+<q=y=
+4R4]4c4h4n4|4
+6,6H6R6`6f6p6w6
+6!727@7F7P7W7l7
+889E9S9
+3.4h4
+9E:L:e:
+>8>C>
+101D1T1d1
+2'2.2X2q2
+6i7u708
+9K:R:
+;o<v<
+2%2F2
+364H4Z4
+6?6x617
+:M:S:x:
+<(<.<9<E<Q<X<k<|<
+?&?K?
+0L0U0r0
+0)181F1
+8&9<9}9
+=@=N=Y=p=
+263F3
+:.:i:
+<)=F=X=o=
+>*>1>A>
+?*?0?<?A?K?P?\?
+0U0`0
+141A1d1u1
+<<=@=D=H=L=P=T=X=\=`=d=h=l=p=
+=)>8>F>q>
+1I1V1
+2f3v3
+3F4V4l4
+5&5+535[5~5
+80868[8
+9C9}9
+:=;>>
+?V?c?v?
+20>0C0T0h0u0
+0 1:1
+566E6e6
+6"7/7
+9-9]9
+:d<)=;=a=
+?+?P?
+1M1d1
+5r6x6
+90969[9
+<(<<<I<
+1D1d1
+2&262G2h2n2
+9"979
+;6<<<Z<`<
+?"?x?
+0;0u0
+0$1]1z2
+3f4s4
+5h5x5
+6(6W6
+q0F1U1
+2$2)282=2E2>3[3
+466F6h6
+6*7/7>7C7J7
+8$8T8
+:!:6;E;|;
+0#0f0
+0$1i1
+354Q4
+4I5X5f5)6
+7#8v9
+:%:2:E:
+<)<<<
+>1>F>h>x>
+?V?f?
+1c1L2H3a3&4b4
+4f5u5
+6E6v6
+8&82878H8\8i8X9h9
+:V;e;
+8f8u8
+9L9}9
+;8<Q<6=D=o=
+=E>J>Y>^>f>
+?#?,?
+1G2Q2
+2N5S5b5g5o5y6
+8-939I9[9l9
+;L=h=
+=3?k?
+8#9]9/:
+;[;i;
+=I=X=e=
+0)282D2
+9+9N9*:
+;&<3<
+3D3J3
+5G6M6_6e6
+0#060E0Q0k0v0}0
+1!1&111>1D1P1g1q1}1
+2'2,2<2I2f2m2v2
+353L3R3[3h3n3
+4A5f5s5
+999H9
+9*:H:X:q:z:
+;%;1;@;E;
+<;<R<\<d<s<
+=!=5=H=Q=`=q=w=~=
+>;>E>K>a>g>|>
+?8?A?P?Z?j?
+0N0W0e0n0t0
+071=1
+2'2,2L2\2b2|2
+3&3.3C3V3g3r3}3
+5>6N6_6
+; <~<
+=O=l=
+152E2
+363E3V3[3h3x3
+829<9A9I9]9m9r9
+:6:_:d:o:
+;7;B;G;T;
+<$<1<?<F<Y<
+=.=a=j=
+>">->5>F>O>\>
+? ?)?B?N?T?b?w?
+020:0B0W0b0h0n0s0x0~0
+011F1V1m1t1{1
+2$2V2e2
+3+4e4
+6%6P6V6Z6`6j6t6
+9'949b9
+9):8:F:[:b:o:
+;6;K;x;
+;I<[<l<
+1E2T2
+566E6d6
+8 8'818>8L8c8h8r8
+:*:5:9:B:T:
+<%<?<n<
+<.=j=
+>^?l?
+090s0x0
+242g2q2y2
+3%3T3^3f3V4
+5)51595X5i5n5
+7_7w7
+718>8D8f8
+8!9A9N9T9
+:1:H:
+<1<7<F<W<}<
+=5=^=j=q=
+>">'>0>G>p>|>
+?%?-?4?9?B?Y?
+30C0R0b0r0
+131D1Z1n1t1
+2.242S2d2z2
+373\3
+4.4H4X4w4
+5"5;5R5h5
+6.6Y6|6
+7:7k7
+7+8R8n8
+929J9l9
+:0:B:R:b:r:
+:>;h;|;
+;1<Y<
+=-=t=
+>$>.>8>B>L>V>`>j>t>
+?$?.?8?B?L?V?`?j?t?
+0'0J0T0]0h0o0w0
+0*1F1T1d1q1w1}1
+2@2L2R2X2e2k2q2z2
+2C3c3
+4/4C4X4z4
+5,5_5
+6 616
+7X7a7n7
+808:8@8T8]8a8f8w8|8
+9':=:E:a:j:x:
+;";5;I;X;f;
+<J<f<
+<<=I=d=
+>4>|>
+1)2j2
+2.3m3
+425v5
+5"6{6
+0y0~0
+1:1x1
+4!4+42484L4R4W4\4n4}4
+5 5/5d5
+8Y9d9
+9 :c:
+:9;};
+; =W=
+1(121<1F1P1Z1d1u1
+2M2m2
+4,4=4N4_4t4x4~4
+6(626<6F6P6Z6d6w6}6
+7[7p7x7
+8#8(8.83898>8D8I8O8T8Z8_8e8j8p8u8{8
+;s<{<
+="=(=<=B=G=_=c=m=t=z=
+>'>+>5><>B>V>\>a>f>x>
+?$?)?A?E?O?V?\?p?v?{?
+0$060E0T0c0r0
+1 1&1+1C1G1Q1X1^1r1x1}1
+2!292=2G2N2T2h2n2s2
+3/333=3D3J3^3d3i3
+4%4)434:4@4T4Z4_4w4{4
+5%515=5I5U5a5m5y5
+6%6)6/63696=6S6y6
+7$7,747<7U7^7d7z7
+8#9L9
+<"<B<V<e<
+=+=f=
+>H?Q?^?k?v?
+0!0&0+00050:0?0D0
+1!1&1+10151:1?1T1\1a1f1r1z1
+2$20252:2?2D2I2N2S2j2y2
+3$3-323:3?3J3R3[3c3k3s3
+3X4a4g4
+4?5R5X5k5
+606:6@6G6Z6_6o6u6
+7S7X7r7
+8(858X8s8
+:%:.:;:H:V:
+;";*;5;?;a;
+<$<E<
+<&=6=V=
+>*>A>a>n>t>
+?!?.?4?V?
+0)0Y0
+2*252;2L2]2d2j2p2v2|2
+21373=3C3I3j3
+3%424A4O4T4c4q4
+415@5E5K5Y5_5g5w5
+6(666H6N6
+0(0\0b0r0{0
+1,1H1x1
+252R2[2f2k2v2{2
+3W3{3
+5x5"6
+8B8P8W8]8d8k8
+8S9X9`9
+9":1:b:q:
+:";1;b;q;
+;"<1<b<q<
+<"=1=V=h=
+>"?d?
+050r0
+0"1V1h1
+9f9w9
+9$:N:
+;';S;
+?:?@?j?p?
+0*000Z0`0
+1 1\1e1
+1M2|2
+363G3
+3/4V4g4
+6&757V7\7h7
+9!939?9L9Y9r9z9
+:,:4:I:O:`:h:n:
+;f<x<
+=.>;>
+313e6
+0(060
+2#3)333R3
+6F7W7q7H8r8
+809z9
+9):::U:|:
+:\;m;
+>+><>9?v?
+1#1a1
+4(4D4
+6V7e7
+8%8A8
+9V:e:
+<'=-=w=
+>o?~?
+0%0Q0]0
+1%1D1t1
+2!2F2V2u2F3V3u364F4e4`5f5t5
+6@6F6Q6p6
+7&7e7
+9A9a9n9t9
+:&;6;u;
+<(<e<
+="=T=~=
+=3>s>f?u?
+0U0`0
+1%1?1n1
+9&9>9V9n9
+9';F;
+=1>>>D>
+?1?>?D?}?
+A0a0n0t0
+0-141a1
+2A2a2n2t2
+2A3a3n3t3
+4A4a4n4t4
+6A6a6n6t6
+6A7a7n7t7
+7!8A8N8T8
+8X9_9
+:Y;h;u;
+;S<k<
+<V?e?
+A0N0T0
+1!1.141
+2!2.242q2
+3!3.343q3
+5A5a5n5t5
+5)606a6
+7'7>7
+8*869E9i9
+9!:.:4:q:
+<&<5<y<
+<9=u=&>
+?'?>?
+3t445=5
+647i7x7
+8S8\8b9k9
+:S<k<
+=+=B=Y=j=
+?q?~?
+0A0a0n0t0
+111>1D1q1
+2A2a2n2t2
+2!3A3N3T3
+414>4D4q4
+6$6a6
+9!9.949q9
+:1:>:D:a:
+;!;.;4;Q;q;~;
+<Q<q<~<
+=A=a=n=t=
+>Q>q>~>
+?Q?q?~?
+1!1.141
+2(262W2n2
+3(363W3n3
+5(555
+5)686E6
+7(757
+8z8$9-93:<:
+::;i;x;
+<!=p=
+=#?;?S?k?
+090H0T0
+111Q1^1d1
+2!2.242a2
+3Q3q3~3
+3!4A4N4T4
+4Q5q5~5
+7A7a7n7t7
+7Q8q8~8
+8A9a9n9t9
+:A:a:n:t:
+:!;A;N;T;
+<1<><D<
+=H=O=
+=>>y>
+1i1x1
+2i2x2
+393H3U3
+7Y7h7u7
+9):8:E:
+:I;X;e;
+;I<X<e<
+=(=5=
+=t>}>
+091H1U1
+4)585E5
+5)686E6
+7T8]8
+9I:X:e:
+;(;5;
+;r<{<
+0n142=2
+3)484E4
+5R6[6
+6*7a7
+030K0c0{0
+1!1;1S1k1
+2+2C2Y2s2
+333K3c3z3
+646B6(7u7
+8q8~8
+919>9D9
+:A:a:n:t:
+:1;Q;^;d;
+<!<.<4<
+=Q=q=~=
+>$>a>
+?Q?q?~?
+0Q0q0~0
+2Q2q2~2
+5)585D5
+5!6A6N6T6
+7$7Q7q7~7
+7A8a8n8t8
+919>9D9
+:$:a:
+;!;.;4;q;
+=$=a=
+292H2T2
+313Q3^3d3
+4!4.444a4
+5Q5q5~5
+5!6A6N6T6
+7!7.747q7
+818>8D8
+9$9q9
+:!:.:4:q:
+<$<q<
+?$?I?X?d?
+0A0a0n0t0
+111>1D1q1
+213Q3^3d3
+414>4D4
+4!5A5N5T5
+6!6.646
+717>7D7
+8!8.848
+9!9.949
+:!:.:4:
+<!<.<4<q<
+=I=P=q=
+>Q>q>~>
+?A?Y?h?v?
+2"2A2N2T2
+2Q3q3~3
+5$5q5
+616>6D6
+7!7.747i7p7
+8$8A8Y8h8v8
+9Q:q:~:
+<&<G<^<
+<C=[=s=
+>1>>>D>}>
+>!?A?N?T?
+A0a0n0t0
+0A1a1n1t1
+2A2a2n2t2
+2c3{3
+3f4u4
+4Q5^5d5
+516Q6^6d6
+717>7D7y7
+7!8A8N8T8
+9 9a9
+;1;>;D;
+<!<.<4<i<p<
+=)=8=F=g=~=
+>$>K>x>
+0Q0q0~0
+1;1h1
+1!2.242q2
+2&3J3V4e4-5
+5!616A6
+7F8W8q8
+9)9X9&:5:L:{:
+8=8K8
+939A9O9
+:#:3:
+;(;u;
+>8>F>z>
+?K?q?
+020N0}0
+1H1V1a1
+2+262d2r2}2
+3+3;3^3
+4&464
+6@7c7
+798_8
+9g9s9
+:#:Q:_:j:
+;H;S;
+<C<Q<_<
+=,=7=e=s=~=
+>:>H>S>
+?N?c?q?
+#010<0j0x0
+1*1?1M1X1
+1+2N2
+3[3k3
+415A5g5{5
+7%7Y7w7
+9J9t9
+9D:X:
+:%;3;>;l;z;
+<*<7<E<
+1B1J1
+436n6
+)383F3z3R4
+5V6h6F7X7
+8P9T9X9\9`9d9h9l9p9t9x9|9
+;';I;
+=n>F?V?
+0,0B0O0v0
+2d2F4V4
+5:6(9M9
+;7;r;z;
+;@<j<
+=?=J>
+8 8$8(8,808
+3%3D3t3
+5I5[507
+86:G:&;7;`;
+>">8>N>d>z>
+?9?H?T?o?
+162E2r2z2
+363E3Y3d3
+5J5v5
+6&656F6m6
+:6:c:
+;D;q;
+;w<W=<>
+4A4a4n4t4
+5!5.545a5
+5!6A6N6T6
+7>7F7Q7q7~7
+8!8A8N8T8~8
+9!9.949Y9q9
+:A:a:n:t:
+;!;.;4;a;|;
+<,<B<X<n<
+=4=J=`=v=
+>&>I>X>d>
+0)1u1
+3>3q3
+:6:E:V:
+<J<v<
+=6=E=V=
+?J?v?
+0&050F0m0
+262E2V2}2
+323z3
+3'4l4
+6Q6v6
+7M7y7
+8<8l8
+8,9\9
+:L:|:
+;<;a;
+<5<?<I<f<
+=&=U=_=i=
+6(696>6V6^6h6x6
+7A7q7
+9$9E9
+<6<G<
+</=G=v=
+>#>v>
+!0A0N0T0
+111Q1^1d1
+2$2Q2q2~2
+313>3D3q3
+414Q4^4d4
+5$5Q5q5~5
+616>6D6q6
+717Q7^7d7
+8$8Q8q8~8
+919Q9^9d9
+:A:a:n:t:
+: ;0;A;a;n;t;
+; <0<A<a<n<t<
+=0=@=Q=q=~=
+>9>Q>q>~>
+?1?Q?^?d?
+0 0-040@0Q0q0~0
+1$1Q1q1~1
+2!2.242a2v2
+3#3)3.3>3g3
+374X4a4m4s4y4~4
+5$5Q5b5x5
+5)686D6_6
+858@8Q8e8l8s8z8
+:+:A:a:n:t:
+;!;.;4;V;[;j;q;
+<!<6<E<q<
+2O3^3
+6+6<6M6^6o6
+7"7+727;7B7K7R7[7b7h7q7w7
+848:8C8H8r8x8
+9<9F9a9
+:C:L:`:~:
+;);8;E;d;
+=(=Q=^=d=
+>1>Q>^>d>
+?&?S?]?q?
+0L1r1
+2<2C2Y2|2
+363\3c3s3
+3 4`4
+5N5x5
+7(898T8{8
+9,:J:
+=I=m=
+?*?C?O?Z?`?j?q?
+0Y0k0{0
+1+111L1
+1b2@4
+5.5=5g6r6
+6S7k7t8
+8G9Y9g9p9
+:8:K:T:e:u:{:
+;!;2;7;
+=j>w>
+?i?{?
+3>3a3
+3F4U4
+5$5@5[5k5{5
+9V9g9
+9-:I:k:
+;f;v;
+=$=H=c=
+>'>A>a>n>t>
+?$?F?V?f?l?
+070Q0t0
+0V1d1{1
+1k2q2}2
+3m4v4
+6(6v6
+7F7X7
+7.8V8h8
+8+9e9s9B:f:u:
+;%;I;S;g;
+;D<&=5=l=~=
+=c>r?
+4b5t5
+9>9L9
+9":8:
+464H4
+495i5
+566H6
+7=7e7
+7F8V879
+9W:b:h:m:s:
+;%;.;7;B;H;S;^;g;m;w;
+<6<O<[<c<i<
+<#=<=B=c=
+>:>@>U>]>i>~>
+0T1Y1
+5)525
+6U6q6
+;T;v;
+=W>f>
+?.?P?
+90b0q0
+4<5@5
+5_6?7v7
+8%888F8L8P8Y8^8g8o8
+9F9U9n9
+:I:|:
+;";0;=;C;I;T;\;d;s;
+<1<d<|<
+=.=]=d=m=
+='>->K>X>
+?:?l?
+,000j0v0
+1G1N1\1
+2(2K2Y2o2
+3 3+32383Z3n3
+4"4;4[4
+5,5a5f5p5v5~5
+6 6%6+656B6R6Z6d6i6o6y6
+7*70757@7G7L7R7X7y7
+8)858=8]8
+9#9*9X9\9`9d9h9l9p9t9x9
+:9:?:F:M:a:l:t:
+;#;+;6;E;N;V;f;p;x;
+<0<D<R<W<
+=)=1=6=Y=c=u=
+>">5>=>G>M>W>z>
+?"?0?4?8?<?@?D?H?L?P?T?X?\?o?w?
+0 0(0:0B0H0Y0c0y0
+181>1R1X1b1h1n1
+2#252B2L2v2
+3!3S3]3b3l3
+4&4W4_4n4w4
+5&5+50565=5B5G5L5U5Y5j5o5
+6)666?6P6j6}6
+7"787h7q7
+8/8?8Q8
+:C:M:a:
+;!;.;4;V;
+;#<-<A<W<a<g<q<{<
+=%=,=2=A=G=z=
+>0>4>8><>T>[>p>t>x>|>
+>,?0?4?8?<?@?D?H?L?_?
+434U4{4
+5 5$5(5,5054585<5Y5
+6 6$6(6,60646J6S6a6
+7'707G7P7\7
+7'808<8
+9f9o9v9
+9-:\:f:
+<*<><^<d<w<
+< =e=
+?-?b?
+0-0b0B3K3R3
+7 7/7>7M7\7k7z7
+9"939S9d9u9
+:$:4:C:J:R:X:g:}:
+;/;Y;j;
+=4=>=O=
+3=3F3b3p3y3
+5f6x6
+7D7[7x7
+8/8?8Q8
+:(:6:E:a:
+<+<<<N<l<Z=
+>7?z?
+&070T0u0
+1F1W1
+2-2Y2h2v2
+4&565S5
+6F6U6t6
+9&9S9]9q9
+:&:S:]:q:
+;1;>;D;f;w;
+<5<Q<q<~<
+=$=F=W=u=
+?!?5?;?J?[?e?s?
+b1r1|1
+2(222F2P2Z2e2
+5!525G5J6
+7#747J7`7f7
+8 8&8C8T8j8
+9*9@9F9c9t9
+:#:4:J:`:f:
+; ;&;C;T;j;
+<*<@<F<c<t<
+="=.=T=[=e=p=
+>'>/>I>R>b>r>
+?#?*?5?=?c?j?t?|?
+0 0*0/0I0P0Z0_0
+111X1
+1-2\2f2
+3&353N3}3
+3)4W4d4v4
+5!5H5y5
+6H6Y6t6
+8&8-868@8J8T8
+<\<q<
+>#>6>
+>'?7?
+(090J0^0
+1>1h1y1
+2&3X3b3j3}3
+4i4s4
+5#555C5f5
+686U6y6
+8(8C8S8c8u8
+:&:O:\:
+<U=q=
+>%>s>
+4Q5^5d5
+6A6a6n6t6
+7$7F7u7
+8&858N8}8
+8)9W9d9w9
+<<<J<R<o<
+=.=O=V=[=`=
+4 4+494C4R4b4r4|4
+4*535E5N5T5^5h5r5|5
+6$656F6W6h6y6
+757@7e7
+9"9+9
+:+:b:u:
+<9<><O<g<|<
+='=,=1=6=;=F=K=P=U=Z=e=j=o=t=y=
+>#>)>5>>>D>Q>Z>`>f>t>}>
+?&?0?@?J?P?d?n?x?
+0;0B0W0
+1,1?1E1S1Y1h1s1y1
+2#2)2=2F2`2l2s2z2
+4G4[4
+5H5Q5}5
+616_6g6U7
+8)8.8F8N8X8q8
+9!:.:4:V:
+;!;.;4;a;
+=L=V=q=
+>M>|>
+?%?T?^?f?w?
+0'0-050G0x0
+0=1[1y1
+242>2F263e3o3y3
+414Q4^4d4
+5*5A5a5n5t5
+5-7U7h7
+8@8f8k8|8
+969u9~9
+9%:2:e:r:
+;);A;R;c;
+<+<9<Z<v<
+=2=R=j=
+=k?w?~?
+5D5j5
+5D6Q6_6
+8o9$:
+:m;@=U=}=
+2<2Y2v2
+4(464B4
+8.8B8w8|8
+9X9y9
+9]:g:r:
+=#=?=G=M=T=d=k=q=x=
+>(>2><>U>a>p>z>
+?#?R?Y?
+0$0N0g0m0u0
+1"1/1B1U1b1m1}1
+2!2+2R2
+3#3.3>3K3V3b3r3
+4"4+414@4X4h4t4y4
+6=6t6
+7f7n7
+8+8;8C8T8a8i8q8
+9-959D9X9k9{9
+97:a:s:
+:!;0;q;y;
+<A<L<
+=*?9?L?[?
+2'24282C2N2T2Z2d2n2r2x2|2
+3&3*30343:3>3D3H3N3X3b3m3u3
+4'414;4E4O4Y4c4m4w4
+5)5c5
+6 6*646;6p6
+7!7M7a7i7r7
+8I8P8a8q8x8}8
+8"9'9.9L9T9Z9u9
+:%:*:4:9:>:I:a:f:p:
+;8;S;c;s;
+=&=U=_=i=q=|=
+>&?7?
+Q0^0d0
+1A1a1n1t1
+1%2/2:2Q2j2y2
+353X3/4<4D4Q4^4f4l4v4
+8&8.868>8F8N8d8l8t8
+9&9.969>9F9N9d9l9t9
+:w:6<f<o<{<
+="='=6=;=C=H=R=X=\=b=f=q=u={=
+>.>4>>>I>Q>[>e>o>y>
+?)?0?A?Q?X?]?e?j?v?
+0?0`0
+1A1I1R1b1
+2$2.252h2
+3 3B3M3Z3_3j3r3
+4)4A4F4P4h4
+6/676%7S7[7g7v7
+8(868F8c8
+9F9V9s9
+:3:=:Q:q:~:
+;1;>;D;f;
+;:<E<e<t<
+=,?4?<?
+0-1L1
+1x2|2
+3 333p3}3
+9 9$9(9,90949S:X;
+=;>C>
+4 4$4(4,4044484<4
+:7;F;
+K0u0|1=2{2
+===F=i=x=
+?C?K?W?f?u?
+0&060S0
+161F1c1
+1#2-2A2a2n2t2
+3!3.343V3
+4@4I4a4
+6>6O6j6
+8H8Y8t8
+:):D:
+:";g;
+;F<U<o<
+> >O>y>
+>.?h?
+2V3h3
+415B5z5
+6\6m6
+92:V:
+=E>)?;?L?c?h?m?
+1H2m2
+3Z4r4
+5;6Z6_6q6
+7,7P7
+:C<]<w<
+>F>T>Z>
+0S0w0
+1L1z1
+4 5C5
+6*6A6
+758W9
+9G:`:
+<3<U<
+=9=S=d=r=%>
+1f1v1
+1&232s2
+4&4l4
+6,6r6
+:F:X:t:
+;4;O;_;o;
+=3=;=D=S=f=u=
+=&>5>Q>
+0&0.080F0U0
+253;3
+3O4^4
+566F6c6
+949`9l9
+:%:U:q:
+: ;q;
+<4<d<
+213>3D3
+4$4a4
+5&5S5]5q5
+616Q6^6d6
+6f7v7
+; ;$;*;.;4;C;M;V;[;j;o;w;};
+<(<L<Q<^<
+=3=8=B=S=\=
+=">+>J>O>Z>}>
+?$?G?L?V?z?
+0%050j0y0
+1+1D1I1T1a1e1p1{1
+2 2$2*242>2I2Q2[2e2o2y2
+3(323<3F3P3Z3d3o3w3
+4 4*444;4p4
+5!5M5a5i5r5
+6U6Z6k6{6
+6"7A7F7R7u7z7
+8(8X8a8
+9/9A9o9w9e:
+;(;9;>;V;^;h;v;
+=$=F=s=}=
+>$>Q>q>~>
+?:?C?R?X?c?r?x?
+0#02080C0R0X0c0r0x0
+1"1,1;1A1Q1]1r1
+2)2@2T2`2h2p2
+3.3@3
+4(454G4Y4o4}4
+4-5>5H5X5j5
+6'666G6X6i6z6
+7=7R7
+7(8=8
+9)9<9I9r9
+:\:d:l:
+=0=;=O=\=j=y=
+>#>0>E>s>
+?.?7?@?W?_?
+0.1X1i1
+1"2]2
+4N4x4
+5,666Q6x6
+6-7\7f7
+:#:3:p:
+;1;M;X;`;p;
+<5<Y<
+= =6=I=^=m=
+>*>7>D>Q>~>
+>h?y?~?
+1F1W1
+2q2~2
+3$3F3u3
+3%4/4:4Q4q4~4
+5=6B6H6R6\6p6
+6(7D7S7
+8$838
+9Z9_9e9o9y9
+:=:T:Z:d:n:z:
+:.;R;d;
+<5<:<F<L<Q<]<d<j<p<
+=4=D=h=
+>_>o>
+>'?w?
+212<2C2v2|2
+3$3,353:3G3M3R3[3`3m3s3x3}3
+4'4-43484Z4r4
+5K5V5
+6'6I6v6~6
+8F9V9
+;:<C<I<
+<"=V=h=f>x>
+?&?5?
+1D2S2
+264F4
+4+525L5P5T5X5
+5,696
+7,7Z7
+8U8]8q8
+969A9H9R9r9
+:O;};
+=*>r>
+>@?g?
+0"0(0/03090C0J0N0T0^0e0i0o0s0y0
+1$1/161D1I1N1U1b1l1v1
+2%2/252J2t2
+4A4]4
+555N5
+556B6f6m6
+7&7/787E7n7
+:$:V:h:
+;-;b;
+;&<8<u<
+?'?1?;?F?N?
+0#1b1=2
+7G7]7}9
+;'<A>
+;0K0Y0
+393C3
+3F4X4X7
+7)8`8
+8V9h9z9
+<J<}<;=
+>h>n>
+>(?v?
+0A1a1n1t1
+1%3y4
+6|7t9{9
+?\?e?
+0K0W0[0c0g0
+0M1s1
+2*212T2X2\2`2
+3 3$3V3e3
+3'414m4
+6!7A7N7T7
+9N9`9r9
+;)<0<7<
+=$=D=M=\=e=n=
+>$>S>
+?:?A?H?O?f?u?
+2M2S2
+2D3f3u3
+767?7I7
+929i9
+:f;u;
+;&<4<a<
+?$?1?:?J?S?
+030d0
+1(111A1J1
+172H2Z2~2
+353E3T3
+4!494s4
+5D6V6f6
+6&757g7~7
+7?8i8
+;H;L;P;T;X;\;i<
+=.=B=
+>Z?h?y?
+5#5-5
+676^6z6
+6%7;7
+8):2:q:
+0+050
+1$2/2{2
+2&383
+4.4\4c4j4
+5"5/5Z5a5h5
+5Q6p6
+7Z7l7y7
+:G:S:a:
+:@;K;t;
+=9=X=
+=$>(>w>
+2w3N4h6
+7c7i7
+8%879}9
+:>:D:[:t:
+:>;z;
+2*3/3Y3j3
+4f4x4
+7V7h7
+8*8A8G8M8
+9(9.9:9@9I9}9
+:::z:
+:[;b;r;
+;`>m>|>
+>&?@?D?H?L?P?T?X?\?g?
+484<4@4D4V4e4
+5 5\5
+5V6e6
+6'717m7
+8i8x8
+;9;v;
+;S<Y<f<x<
+=5=r=
+>$>@>[>d>v>
+?K?{?
+0(060
+5?6Y6n6
+777X7
+8(8.8L8b8v8
+9'949d9
+:7:K:m:
+<6=M=
+>%>*>
+1 1%1f1x1
+2 2U2\2c2
+333}3
+4C5K5R5Y5v5
+6(6X6_6
+=V>e>
+e0q0v0
+1_3i3o3{3
+3"414F4R4W4c4m4
+5!6+616=6G6\6b6l6~6
+9#9*959f9u9
+:&:5:O:g:
+<#<b<k<
+=*===D=K=v=
+>5><>]>d>i>t>
+364B4S4_4d4p4z4
+4&525C5O5T5`5j5w5
+7Z8a8f8
+9#9X9b9
+9d:h:l:p:t:x:
+;o;'<O<
+=(=.=u=
+>'>.>A>I>P>W>
+>+?3?:?A?
+00:0B0I0^0f0m0t0
+1(151
+1&282
+3E3f3x3
+4A4f4x4
+4c6V7h7
+8(8P8_8
+=S=w=
+?&?5?~?
+0#1)1H1
+2%3,333U3e3x3
+4$4K4R4)5?5R5o5
+5R6t6
+8 8$8(8,8
+8&959k9
+<;<B<c<j<u<
+=,=3=V=d=~=
+0/060Q0f0u0
+1-141;1]1m1
+2%2B2I2j2q2v2
+2&585W5^5
+7+727
+828O8|8
+:&;=;
+=;=B=c=j=u=
+>'>.>U>\>g>
+>Q?f?t?
+0=0M0f0v0
+1"1)1J1Q1V1a1
+555<5G5
+<(<8<R<v<
+<B=X=f=o=x=
+?2?l?~?
+$0Z0h0
+1U1k1y1
+2%242X2s2
+3P4W4\4
+495K5\5
+626g6
+6&787
+878G8X8j8q8x8
+:b:l:q:
+;8;@;Q;|;
+<&=8=Y=&>4>_>
+?5?D?_?q?
+171W1
+7!818:8?8E8W8b8
+939:9E9
+:*:=:D:K:v:
+;5;<;];d;i;t;
+;$<F<X<w<~<
+<F=X=
+=A?S?l?
+040>0D0M0
+131:1E1v1
+2;2B2M2j2s2
+3(3G3N3u3|3
+4?4c4j4
+5%5E5L5m5t5y5
+6f7x7
+:(:1:6:<:M:`:Q=p=
+>&>F>X>
+)0G0f0t0
+2@3m3
+<3<?<f<
+2>2n2
+2f3v3=4C4
+6F7X7
+728F8U8
+8+9V9e9
+9':v:
+;[;f<u<
+0%0;0^0
+5Q5b5r5
+:%:;:_:
+<%<;<[<
+<6=F=\=|=
+>&>4>X>&?4?J?
+V0d0z0
+1&1/1K1Z1c1
+2H2W2v2
+363E3F4V4m4
+6.6g6
+6'7\9
+=f>u>
+072F3U3
+4A4<5
+:f;x;;<(=/=
+3I4I5[5l5=6
+?*?R?v?
+1!1v1
+1(262I2X2c2
+3N3t8
+;e<I?n?
+,5054585<5@5D5H5W5j6
+6?7S7
+;N<|<
+> >'>5>9>?>C>I>M>X>_>h>v>
+?(?i?
+0F0t0
+4&5_5
+:&;5;
+<9<K<Y<k=V>h>~>F?X?n?
+60G0]0
+7V8g8}8
+9f:w:
+;';=;
+<&=8=W=u=
+=&>8>
+5*5J5\5v5
+5N6j6o6y6
+868E8
+9*9/999J9j9|9
+<*<<<V<e<
+<.=J=O=Y=j=
+?+?7?
+0D0W0y0
+2I2[2l2
+4,4|4
+5M5g5v5
+5<6a6
+7%747>7H7
+9I9[9l9
+;,;|;
+<K<e<t<~<
+=*>D>S>]>g>
+0&050?0L0
+6\6v6
+6*7R7w7
+8!8+8Y8l8
+99:a:u:
+;#;-;Y;m;
+<"<B<y<
+<I=q=
+>+>5>?>i>|>
+1-171A1f1y1
+3(3.3L3f3
+4"5:5
+606H6
+677j7q7}7
+8&8-898C8b8i8u8
+9#9*969@9w9~9
+=\>q>
+6;7e7
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3
+022;2
+8Z9`9
+-0H0j0
+2~7|8
+3+4r4
+6[7p7}7
+708=8q8
+:J:Z:
+:I;N;i;
+<#<1<6<l<
+=P=T=X=\=`=d=
+> >$>
+0O0Y0s0
+2,2J2D3e3w3
+4 474F4L4_4t4
+5#5[5a5g5m5s5y5
+6&6/6b6h6n6t6z6
+7&7e7
+929H9N9a9g9
+9-:M:`:e:k:
+;";6;
+;!<-<J<g<t<z<
+= =&=,=2=
+? ?%?@?E?`?f?
+0F0M0 2,212?2C2\2
+2_3f3
+707H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+7h8l8p8t8
+:#:/:A:M:R:`:d:}:
+;';>;
+<4=:=
+? ?$?1?H?N?T?b?h?
+3;4C4K4
+5J5Y5h5
+6[6~6
+727N7
+8 8&8,828;8I8`8k8
+9*9I9^9h9
+:0;Z;
+=3>o>
+>??j?
+R0a0i0
+1;1V1v1
+2(3v3
+3,4k4
+465g5
+576N6n6
+7:7g7
+7$8o8
+:>:c:
+:';f;
+=(>c>
+?:?j?
+102h2
+3J4z4
+6&6s6
+6*7k7
+9`9.:
+: ;`;
+;<<u<
+< =`=
+2>2c2
+4;5V5
+6 7f7
+9:9j9
+9D:r:
+<:<j<
+?:?j?
+1:1j1
+2$3R3
+627c7
+7*8t8
+8%9t9
+94:X:e:{:
+> ?w?
+0%1J1
+5&6`6
+708e8
+9*:Z:
+:P;z;
+;,<_<k<
+< =`=
+=">\>
+>*?g?
+0(1A1d1
+2J2z2
+4:4j4
+7?7h7u7~7
+9@9^9v9
+:#;+;1;9;O;W;
+;5<m<
+<&=>=V=
+>!>)>@>t>
+?&?z?
+131N1p1
+2R2z2
+263t3
+4$4P4
+5 6h6
+7.8b8
+929F9f9
+;:=j=
+=,>l>
+?6?Z?
+3:3w3
+526t6
+:+:}:
+;7;A;I;_;q;y;
+;'<1<9<O<b<f<r<v<
+=6=O=U=^=h=r=
+>&>?>E>N>X>b>t>
+?&???E?N?X?b?v?
+0/050>0H0R0d0z0
+1/151>1H1R1f1
+2 2)2/2w2}2
+353@3J3W3n3x3
+4&4?4E4N4X4b4y4
+5S5e5q5
+6!616A6Q6a6q6
+7!717A7Q7a7q7
+8!818A8Q8a8q8
+9!919A9Q9a9q9
+:!:1:A:Q:a:q:
+;-;7;S;k;
+< <-<D<N<X<b<r<
+<#=;=Y=d=
+>->7>S>k>
+?-?7?V?`?m?
+0 0-0D0N0X0b0s0
+1=1G1Q1
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+9X9\9`9d9l9p9t9x9|9
+: :$:(:,:
+;<;h;
+; <(<0<8<@<H<P<X<`<h<p<x<
+=P=T=X=\=`=d=h=l=p=t=|=
+> >$>(>,>0>4>8><>@>D>H>P>x>|>
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0
+1 1$1(1,1014181<1@1D1`1d1h1p1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3p3x3
+5064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6
+7 7$7(7,7074787<7@7D7H7L7P7T7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888x8
+9 9(9,94989@9D9L9P9X9\9d9h9p9t9|9
+:$:(:0:4:<:@:H:L:T:X:`:d:l:p:x:|:
+;$;,;4;<;D;L;T;\;d;l;
+;0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+>X>\>x>
+H1p1t1x1|1
+4282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2
+=$=0=<=H=T=`=l=x=
+>,?0?4?8?<?@?D?H?L?P?
+4:8:<:@:D:H:L:
+; <$<(<,<
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+: :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=P=T=X=\=`=d=h=l=p=t=x=|=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+: :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+: :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6L6P6T6X6\6`6d6h6l6p6t6x6|6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+: :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+>L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,1014181<1@1D1H1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+: :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+: :$:(:,:0:4:8:<:@:D:H:L:P:T:X:\:`:d:h:l:p:t:x:|:
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+2L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+8 8$8(8,8084888<8@8D8H8L8P8T8X8\8`8d8h8l8p8t8x8|8
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+> >$>(>,>0>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0 0$0(0,0004080<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+1 1$1(1,101
+3 3$3(3,3034383<3@3t3x3|3
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7p7t7x7|7
+70>4>8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+? ?$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+0D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+5 5$5(5,505T5X5\5`5d5h5
+6 6$6(6,60646
+7 7$7(7,7074787<7@7D7H7L7P7T7X7\7`7d7h7l7
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+: :$:(:,:0:4:8:
+; ;$;(;,;0;4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;|;
+< <$<(<,<0<4<8<<<@<D<H<L<P<T<X<\<`<d<h<l<p<t<x<|<
+= =$=(=,=0=4=8=<=@=D=H=L=P=T=X=\=`=d=h=l=p=t=x=|=
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3 3$3(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3x3|3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+5T7X7\7`7d7h7l7p7t7x7|7
+>`>d>h>l>p>t>x>|>
+0 0$0(0,0004080<0\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+3\3`3d3h3
+4 4$4(4,4044484<4@4D4H4L4P4T4X4\4`4d4h4l4p4t4x4|4
+5 5$5(5,5054585<5@5D5H5L5P5T5X5\5`5d5h5l5p5t5x5|5
+6 6$6(6,6064686<6@6D6H6L6P6T6X6\6`6d6h6l6p6t6x6|6
+7 7$7(7,7074787<7
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+P6T6X6\6`6d6h6l6p6t6x6|6
+9 9$9
+2,20242<2T2d2h2x2|2
+3 3(3@3D3\3l3p3x3
+<$<,<4<<<D<L<T<\<d<l<t<|<
+=8=D=d=p=
+>0>8>@>H>P>X>`>l>
+?0?8?D?d?p?
+0(0H0T0t0
+1 1(101<1\1d1l1t1|1
+2 2,2L2X2x2
+3$3,343<3D3L3T3`3
+4$4D4L4X4x4
+5(5H5P5X5d5
+6 6(606<6\6d6l6x6
+7$7,747<7D7L7T7\7d7l7t7|7
+8$8,848@8`8h8p8x8
+9$9,989\9d9l9t9|9
+:8:@:H:P:X:d:
+;,;4;<;D;L;T;\;d;l;t;|;
+<$<,<8<X<d<
+=0=<=\=h=
+>$>,>4><>D>L>T>\>d>l>t>|>
+?0?8?@?H?P?X?d?
+0(00080D0d0l0t0
+1$1,141<1D1L1X1|1
+2<2D2L2T2\2d2l2t2|2
+3$3,343<3D3L3T3\3d3l3t3|3
+4$404P4X4`4h4t4
+585@5L5l5t5
+646@6`6h6t6
+7$7,747<7D7L7T7\7d7l7t7|7
+8 8,8L8T8\8h8
+9<9D9L9X9x9
+:$:,:4:@:`:h:p:|:
+;(;L;T;\;d;l;t;|;
+<$<,<4<<<D<L<T<`<
+=$=D=L=X=x=
+>$>D>P>t>|>
+?$?,?4?@?`?h?p?x?
+0$000P0X0`0l0
+1<1D1L1T1\1d1l1t1|1
+2 2(20282D2d2p2
+3,343@3`3l3
+4 4,4L4X4x4
+585@5H5T5t5
+6$606P6X6`6l6
+7(707@7d7l7t7|7
+8$8D8P8p8
+9$9,949<9D9L9T9\9d9l9t9
+:$:,:4:<:D:L:T:\:d:l:t:|:
+; ;@;L;l;x;
+<$<,<4<<<H<l<t<|<
+=8=D=d=p=
+>$>0>T>\>d>l>t>|>
+?$?,?8?X?`?h?p?
+0 0(00080D0d0l0t0|0
+1 1,1L1T1\1d1t1|1
+2,242<2D2L2T2\2d2p2
+3$303P3\3|3
+4 4(40484P4t4|4
+5<5D5L5T5\5d5l5t5|5
+6 6,6L6T6`6
+7$7,747<7H7h7t7
+8(848T8`8
+9,989X9`9h9t9
+:(:0:8:@:H:P:X:d:
+; ;D;L;T;\;d;l;t;|;
+<4<<<D<P<p<x<
+=$=,=4=<=D=L=T=`=
+>$>,>4><>D>L>T>\>d>l>t>|>
+?$?,?4?<?D?L?T?\?d?l?t?|?
+0(0H0P0X0d0
+181@1H1T1t1|1
+2 2(20282@2L2l2t2|2
+3 3,3L3T3\3h3
+4$4,484\4d4l4t4|4
+5 5(545T5\5h5
+6$6,646<6D6L6X6x6
+7$7,747@7`7h7p7|7
+8(808<8\8d8p8
+9$9D9P9p9|9
+:$:0:P:X:`:l:
+;8;D;d;l;x;
+<$<0<P<\<|<
+= =(=0=8=D=d=x=
+>,>8>X>d>
+?(?H?T?t?|?
+0 0(000<0\0d0l0t0
+1<1H1P1t1|1
+2 2(242T2`2
+3$3,343<3D3L3T3\3d3l3t3
+4$4,444<4D4P4p4|4
+585D5d5p5
+6$606P6\6|6
+7$7,747<7H7h7p7|7
+8 8@8H8T8t8|8
+9 9(949T9\9d9p9
+:$:,:8:X:`:l:
+; ;,;L;X;x;
+< <@<H<P<\<|<
+=$=,=4=<=D=T=\=l=t=|=
+>0>8>@>L>l>t>|>
+?(?L?T?\?d?l?t?|?
+0<0D0P0p0|0
+1(141T1\1h1
+242<2D2L2T2\2d2l2t2
+3$3,343<3D3L3T3\3d3l3t3|3
+4$4,444<4D4L4T4\4d4l4t4|4
+5$5D5L5X5x5
+6 6@6H6T6t6
+7@7P7\7|7
+8$8D8P8p8x8
+9 9D9L9T9\9d9l9t9|9
+:<:H:h:p:|:
+;0;8;@;H;T;t;|;
+<8<@<H<P<X<`<h<t<
+= =@=H=P=\=|=
+>4><>D>L>T>\>d>l>x>
+?0?8?@?L?l?x?
+0$0,040<0H0P0
+181X1t1x1
+2 2,2L2X2x2
+3 3(3<3D3X3`3d3h3l3p3t3x3|3
+4 4(4<4D4X4`4t4|4
+5$585@5T5\5p5x5
+6,646H6P6d6l6
+1 1(1,14181<1@1D1L1P1X1\1`1d1h1l1p1t1|1
+2 2(20282@2H2P2X2`2h2p2x2
+203<3@3
+4$404<4H4T4`4x4
+5(5,5<5H5L5\5h5l5|5
+6(6,6<6H6L6\6h6l6|6
+H5P5X5`5h5p5x5
+6(6,6<6H6L6\6h6l6|6
+7(7,7<7H7L7\7h7l7|7
+8(84888H8T8d8p8
+9$90949H9T9X9h9t9x9
+:(:,:<:H:L:`:l:p:
+;$;0;@;L;P;`;l;p;
+<$<0<4<D<P<T<d<p<t<
+= =,=0=@=L=\=h=l=|=
+>,>8><>P>\>l>x>|>
+?$?0?@?L?P?`?l?p?
+0 000<0@0T0`0d0|0
+1,181<1P1\1l1x1|1
+2 202<2@2P2\2`2p2|2
+9 9$9(9,949@9D9H9L9P9`9d9h9x9
+:(:8:H:X:h:x:
+;(;8;H;X;h;x;
+<(<8<H<X<h<x<
+1$1,141<1D1L1T1\1d1l1t1|1
+>@>P>T>
+1$1,141<1D1L1T1\1d1l1t1|1
+1T2d2t2
+283<3@3
+6,6<6H6T6`6p6
+> >$>(>,>0>4>8><>@>D>H>L>d>p>x>|>
+?$?(?0?4?<?@?H?L?T?X?`?d?l?p?x?|?
+0 0$0,00080<0D0H0P0T0\0`0h0l0t0x0
+1 1$1(1,1014181<1@1D1
+2@2l2
+243t3
+445l5
+>(?`?
+0@0x0
+0 1X1
+282p2
+2@3x3
+3 4X4
+585p5
+607h7
+8(9`9
+:@:x:
+: ;X;
+<8<p<
+=0>h>
+1@1x1
+1 2X2
+383p3
+405h5
+6(7`7
+8@8x8
+8 9X9
+:8:p:
+;0<h<
+=(>`>
+?@?x?
+181p1
+203h3
+4(5`5
+6@6x6
+6 7X7
+888p8
+90:h:
+;(<`<
+=@=x=
+= >X>
+?8?p?
+001h1
+2(3`3
+4@4x4
+4 5X5
+686p6
+708h8
+9(:`:
+;@;x;
+; <X<
+=8=p=
+>0?h?
+0(1`1
+2@2x2
+2 3X3
+484p4
+506h6
+7(8`8
+9@9x9
+9 :X:
+;8;p;
+<0=h=
+>(?`?
+0@0x0
+0 1X1
+282p2
+304h4
+5(6X6x6
+6(7`788
+:<;p;
+1$101<1H1X1

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Aislado: solo IA de bots de OpenCE. No modifica lógica del motor ni el netcode. -->
+  <ItemGroup>
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\bots.h" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\bots_combat.h" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_compat.h" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_types.h" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_path.h" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_pathfinder_core.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_pathfinder_test.cpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_settings.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_module.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_map.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_weapons.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_vehicles.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_movement.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_lua.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_lua_bridge.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_menu.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_master_window.hpp" />
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_donor.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <!--
+      Las fuentes de OpenCE se compilan con la alineación natural (/Zp8): sus
+      encabezados estan escritos para ella y el proyecto usa /Zp1, que
+      desplazaria sus offsets internos.
+    -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\bots_combat.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\bots.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+      <PreprocessorDefinitions>HALO_PORT_MAXIMUM_NETWORK_MACHINES=16;HALO_PORT_MAXIMUM_NETWORK_PLAYERS=128;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(OSRootDir)OpenSauce\shared\Include\OpenCE\source;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\cseries;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\game;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\objects;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\units;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\items;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\physics;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\scenario;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\structures;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\networking;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\ai;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\devices;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\tag_files;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\memory;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\math;$(OSRootDir)OpenSauce\shared\Include\OpenCE\port\linux\game;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/FI"$(OSRootDir)OpenSauce\shared\Include\OpenCE\bots\opence_bots_compat.h" /Gy %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <!--
+      La API de path que OpenCE espera (la que consume bots.c), respondida
+      sobre el pathfinder nativo: la traduccion de la busqueda a las
+      estructuras de OpenCE (path_state, hash table) y la estructura del
+      mapa en las estructuras de OpenCE, con la caminabilidad de cada
+      superficie de colision en los bytes de pathfinding surfaces.
+    -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_path_api.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+      <PreprocessorDefinitions>HALO_PORT_MAXIMUM_NETWORK_MACHINES=16;HALO_PORT_MAXIMUM_NETWORK_PLAYERS=128;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(OSRootDir)OpenSauce\shared\Include\OpenCE\source;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\cseries;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\game;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\objects;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\units;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\items;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\physics;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\scenario;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\structures;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\networking;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\ai;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\devices;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\tag_files;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\memory;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\math;$(OSRootDir)OpenSauce\shared\Include\OpenCE\port\linux\game;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/FI"$(OSRootDir)OpenSauce\shared\Include\OpenCE\bots\opence_bots_compat.h" /Gy %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <!--
+      La auditoria de layouts: en tiempo de compilacion demuestra que los
+      tipos de frontera coinciden con los de OpenCE y deja constancia de la
+      brecha con Halo CE 1.10.
+    -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_layout_audit.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+      <PreprocessorDefinitions>HALO_PORT_MAXIMUM_NETWORK_MACHINES=16;HALO_PORT_MAXIMUM_NETWORK_PLAYERS=128;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(OSRootDir)OpenSauce\shared\Include\OpenCE\source;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\cseries;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\game;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\objects;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\units;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\items;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\physics;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\scenario;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\structures;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\networking;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\ai;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\devices;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\tag_files;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\memory;$(OSRootDir)OpenSauce\shared\Include\OpenCE\source\math;$(OSRootDir)OpenSauce\shared\Include\OpenCE\port\linux\game;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/FI"$(OSRootDir)OpenSauce\shared\Include\OpenCE\bots\opence_bots_compat.h" /Gy %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- El puente y el modulo: el lado de OpenSauce del modulo. -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_bridge.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_settings.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_module.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <!--
+      El pathfinder nativo: el grafo sobre el collision BSP del mapa vivo,
+      la busqueda y el suavizado. Es el lado de OpenSauce del modulo (C++,
+      con la API de BlamLib).
+    -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_pathfinder.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <!--
+      El puente de datums de runtime: traduce los datums vivos de CE 1.10
+      a los espejos con layout de OpenCE, campo a campo.
+    -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_runtime.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <!--
+      Las definiciones de tags: buffers propios con solo los campos que
+      leen los bots, rellenados desde los tags vivos.
+    -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_tags.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <!--
+      Fase 4: la capa tactica del mapa (hito 4A: bases, hill, armas,
+      powerups, spawns, teleporters y volumenes de trigger) y la capa de
+      inventario (hito 4B: armas/municion/granadas frente a los pickups
+      vivos). Solo leen el escenario y los datums vivos.
+    -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_map.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_weapons.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_vehicles.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_menu.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_master_window.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_lua.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <!-- §156: C++ <-> Lua bridge (`opence` table) and the 3D sensor -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_lua_bridge.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <!-- T0/T1: donor map reader, read only (TAG_PACK_INJECTION_PLAN.md) -->
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_donor.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lapi.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lauxlib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lbaselib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lcode.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lcorolib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lctype.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\ldblib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\ldebug.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\ldo.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\ldump.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lfunc.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lgc.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\linit.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\liolib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\llex.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lmathlib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lmem.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\loadlib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lobject.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lopcodes.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\loslib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lparser.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lstate.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lstring.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lstrlib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\ltable.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\ltablib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\ltm.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lundump.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lutf8lib.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lvm.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\lua\lzio.c">
+      <PrecompiledHeader />
+      <StructMemberAlignment>Default</StructMemberAlignment>
+    </ClCompile>
+  </ItemGroup>
+</Project>

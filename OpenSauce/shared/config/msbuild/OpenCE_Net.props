@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--
+    Fase 3 (red): sincronización de los bots hacia clientes remotos de un
+    listen server de CE 1.10. Aislado y reversible: quitando este import de
+    Halo1_CE.vcxproj desaparece toda la fase 3. No se compila ningún fuente
+    de red vendorizado de OpenCE (destino = netcode retail de haloce.exe,
+    ver BOTS_NETCODE_PLAN.md paso 0 opción A): solo el adaptador que maneja
+    las rutas retail del motor (broadcast add_player_ingame 0x4E1CC0 y la
+    cola de update_server en update_server_globals).
+  -->
+  <ItemGroup>
+    <ClInclude Include="..\..\shared\Include\OpenCE\bots\opence_bots_net.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\shared\Include\OpenCE\bots\opence_bots_net.cpp">
+      <PrecompiledHeader />
+    </ClCompile>
+  </ItemGroup>
+</Project>

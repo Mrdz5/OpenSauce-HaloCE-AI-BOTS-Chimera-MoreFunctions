@@ -1,0 +1,11 @@
+{
+    "name": "Mimic",
+    "target": "lua53",
+    "include": [
+        "lua",
+        "lua/modules"
+    ],
+    "modules": [],
+    "main":"mimic",
+    "output": "dist/mimic.lua"
+}
